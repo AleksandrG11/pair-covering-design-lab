@@ -1,0 +1,143 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage[hidelinks]{hyperref}
+\title{Two explicit 36-block pair-covering designs on 58 and 63 points}
+\author{Submitting contributor: Aleksandr Gaifi}
+\date{11 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Two explicit pair-covering designs give $C(58,11,2)\le36$ and
+$C(63,12,2)\le36$. Both improve the corresponding upper bound of
+37 in the 10 November 2026 archived La Jolla Coverings Repository.
+We list the blocks, report the full pair-multiplicity distribution,
+and provide a standalone exact verifier. Current global priority and
+optimality are not asserted.
+\end{abstract}
+\section{Definitions and scope}
+A $(v,k,2)$ covering is a family of $k$-subsets of $\{1,\ldots,v\}$
+such that each pair of distinct points occurs in at least one block.
+Write $C(v,k,2)$ for the smallest number of blocks. The two designs
+in this note each have 36 distinct blocks. A dated comparison is
+made with the archived catalogue \cite{ljcr}; the live successor
+catalogue \cite{live} may contain later improvements.
+The classical recursive counting lower bound is
+$\lceil(v/k)\lceil(v-1)/(k-1)\rceil\rceil$.
+For each parameter set this gives 32 (and the archived catalogue
+reports a stronger lower bound of 34). Thus the new witnesses
+are upper bounds, not exact values.
+\section{Verification}
+For a design with $b$ blocks, let $S_i$ be the set of block indices
+containing point $i$. The multiplicity of the pair $\{i,j\}$ is
+$|S_i\cap S_j|$. Encode $S_i$ as a $b$-bit integer.
+For every pair of points the population count of the bitwise
+intersection is at least one. This directly checks the covering
+property and does not rely on a search heuristic.
+A second verification counts pairs by iterating over each block.
+Both exact procedures agree on the multiplicity histograms below.
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+$v$&$k$&Blocks&Distinct pairs&Archived upper bound\\
+\midrule
+58&11&36&1653&37\\
+63&12&36&1953&37\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection*{Design on 58 points}
+Point-degree frequencies: $6:12$, $7:44$, $8:2$.
+
+Pair-multiplicity frequencies: $1:1436$, $2:194$, $6:5$, $7:18$.
+
+\begin{center}\footnotesize\ttfamily
+\begin{tabular}{@{}l@{\quad}l@{}}
+01 15 18 25 39 41 43 47 48 51 54 & 11 13 14 24 29 39 40 47 50 57 58\\
+02 11 12 13 14 15 20 35 45 51 58 & 03 05 15 18 20 25 32 33 40 41 47\\
+07 10 16 24 27 28 29 31 42 51 54 & 10 16 19 23 35 40 43 44 46 47 55\\
+01 03 05 21 22 26 31 35 36 42 57 & 01 10 15 16 19 20 38 44 50 52 53\\
+08 17 24 29 34 35 37 38 41 48 53 & 03 18 25 28 30 32 33 35 50 54 56\\
+07 14 18 22 25 27 36 38 53 55 58 & 06 09 15 20 22 23 24 28 29 36 46\\
+04 12 28 31 38 40 42 45 47 49 53 & 02 05 20 28 40 41 48 52 54 55 57\\
+19 23 32 33 38 44 46 51 53 56 57 & 06 09 11 13 21 26 28 38 43 53 54\\
+04 06 07 09 27 32 33 35 39 49 52 & 06 09 14 19 30 31 41 42 44 48 58\\
+08 12 19 22 28 34 36 39 44 45 54 & 08 11 13 18 23 25 31 34 42 46 52\\
+02 03 05 10 16 23 30 38 39 46 53 & 01 04 14 17 23 28 37 46 49 54 58\\
+15 17 20 21 26 31 37 39 42 55 56 & 03 05 12 14 24 29 43 45 52 56 58\\
+06 09 10 12 16 17 18 25 37 45 57 & 08 10 14 16 21 26 32 33 34 48 58\\
+01 02 06 07 08 09 27 34 40 47 56 & 03 05 07 11 13 17 19 27 37 44 48\\
+04 10 11 13 16 22 36 41 48 49 56 & 01 11 12 13 24 29 30 32 33 45 55\\
+02 04 18 19 21 24 25 26 29 44 49 & 07 12 21 23 26 27 41 45 46 48 50\\
+17 21 22 26 30 36 37 40 47 51 52 & 02 17 22 31 32 33 36 37 42 43 50\\
+03 04 05 06 08 09 34 49 50 51 55 & 04 07 08 15 20 27 30 34 43 49 57\\
+\end{tabular}\end{center}
+
+\subsection*{Design on 63 points}
+Point-degree frequencies: $6:9$, $7:54$.
+
+Pair-multiplicity frequencies: $1:1659$, $2:265$, $3:2$, $6:8$, $7:19$.
+
+\begin{center}\footnotesize\ttfamily
+\begin{tabular}{@{}l@{\quad}l@{}}
+05 12 19 20 30 31 32 34 35 45 47 54 & 03 07 08 21 25 30 39 48 51 53 55 60\\
+01 03 17 18 19 29 37 49 54 57 58 59 & 01 02 04 15 20 23 42 47 48 51 56 57\\
+06 09 18 19 22 24 30 42 44 56 61 62 & 01 06 13 16 24 27 31 34 52 55 57 60\\
+20 22 25 27 37 39 46 47 52 59 61 63 & 04 06 07 08 18 23 24 28 32 37 45 59\\
+07 08 11 17 29 31 34 41 42 46 56 63 & 02 03 06 10 11 14 15 22 24 35 41 61\\
+02 12 15 18 19 25 26 31 32 34 39 50 & 10 12 14 22 28 42 50 54 55 56 60 61\\
+09 11 13 16 21 26 35 37 42 53 56 59 & 13 16 17 22 29 32 36 39 45 48 51 61\\
+09 11 20 32 41 44 45 47 49 55 58 60 & 02 13 15 16 28 30 33 40 46 49 58 63\\
+05 11 18 19 21 27 28 41 48 51 52 53 & 04 18 19 23 33 35 36 40 46 55 60 63\\
+02 07 08 09 15 21 27 36 44 52 53 54 & 04 11 13 16 23 25 33 39 40 41 54 62\\
+05 06 10 14 24 25 36 39 42 49 56 58 & 01 05 07 08 22 26 33 40 49 55 57 61\\
+04 10 14 17 23 26 27 29 30 52 58 60 & 01 11 12 30 36 37 38 41 43 50 57 59\\
+04 21 22 23 31 34 38 43 49 53 58 61 & 02 05 15 17 29 37 38 43 55 59 60 62\\
+09 10 14 31 33 34 37 40 44 48 51 59 & 07 08 10 13 14 16 18 19 20 38 43 47\\
+07 08 12 27 35 48 49 50 51 52 58 62 & 03 25 27 32 33 38 40 42 43 45 52 56\\
+06 12 17 20 21 24 29 33 40 47 50 53 & 01 09 17 25 28 29 35 38 39 43 44 57\\
+02 03 15 20 26 28 31 34 36 45 47 62 & 06 24 26 38 41 43 44 46 48 51 54 63\\
+01 10 14 21 32 45 46 50 53 57 62 63 & 03 04 05 09 12 13 16 23 44 46 50 63\\
+\end{tabular}\end{center}
+
+\section{Weighted quotient structure}
+A point can be identified by its incidence mask. Merge points
+with identical masks into classes, with weight equal to the
+number of original points in the class. The first design has 40
+classes (22 singleton and 18 doubleton classes); the second has
+44 classes (25 singleton and 19 doubleton classes).
+Every original block is a union of whole classes, and its
+quotient block has total weight 11 or 12, respectively.
+Every two distinct classes occur together in at least one
+quotient block; each class of weight two occurs in a block.
+Conversely, these two conditions and the weighted block sizes
+suffice to reconstruct a pair covering by expanding each class.
+Indeed a pair in different classes is covered by their common
+quotient block, and a pair in the same class is covered by any
+block containing that class.
+The file \texttt{weighted\_quotient.json} records the exact
+classes and quotient blocks. This describes the structure of
+these particular witnesses, not a claim that the quotient
+construction is a new general method.
+\section{Reproducibility and limitations}
+The ancillary directory contains the two block lists in JSON,
+their checksums and statistics, and a verifier requiring only
+the Python standard library. Run \texttt{python anc/verify.py}
+from the extracted source archive.
+The constructions originated in a local computational research
+project. The search and preparation of this note involved
+substantial AI assistance; personal mathematical understanding
+and independent human review have not been established.
+The numerical certificates establish feasibility, not the
+novelty, optimality, or effectiveness of a general search method.
+A complete literature and current-catalogue comparison is needed
+before a priority claim.
+\begin{thebibliography}{9}
+\bibitem{ljcr} D. M. Gordon, \emph{La Jolla Coverings Repository},
+version 1.2.1, 10 November 2026, Zenodo.
+\url{https://doi.org/10.5281/zenodo.24119701}.
+\bibitem{live} \emph{Covering Repository},
+\url{https://coveringrepository.com/}.
+\end{thebibliography}
+\end{document}

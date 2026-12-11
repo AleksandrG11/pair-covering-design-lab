@@ -1,0 +1,42 @@
+[
+  {
+    "v": 58,
+    "k": 11,
+    "b": 36,
+    "baseline": 37,
+    "pairs": 1653,
+    "pair_multiplicities": {
+      "1": 1436,
+      "2": 194,
+      "6": 5,
+      "7": 18
+    },
+    "point_degrees": {
+      "6": 12,
+      "7": 44,
+      "8": 2
+    },
+    "sha256": "38c2cc89494caf8c64ad652bf013620feeb31b1aa12673cfb25cd794e2e8bda4",
+    "file": "cover_58_11_36.json"
+  },
+  {
+    "v": 63,
+    "k": 12,
+    "b": 36,
+    "baseline": 37,
+    "pairs": 1953,
+    "pair_multiplicities": {
+      "1": 1659,
+      "2": 265,
+      "3": 2,
+      "6": 8,
+      "7": 19
+    },
+    "point_degrees": {
+      "6": 9,
+      "7": 54
+    },
+    "sha256": "bc8f96ab3614378cd959b784454cfb8dcef5a5d7147202edf26ec1e661a55019",
+    "file": "cover_63_12_36.json"
+  }
+]

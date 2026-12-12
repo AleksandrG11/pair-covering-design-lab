@@ -32,3 +32,9 @@ The entries below link to reproducible material. The public notes are AI-assiste
 - [Covering lower-bound discussion on X](https://x.com/Aleksandrffi/status/2131781253099634999).
 
 The two lower-bound targets are distinct mathematical claims within one manuscript. Two non-isomorphism comparisons concern specific previously published constructions, not new numerical covering bounds or proof that all earlier designs are inequivalent. The Q12 checkpoint is part of the Latin-square research, not a separate solved maximum problem. Repositories, DOI records and social posts are dissemination records rather than additional discoveries.
+
+## 13 December 2026 verification update
+
+- [Q13: 24 distinct fixed Gram candidates excluded](2026-12-13-q13-snapshot/), deduplicated from two overlapping snapshots; exact replay complete. Not a complete Q13 inventory or a global upper bound.
+- [External catalogue suggestion #2](https://github.com/icyklop/ai-math-catalogue/issues/2) for both covering lower-bound candidates; pending, not endorsement.
+- The Latin-square witness is still above the example recorded in OEIS A309985 as checked on 13 December 2026 (Belgrade). The latest Hexagon record and Zenodo deposit remain public. Publication does not establish independent expert validation.

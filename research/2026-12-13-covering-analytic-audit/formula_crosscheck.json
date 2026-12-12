@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "checks": 1632,
+  "seed": 20261213,
+  "branches": 51,
+  "scope": "exact comparison with prior dense inverse; random finite type samples"
+}

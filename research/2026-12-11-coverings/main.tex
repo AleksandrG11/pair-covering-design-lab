@@ -9,23 +9,19 @@
 \maketitle
 \begin{abstract}
 Two explicit pair-covering designs give $C(58,11,2)\le36$ and
-$C(63,12,2)\le36$. Both improve the corresponding upper bound of
-37 in the 10 November 2026 archived La Jolla Coverings Repository.
+$C(63,12,2)\le36$. Both match the 36-block constructions already recorded in the live Covering Repository on 23 October 2026, credited there to Hossein F.
 We list the blocks, report the full pair-multiplicity distribution,
-and provide a standalone exact verifier. Current global priority and
-optimality are not asserted.
+and provide a standalone exact verifier. These are verification examples, not new numerical bounds.
 \end{abstract}
 \section{Definitions and scope}
 A $(v,k,2)$ covering is a family of $k$-subsets of $\{1,\ldots,v\}$
 such that each pair of distinct points occurs in at least one block.
 Write $C(v,k,2)$ for the smallest number of blocks. The two designs
-in this note each have 36 distinct blocks. A dated comparison is
-made with the archived catalogue \cite{ljcr}; the live successor
-catalogue \cite{live} may contain later improvements.
+in this note each have 36 distinct blocks. The archived catalogue \cite{ljcr} reports upper bounds of 37, but the live catalogue \cite{live58,live63} already records 36 blocks for both parameters, credited to Hossein F on 23 October 2026. Its entries cite the deposit \cite{prior}. Checked 12 December 2026. Equivalence of the two sets of constructions has not been determined.
 The classical recursive counting lower bound is
 $\lceil(v/k)\lceil(v-1)/(k-1)\rceil\rceil$.
 For each parameter set this gives 32 (and the archived catalogue
-reports a stronger lower bound of 34). Thus the new witnesses
+reports a stronger lower bound of 34). Thus the present witnesses
 are upper bounds, not exact values.
 \section{Verification}
 For a design with $b$ blocks, let $S_i$ be the set of block indices
@@ -39,10 +35,10 @@ Both exact procedures agree on the multiplicity histograms below.
 \begin{center}
 \begin{tabular}{rrrrr}
 \toprule
-$v$&$k$&Blocks&Distinct pairs&Archived upper bound\\
+$v$&$k$&Blocks&Distinct pairs&Live upper bound\\
 \midrule
-58&11&36&1653&37\\
-63&12&36&1953&37\\
+58&11&36&1653&36\\
+63&12&36&1953&36\\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -131,13 +127,13 @@ substantial AI assistance; personal mathematical understanding
 and independent human review have not been established.
 The numerical certificates establish feasibility, not the
 novelty, optimality, or effectiveness of a general search method.
-A complete literature and current-catalogue comparison is needed
-before a priority claim.
+The earlier catalogue entries establish that the numerical bounds themselves are not new. The contribution is a reproducible description and verification of these particular examples.
 \begin{thebibliography}{9}
 \bibitem{ljcr} D. M. Gordon, \emph{La Jolla Coverings Repository},
 version 1.2.1, 10 November 2026, Zenodo.
 \url{https://doi.org/10.5281/zenodo.24119701}.
-\bibitem{live} \emph{Covering Repository},
-\url{https://coveringrepository.com/}.
+\bibitem{live58} \emph{Covering Repository}, entry (58,11,2), credited to Hossein F, 23 October 2026. \url{https://www.coveringrepository.com/systems.aspx?v=58&k=11&t=2&m=2}.
+\bibitem{live63} \emph{Covering Repository}, entry (63,12,2), credited to Hossein F, 23 October 2026. \url{https://www.coveringrepository.com/systems.aspx?v=63&k=12&t=2&m=2}.
+\bibitem{prior} Deposit cited by both live catalogue entries, \url{https://doi.org/10.5281/zenodo.23489072}.
 \end{thebibliography}
 \end{document}

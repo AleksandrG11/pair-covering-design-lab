@@ -1,0 +1,30 @@
+name: Verify Latin determinant formalization
+on:
+  push:
+    branches:
+      - research/lean-latin-det-20261213
+    paths:
+      - 'formal/LatinDet10/**'
+      - '.github/workflows/verify-latin-det.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          lake-package-directory: formal/LatinDet10
+          auto-config: false
+          build: true
+          test: false
+          lint: false
+          use-mathlib-cache: true
+          use-github-cache: false
+          axiom-audit: true
+          axiom-audit-root: LatinDet10

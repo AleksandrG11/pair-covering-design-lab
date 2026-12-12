@@ -20,6 +20,11 @@ The entries below link to reproducible material. The public notes are AI-assiste
 | Do apparent TESS eclipses pass a stricter model comparison? | [1,728 targets, 80 initial passes, zero narrow-event passes](2026-12-12-tess-vetting/); selected cohort, no object discovery | [X](https://x.com/Aleksandrffi/status/2131785015369646556) |
 | Do macroeconomic prediction intervals attain nominal coverage? | [18 historical configurations](2026-12-12-economic-intervals/); no prospective validation | [X](https://x.com/Aleksandrffi/status/2131785379216764946) |
 
+## Additional verification and benchmark updates
+
+- [Latin square: standalone exact verifier and CRT certificate](2026-12-12-latin-quick-check/) — reproducible with Python's standard library, including an invalid-matrix negative control. Not a new numerical bound.
+- [QMugs: fixed-budget conformer benchmark](2026-12-12-qmugs-budget/) — 626,403 molecules in the feature dataset, two size-separated test cohorts; mixed improvements versus gap allocation, no independent external validation.
+
 ## External review and dissemination
 
 - [Order-10 Latin-square witness: public catalogue suggestion](https://github.com/icyklop/ai-math-catalogue/issues/1), filed 12 December 2026; decision pending. This is not an independent endorsement.

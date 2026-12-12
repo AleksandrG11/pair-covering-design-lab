@@ -11,3 +11,19 @@ The entries below link to reproducible material. The public notes are AI-assiste
 | [Can we predict molecular energy differences?](2026-12-12-qm9-benchmark/) | Aggregate errors against computed reference energies | Independent data and stronger comparison models |
 
 [Open mathematical review thread](https://github.com/AleksandrG11/pair-covering-design-lab/issues/1)
+
+## Further public research notes
+
+| Research question | Evidence and limitations | Public discussion |
+|---|---|---|
+| Direction-dependent disorder in finite Ising cylinders | [278,528 numerical samples and plotted aggregates](2026-12-12-ising-disorder/); no thermodynamic-limit claim | [X](https://x.com/Aleksandrffi/status/2131783458137805267) |
+| Do apparent TESS eclipses pass a stricter model comparison? | [1,728 targets, 80 initial passes, zero narrow-event passes](2026-12-12-tess-vetting/); selected cohort, no object discovery | [X](https://x.com/Aleksandrffi/status/2131785015369646556) |
+| Do macroeconomic prediction intervals attain nominal coverage? | [18 historical configurations](2026-12-12-economic-intervals/); no prospective validation | [X](https://x.com/Aleksandrffi/status/2131785379216764946) |
+
+## External review and dissemination
+
+- [Order-10 Latin-square witness: public catalogue suggestion](https://github.com/icyklop/ai-math-catalogue/issues/1), filed 12 December 2026; decision pending. This is not an independent endorsement.
+- [Pinned Latin-square discussion on X](https://x.com/Aleksandrffi/status/2131780461806669929).
+- [Covering lower-bound discussion on X](https://x.com/Aleksandrffi/status/2131781253099634999).
+
+The two lower-bound targets are distinct mathematical claims within one manuscript. Two non-isomorphism comparisons concern specific previously published constructions, not new numerical covering bounds or proof that all earlier designs are inequivalent. The Q12 checkpoint is part of the Latin-square research, not a separate solved maximum problem. Repositories, DOI records and social posts are dissemination records rather than additional discoveries.

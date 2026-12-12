@@ -1,0 +1,273 @@
+{
+  "status": "passed",
+  "profiles": [
+    22,
+    30
+  ],
+  "branches": 51,
+  "certificate_checks": 155,
+  "negative_controls": 310,
+  "counts": {
+    "excluded_exact_gram": 12,
+    "excluded_exact_column": 21,
+    "excluded_exact_marked": 18
+  },
+  "rows": [
+    {
+      "file": "36_7_32_0_00.json",
+      "status": "excluded_exact_gram",
+      "search_nodes": 1895
+    },
+    {
+      "file": "36_7_32_0_01.json",
+      "status": "excluded_exact_column",
+      "search_nodes": 0
+    },
+    {
+      "file": "36_7_32_0_02.json",
+      "status": "excluded_exact_column",
+      "search_nodes": 0
+    },
+    {
+      "file": "36_7_32_0_03.json",
+      "status": "excluded_exact_column",
+      "search_nodes": 0
+    },
+    {
+      "file": "36_7_32_0_04.json",
+      "status": "excluded_exact_marked",
+      "search_nodes": 0
+    },
+    {
+      "file": "36_7_32_0_05.json",
+      "status": "excluded_exact_marked",
+      "search_nodes": 0
+    },
+    {
+      "file": "36_7_32_0_06.json",
+      "status": "excluded_exact_marked",
+      "search_nodes": 0
+    },
+    {
+      "file": "36_7_32_0_07.json",
+      "status": "excluded_exact_marked",
+      "search_nodes": 0
+    },
+    {
+      "file": "36_7_32_0_08.json",
+      "status": "excluded_exact_marked",
+      "search_nodes": 0
+    },
+    {
+      "file": "36_7_32_0_09.json",
+      "status": "excluded_exact_marked",
+      "search_nodes": 0
+    },
+    {
+      "file": "36_7_32_0_10.json",
+      "status": "excluded_exact_gram",
+      "search_nodes": 965
+    },
+    {
+      "file": "36_7_32_0_11.json",
+      "status": "excluded_exact_gram",
+      "search_nodes": 2400
+    },
+    {
+      "file": "36_7_32_0_12.json",
+      "status": "excluded_exact_gram",
+      "search_nodes": 1627
+    },
+    {
+      "file": "36_7_32_0_13.json",
+      "status": "excluded_exact_gram",
+      "search_nodes": 874
+    },
+    {
+      "file": "36_7_32_0_14.json",
+      "status": "excluded_exact_gram",
+      "search_nodes": 367
+    },
+    {
+      "file": "36_7_32_1_00.json",
+      "status": "excluded_exact_gram",
+      "search_nodes": 48
+    },
+    {
+      "file": "36_7_32_1_01.json",
+      "status": "excluded_exact_column",
+      "search_nodes": 0
+    },
+    {
+      "file": "36_7_32_1_02.json",
+      "status": "excluded_exact_column",
+      "search_nodes": 0
+    },
+    {
+      "file": "36_7_32_1_03.json",
+      "status": "excluded_exact_column",
+      "search_nodes": 0
+    },
+    {
+      "file": "36_7_32_1_04.json",
+      "status": "excluded_exact_column",
+      "search_nodes": 0
+    },
+    {
+      "file": "36_7_32_1_05.json",
+      "status": "excluded_exact_column",
+      "search_nodes": 0
+    },
+    {
+      "file": "36_7_32_1_06.json",
+      "status": "excluded_exact_column",
+      "search_nodes": 0
+    },
+    {
+      "file": "36_7_32_1_07.json",
+      "status": "excluded_exact_column",
+      "search_nodes": 0
+    },
+    {
+      "file": "36_7_32_1_08.json",
+      "status": "excluded_exact_column",
+      "search_nodes": 0
+    },
+    {
+      "file": "36_7_32_1_09.json",
+      "status": "excluded_exact_column",
+      "search_nodes": 0
+    },
+    {
+      "file": "36_7_32_1_10.json",
+      "status": "excluded_exact_column",
+      "search_nodes": 0
+    },
+    {
+      "file": "36_7_32_1_11.json",
+      "status": "excluded_exact_marked",
+      "search_nodes": 0
+    },
+    {
+      "file": "36_7_32_1_12.json",
+      "status": "excluded_exact_marked",
+      "search_nodes": 0
+    },
+    {
+      "file": "36_7_32_1_13.json",
+      "status": "excluded_exact_marked",
+      "search_nodes": 0
+    },
+    {
+      "file": "36_7_32_1_14.json",
+      "status": "excluded_exact_marked",
+      "search_nodes": 0
+    },
+    {
+      "file": "49_8_44_0_00.json",
+      "status": "excluded_exact_gram",
+      "search_nodes": 3532
+    },
+    {
+      "file": "49_8_44_0_01.json",
+      "status": "excluded_exact_column",
+      "search_nodes": 0
+    },
+    {
+      "file": "49_8_44_0_02.json",
+      "status": "excluded_exact_column",
+      "search_nodes": 0
+    },
+    {
+      "file": "49_8_44_0_03.json",
+      "status": "excluded_exact_column",
+      "search_nodes": 0
+    },
+    {
+      "file": "49_8_44_0_04.json",
+      "status": "excluded_exact_marked",
+      "search_nodes": 0
+    },
+    {
+      "file": "49_8_44_0_05.json",
+      "status": "excluded_exact_marked",
+      "search_nodes": 0
+    },
+    {
+      "file": "49_8_44_0_06.json",
+      "status": "excluded_exact_marked",
+      "search_nodes": 0
+    },
+    {
+      "file": "49_8_44_0_07.json",
+      "status": "excluded_exact_column",
+      "search_nodes": 0
+    },
+    {
+      "file": "49_8_44_0_08.json",
+      "status": "excluded_exact_column",
+      "search_nodes": 0
+    },
+    {
+      "file": "49_8_44_0_09.json",
+      "status": "excluded_exact_column",
+      "search_nodes": 0
+    },
+    {
+      "file": "49_8_44_0_10.json",
+      "status": "excluded_exact_column",
+      "search_nodes": 0
+    },
+    {
+      "file": "49_8_44_0_11.json",
+      "status": "excluded_exact_column",
+      "search_nodes": 0
+    },
+    {
+      "file": "49_8_44_0_12.json",
+      "status": "excluded_exact_marked",
+      "search_nodes": 0
+    },
+    {
+      "file": "49_8_44_0_13.json",
+      "status": "excluded_exact_marked",
+      "search_nodes": 0
+    },
+    {
+      "file": "49_8_44_0_14.json",
+      "status": "excluded_exact_marked",
+      "search_nodes": 0
+    },
+    {
+      "file": "49_8_44_0_15.json",
+      "status": "excluded_exact_marked",
+      "search_nodes": 0
+    },
+    {
+      "file": "49_8_44_0_16.json",
+      "status": "excluded_exact_marked",
+      "search_nodes": 0
+    },
+    {
+      "file": "49_8_44_0_17.json",
+      "status": "excluded_exact_gram",
+      "search_nodes": 3471
+    },
+    {
+      "file": "49_8_44_0_18.json",
+      "status": "excluded_exact_gram",
+      "search_nodes": 2236
+    },
+    {
+      "file": "49_8_44_0_19.json",
+      "status": "excluded_exact_gram",
+      "search_nodes": 1140
+    },
+    {
+      "file": "49_8_44_0_20.json",
+      "status": "excluded_exact_gram",
+      "search_nodes": 450
+    }
+  ],
+  "scope": "independent analytic projector and orthogonal-coordinate residual search; not independent human review"
+}

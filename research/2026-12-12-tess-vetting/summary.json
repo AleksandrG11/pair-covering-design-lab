@@ -1,0 +1,653 @@
+{
+  "processed": 1728,
+  "initial_pass": 80,
+  "vetting_processed": 80,
+  "narrow_pass": 0,
+  "third_pass": 0,
+  "rows": [
+    {
+      "tic": 306357593,
+      "period_days": 0.2275421930134527,
+      "duration_min": 62.39999999999999,
+      "depth": 0.0014186044932636196,
+      "held_sector_gain": 0.089531769434674,
+      "pass_narrow": false
+    },
+    {
+      "tic": 364326384,
+      "period_days": 0.06725828394252753,
+      "duration_min": 31.199999999999996,
+      "depth": 0.0006633415384461442,
+      "held_sector_gain": -0.011001025821806731,
+      "pass_narrow": false
+    },
+    {
+      "tic": 166969346,
+      "period_days": 0.2096655997095036,
+      "duration_min": 62.39999999999999,
+      "depth": 0.0003992154458269827,
+      "held_sector_gain": -0.042537501420965684,
+      "pass_narrow": false
+    },
+    {
+      "tic": 348772511,
+      "period_days": 0.14976996154871183,
+      "duration_min": 62.39999999999999,
+      "depth": 0.01841121575640484,
+      "held_sector_gain": -1.0658857562483668,
+      "pass_narrow": false
+    },
+    {
+      "tic": 308243453,
+      "period_days": 0.06984522110235292,
+      "duration_min": 15.599999999999998,
+      "depth": 0.00047016796902233515,
+      "held_sector_gain": -0.20414452102765046,
+      "pass_narrow": false
+    },
+    {
+      "tic": 150100627,
+      "period_days": 0.11249740548360092,
+      "duration_min": 31.199999999999996,
+      "depth": 0.0007329854679851967,
+      "held_sector_gain": -0.07569312047893084,
+      "pass_narrow": false
+    },
+    {
+      "tic": 168832753,
+      "period_days": 0.24562285280490995,
+      "duration_min": 62.39999999999999,
+      "depth": 0.0004180186524869683,
+      "held_sector_gain": -0.04218398877043561,
+      "pass_narrow": false
+    },
+    {
+      "tic": 407046357,
+      "period_days": 0.12367334940456423,
+      "duration_min": 62.39999999999999,
+      "depth": 0.0013526943081945398,
+      "held_sector_gain": -0.2891618074996618,
+      "pass_narrow": false
+    },
+    {
+      "tic": 182074579,
+      "period_days": 0.49609108139417746,
+      "duration_min": 62.39999999999999,
+      "depth": 0.0017827589250038523,
+      "held_sector_gain": 0.02757264284869565,
+      "pass_narrow": false
+    },
+    {
+      "tic": 102090493,
+      "period_days": 0.08063015027013243,
+      "duration_min": 15.599999999999998,
+      "depth": 0.0033082849111441023,
+      "held_sector_gain": -0.2328245970369236,
+      "pass_narrow": false
+    },
+    {
+      "tic": 382157212,
+      "period_days": 0.4196516667837991,
+      "duration_min": 62.39999999999999,
+      "depth": 0.003670378924206888,
+      "held_sector_gain": -0.2570923755579493,
+      "pass_narrow": false
+    },
+    {
+      "tic": 111644155,
+      "period_days": 0.19154985495888224,
+      "duration_min": 62.39999999999999,
+      "depth": 0.00009687783084362044,
+      "held_sector_gain": -0.035109049353835964,
+      "pass_narrow": false
+    },
+    {
+      "tic": 142889338,
+      "period_days": 0.06230046624140532,
+      "duration_min": 9.6,
+      "depth": 0.0012396070184374807,
+      "held_sector_gain": -0.30111246134298497,
+      "pass_narrow": false
+    },
+    {
+      "tic": 469933721,
+      "period_days": 0.11433008338338002,
+      "duration_min": 62.39999999999999,
+      "depth": 0.01010936980915027,
+      "held_sector_gain": -0.23262451963025255,
+      "pass_narrow": false
+    },
+    {
+      "tic": 349484636,
+      "period_days": 0.18600182897799689,
+      "duration_min": 62.39999999999999,
+      "depth": 0.01274433116463051,
+      "held_sector_gain": -2.8874210024910445,
+      "pass_narrow": false
+    },
+    {
+      "tic": 269982667,
+      "period_days": 0.10455215138477504,
+      "duration_min": 31.199999999999996,
+      "depth": 0.008220860174382925,
+      "held_sector_gain": -0.8941353437053554,
+      "pass_narrow": false
+    },
+    {
+      "tic": 177035603,
+      "period_days": 0.14671532990671848,
+      "duration_min": 62.39999999999999,
+      "depth": 0.00147028848921794,
+      "held_sector_gain": -0.16001206561827197,
+      "pass_narrow": false
+    },
+    {
+      "tic": 349308191,
+      "period_days": 0.08154245332303811,
+      "duration_min": 31.199999999999996,
+      "depth": 0.0013191599212319844,
+      "held_sector_gain": -0.9529817380819103,
+      "pass_narrow": false
+    },
+    {
+      "tic": 264766922,
+      "period_days": 0.08719932884876828,
+      "duration_min": 31.199999999999996,
+      "depth": 0.0004426252552581613,
+      "held_sector_gain": -0.028155013202982637,
+      "pass_narrow": false
+    },
+    {
+      "tic": 393346713,
+      "period_days": 0.11279019738514993,
+      "duration_min": 62.39999999999999,
+      "depth": 0.0006919037070323802,
+      "held_sector_gain": -0.015635597133154766,
+      "pass_narrow": false
+    },
+    {
+      "tic": 231833204,
+      "period_days": 0.20902940324226027,
+      "duration_min": 62.39999999999999,
+      "depth": 0.001759595080280065,
+      "held_sector_gain": -0.5049672284473363,
+      "pass_narrow": false
+    },
+    {
+      "tic": 52382500,
+      "period_days": 0.19687794201103412,
+      "duration_min": 62.39999999999999,
+      "depth": 0.02157564997646575,
+      "held_sector_gain": -4.217412879650142,
+      "pass_narrow": false
+    },
+    {
+      "tic": 220391605,
+      "period_days": 0.09891101738366816,
+      "duration_min": 31.199999999999996,
+      "depth": 0.004004706247418051,
+      "held_sector_gain": -1.792529203600385,
+      "pass_narrow": false
+    },
+    {
+      "tic": 184743673,
+      "period_days": 0.11926308934321349,
+      "duration_min": 62.39999999999999,
+      "depth": 0.0003678206277760675,
+      "held_sector_gain": -0.045244905086633036,
+      "pass_narrow": false
+    },
+    {
+      "tic": 279454825,
+      "period_days": 0.09133118371903878,
+      "duration_min": 15.599999999999998,
+      "depth": 0.0013806616391542849,
+      "held_sector_gain": -0.2094434188801495,
+      "pass_narrow": false
+    },
+    {
+      "tic": 206608449,
+      "period_days": 0.11243304585516115,
+      "duration_min": 62.39999999999999,
+      "depth": 0.0036430136729873894,
+      "held_sector_gain": -0.273475601339183,
+      "pass_narrow": false
+    },
+    {
+      "tic": 41483281,
+      "period_days": 0.16481393452179266,
+      "duration_min": 62.39999999999999,
+      "depth": 0.0021426392918836587,
+      "held_sector_gain": -0.06141265757815151,
+      "pass_narrow": false
+    },
+    {
+      "tic": 149542947,
+      "period_days": 0.1068981456530288,
+      "duration_min": 31.199999999999996,
+      "depth": 0.00031726337234672336,
+      "held_sector_gain": -0.2028004181296965,
+      "pass_narrow": false
+    },
+    {
+      "tic": 389727953,
+      "period_days": 0.20683684361555807,
+      "duration_min": 62.39999999999999,
+      "depth": 0.0013981661391336928,
+      "held_sector_gain": -0.08774978685787582,
+      "pass_narrow": false
+    },
+    {
+      "tic": 177082055,
+      "period_days": 0.1563840552085286,
+      "duration_min": 62.39999999999999,
+      "depth": 0.0026787168196265947,
+      "held_sector_gain": -0.11338376411453122,
+      "pass_narrow": false
+    },
+    {
+      "tic": 350431335,
+      "period_days": 0.28746259473438635,
+      "duration_min": 62.39999999999999,
+      "depth": 0.0003195780512718056,
+      "held_sector_gain": -0.011331240684604005,
+      "pass_narrow": false
+    },
+    {
+      "tic": 300010961,
+      "period_days": 0.08333109087302196,
+      "duration_min": 15.599999999999998,
+      "depth": 0.0004236908308569333,
+      "held_sector_gain": -0.04669631728477541,
+      "pass_narrow": false
+    },
+    {
+      "tic": 231819720,
+      "period_days": 0.0957858460520565,
+      "duration_min": 15.599999999999998,
+      "depth": 0.002565991792111671,
+      "held_sector_gain": -1.6052127734103951,
+      "pass_narrow": false
+    },
+    {
+      "tic": 342754262,
+      "period_days": 0.2673650203768917,
+      "duration_min": 62.39999999999999,
+      "depth": 0.0022383529456196393,
+      "held_sector_gain": -0.7134809066963752,
+      "pass_narrow": false
+    },
+    {
+      "tic": 339890862,
+      "period_days": 0.22307290348880982,
+      "duration_min": 62.39999999999999,
+      "depth": 0.00039978965199878033,
+      "held_sector_gain": -0.1865470126133435,
+      "pass_narrow": false
+    },
+    {
+      "tic": 382420474,
+      "period_days": 0.06571620765608335,
+      "duration_min": 31.199999999999996,
+      "depth": 0.00525641116966691,
+      "held_sector_gain": -0.23021273724367863,
+      "pass_narrow": false
+    },
+    {
+      "tic": 262498136,
+      "period_days": 0.07801637651757229,
+      "duration_min": 15.599999999999998,
+      "depth": 0.0006940679266444451,
+      "held_sector_gain": -0.3533607340371894,
+      "pass_narrow": false
+    },
+    {
+      "tic": 167417105,
+      "period_days": 0.12111721177746484,
+      "duration_min": 62.39999999999999,
+      "depth": 0.010315236813000554,
+      "held_sector_gain": -0.14387852170528914,
+      "pass_narrow": false
+    },
+    {
+      "tic": 79283165,
+      "period_days": 0.17570576850545003,
+      "duration_min": 62.39999999999999,
+      "depth": 0.0037189337424701936,
+      "held_sector_gain": -2.5429379446135374,
+      "pass_narrow": false
+    },
+    {
+      "tic": 156758257,
+      "period_days": 0.23531267052119398,
+      "duration_min": 62.39999999999999,
+      "depth": 0.03709472448570217,
+      "held_sector_gain": -9.346763361294855,
+      "pass_narrow": false
+    },
+    {
+      "tic": 140757571,
+      "period_days": 0.20899056833060825,
+      "duration_min": 62.39999999999999,
+      "depth": 0.00707643774464181,
+      "held_sector_gain": 0.14507629592579152,
+      "pass_narrow": false
+    },
+    {
+      "tic": 30631031,
+      "period_days": 0.08413555425816172,
+      "duration_min": 31.199999999999996,
+      "depth": 0.0008534423518594511,
+      "held_sector_gain": -0.30618900212957234,
+      "pass_narrow": false
+    },
+    {
+      "tic": 23088523,
+      "period_days": 0.15953048212198148,
+      "duration_min": 62.39999999999999,
+      "depth": 0.00032716865700901476,
+      "held_sector_gain": -0.11596239564041588,
+      "pass_narrow": false
+    },
+    {
+      "tic": 270475673,
+      "period_days": 0.11492997098273014,
+      "duration_min": 62.39999999999999,
+      "depth": 0.0021936146844658724,
+      "held_sector_gain": -0.5769359029909216,
+      "pass_narrow": false
+    },
+    {
+      "tic": 269742895,
+      "period_days": 0.08120196618210902,
+      "duration_min": 31.199999999999996,
+      "depth": 0.0040162605377517795,
+      "held_sector_gain": -0.7361302964337095,
+      "pass_narrow": false
+    },
+    {
+      "tic": 265566844,
+      "period_days": 0.17758183988559587,
+      "duration_min": 62.39999999999999,
+      "depth": 0.046042513614890625,
+      "held_sector_gain": -63.81446401001244,
+      "pass_narrow": false
+    },
+    {
+      "tic": 120932152,
+      "period_days": 0.09713544773180784,
+      "duration_min": 31.199999999999996,
+      "depth": 0.00453251433379219,
+      "held_sector_gain": -0.7162284998478234,
+      "pass_narrow": false
+    },
+    {
+      "tic": 100615932,
+      "period_days": 0.10056897708926558,
+      "duration_min": 31.199999999999996,
+      "depth": 0.003585967140111752,
+      "held_sector_gain": -0.8982895955067682,
+      "pass_narrow": false
+    },
+    {
+      "tic": 277873174,
+      "period_days": 0.3504989885291447,
+      "duration_min": 62.39999999999999,
+      "depth": 0.005574086986126355,
+      "held_sector_gain": -0.23613018803118524,
+      "pass_narrow": false
+    },
+    {
+      "tic": 410451583,
+      "period_days": 0.06218439388851996,
+      "duration_min": 15.599999999999998,
+      "depth": 0.00097028463024712,
+      "held_sector_gain": -0.11195833516938114,
+      "pass_narrow": false
+    },
+    {
+      "tic": 261330271,
+      "period_days": 0.1488991771871531,
+      "duration_min": 62.39999999999999,
+      "depth": 0.009216778564342375,
+      "held_sector_gain": -0.28485211262241505,
+      "pass_narrow": false
+    },
+    {
+      "tic": 100100909,
+      "period_days": 0.17919477664541963,
+      "duration_min": 62.39999999999999,
+      "depth": 0.003684300327549686,
+      "held_sector_gain": -0.006752620925928321,
+      "pass_narrow": false
+    },
+    {
+      "tic": 300656986,
+      "period_days": 0.4032350807614441,
+      "duration_min": 62.39999999999999,
+      "depth": 0.00033522161512939764,
+      "held_sector_gain": -0.0476297633126479,
+      "pass_narrow": false
+    },
+    {
+      "tic": 303478699,
+      "period_days": 0.06277172736825357,
+      "duration_min": 31.199999999999996,
+      "depth": 0.00046791619401638577,
+      "held_sector_gain": -0.01604177892452996,
+      "pass_narrow": false
+    },
+    {
+      "tic": 141292310,
+      "period_days": 0.21845697217417864,
+      "duration_min": 62.39999999999999,
+      "depth": 0.00444846667165313,
+      "held_sector_gain": -0.7762695482812854,
+      "pass_narrow": false
+    },
+    {
+      "tic": 150165657,
+      "period_days": 0.09202495405488151,
+      "duration_min": 15.599999999999998,
+      "depth": 0.001172520039828277,
+      "held_sector_gain": -0.35573493014649915,
+      "pass_narrow": false
+    },
+    {
+      "tic": 149250753,
+      "period_days": 0.07588720861597473,
+      "duration_min": 31.199999999999996,
+      "depth": 0.0030070700377273795,
+      "held_sector_gain": -0.2585736404362762,
+      "pass_narrow": false
+    },
+    {
+      "tic": 219171711,
+      "period_days": 0.08780590943754872,
+      "duration_min": 31.199999999999996,
+      "depth": 0.009108661682179792,
+      "held_sector_gain": -0.1391562993006501,
+      "pass_narrow": false
+    },
+    {
+      "tic": 300998506,
+      "period_days": 0.21737103351604375,
+      "duration_min": 62.39999999999999,
+      "depth": 0.003513171182512646,
+      "held_sector_gain": 0.006935266126378736,
+      "pass_narrow": false
+    },
+    {
+      "tic": 238895336,
+      "period_days": 0.13142474742189184,
+      "duration_min": 62.39999999999999,
+      "depth": 0.0012768304535241326,
+      "held_sector_gain": -0.0960999212532081,
+      "pass_narrow": false
+    },
+    {
+      "tic": 167602738,
+      "period_days": 0.17668164035622622,
+      "duration_min": 62.39999999999999,
+      "depth": 0.0008901506201855451,
+      "held_sector_gain": -0.10970402814492597,
+      "pass_narrow": false
+    },
+    {
+      "tic": 319258261,
+      "period_days": 0.11245512129862356,
+      "duration_min": 31.199999999999996,
+      "depth": 0.0011537449468966478,
+      "held_sector_gain": -0.4020145084847595,
+      "pass_narrow": false
+    },
+    {
+      "tic": 31798594,
+      "period_days": 0.11319495813733114,
+      "duration_min": 62.39999999999999,
+      "depth": 0.0015397529890507835,
+      "held_sector_gain": -0.14030011078282012,
+      "pass_narrow": false
+    },
+    {
+      "tic": 118084044,
+      "period_days": 0.07259013629109645,
+      "duration_min": 31.199999999999996,
+      "depth": 0.0011115233404062966,
+      "held_sector_gain": -0.24109371498888366,
+      "pass_narrow": false
+    },
+    {
+      "tic": 70490868,
+      "period_days": 0.09324759523546161,
+      "duration_min": 15.599999999999998,
+      "depth": 0.0031994524130525433,
+      "held_sector_gain": -0.19967716262920732,
+      "pass_narrow": false
+    },
+    {
+      "tic": 7809817,
+      "period_days": 0.34120629685360904,
+      "duration_min": 62.39999999999999,
+      "depth": 0.0008257591022270468,
+      "held_sector_gain": -0.08520783781365049,
+      "pass_narrow": false
+    },
+    {
+      "tic": 167654878,
+      "period_days": 0.24695184585598864,
+      "duration_min": 62.39999999999999,
+      "depth": 0.0205488204865888,
+      "held_sector_gain": -5.415823446599923,
+      "pass_narrow": false
+    },
+    {
+      "tic": 307432901,
+      "period_days": 0.08266823596201274,
+      "duration_min": 31.199999999999996,
+      "depth": 0.00122220002527688,
+      "held_sector_gain": -0.19240738475534336,
+      "pass_narrow": false
+    },
+    {
+      "tic": 349153143,
+      "period_days": 0.20803414996445066,
+      "duration_min": 62.39999999999999,
+      "depth": 0.00034817206973771067,
+      "held_sector_gain": -0.04192304767047261,
+      "pass_narrow": false
+    },
+    {
+      "tic": 111242757,
+      "period_days": 0.22588008789955508,
+      "duration_min": 62.39999999999999,
+      "depth": 0.000640517810550091,
+      "held_sector_gain": -0.17530768889994897,
+      "pass_narrow": false
+    },
+    {
+      "tic": 349680479,
+      "period_days": 0.24074663011136924,
+      "duration_min": 62.39999999999999,
+      "depth": 0.0017866800484942135,
+      "held_sector_gain": -0.3267721637509471,
+      "pass_narrow": false
+    },
+    {
+      "tic": 370327409,
+      "period_days": 0.0842401993445044,
+      "duration_min": 15.599999999999998,
+      "depth": 0.0001529291230714658,
+      "held_sector_gain": -0.05855554979808408,
+      "pass_narrow": false
+    },
+    {
+      "tic": 125867733,
+      "period_days": 0.18937149033290032,
+      "duration_min": 62.39999999999999,
+      "depth": 0.0009529174914816503,
+      "held_sector_gain": -0.11040821800949208,
+      "pass_narrow": false
+    },
+    {
+      "tic": 140830101,
+      "period_days": 0.07052231953772607,
+      "duration_min": 31.199999999999996,
+      "depth": 0.004373971131599321,
+      "held_sector_gain": -0.10053977827418015,
+      "pass_narrow": false
+    },
+    {
+      "tic": 150437899,
+      "period_days": 0.10132904620748265,
+      "duration_min": 31.199999999999996,
+      "depth": 0.006414662082554789,
+      "held_sector_gain": -2.3716255338176717,
+      "pass_narrow": false
+    },
+    {
+      "tic": 165878511,
+      "period_days": 0.2605551258318845,
+      "duration_min": 62.39999999999999,
+      "depth": 0.003072595743999177,
+      "held_sector_gain": -0.05898001309880452,
+      "pass_narrow": false
+    },
+    {
+      "tic": 143488434,
+      "period_days": 0.20150092954212587,
+      "duration_min": 62.39999999999999,
+      "depth": 0.007569951362580896,
+      "held_sector_gain": -0.353048095423256,
+      "pass_narrow": false
+    },
+    {
+      "tic": 303441920,
+      "period_days": 0.45842674244895326,
+      "duration_min": 62.39999999999999,
+      "depth": 0.0012839304457753736,
+      "held_sector_gain": -0.26959373243648943,
+      "pass_narrow": false
+    },
+    {
+      "tic": 300327061,
+      "period_days": 0.16874838580430282,
+      "duration_min": 62.39999999999999,
+      "depth": 0.01029912212893482,
+      "held_sector_gain": -2.823480033711844,
+      "pass_narrow": false
+    },
+    {
+      "tic": 238188583,
+      "period_days": 0.19318322353748538,
+      "duration_min": 62.39999999999999,
+      "depth": 0.00047191610715750375,
+      "held_sector_gain": -0.08999879930877941,
+      "pass_narrow": false
+    }
+  ],
+  "scope": [
+    "purposive cached TESS cohort, original 2-minute samples, two adjacent sectors; known catalog matches are only partial; no survey FDR or novel classification",
+    "photometric shape vetting only; further catalog and pixel checks mandatory"
+  ]
+}

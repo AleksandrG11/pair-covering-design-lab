@@ -38,3 +38,8 @@ The two lower-bound targets are distinct mathematical claims within one manuscri
 - [Q13: 24 distinct fixed Gram candidates excluded](2026-12-13-q13-snapshot/), deduplicated from two overlapping snapshots; exact replay complete. Not a complete Q13 inventory or a global upper bound.
 - [External catalogue suggestion #2](https://github.com/icyklop/ai-math-catalogue/issues/2) for both covering lower-bound candidates; pending, not endorsement.
 - The Latin-square witness is still above the example recorded in OEIS A309985 as checked on 13 December 2026 (Belgrade). The latest Hexagon record and Zenodo deposit remain public. Publication does not establish independent expert validation.
+
+## Supplementary mathematical certificate replays (13 December 2026)
+
+- [Integer triangular determinant certificate](2026-12-13-latin-triangular-certificate/) — exact matrix multiplication and diagonal-product identity; five deliberately corrupted certificates rejected. This checks the same Latin witness, not a new bound.
+- [Analytic covering audit](2026-12-13-covering-analytic-audit/) — all 51 exclusion branches replayed using a new Schur-complement formula and orthogonal-coordinate search; 155 certificates, 310 negative controls, 1,632 exact formula comparisons. [External catalogue update](https://github.com/icyklop/ai-math-catalogue/issues/2#issuecomment-7662146746). Independent expert review is still pending.

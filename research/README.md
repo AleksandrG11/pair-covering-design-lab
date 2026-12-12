@@ -43,3 +43,7 @@ The two lower-bound targets are distinct mathematical claims within one manuscri
 
 - [Integer triangular determinant certificate](2026-12-13-latin-triangular-certificate/) — exact matrix multiplication and diagonal-product identity; five deliberately corrupted certificates rejected. This checks the same Latin witness, not a new bound.
 - [Analytic covering audit](2026-12-13-covering-analytic-audit/) — all 51 exclusion branches replayed using a new Schur-complement formula and orthogonal-coordinate search; 155 certificates, 310 negative controls, 1,632 exact formula comparisons. [External catalogue update](https://github.com/icyklop/ai-math-catalogue/issues/2#issuecomment-7662146746). Independent expert review is still pending.
+
+## Machine-checked Latin-square theorem (13 December 2026, Belgrade)
+
+The theorem `LatinDet10.exists_latin_det` proves that a 10 × 10 integer matrix with entries in 1–10, injective rows and injective columns has determinant 36,990,043,200. [Immutable Lean source](https://github.com/AleksandrG11/pair-covering-design-lab/blob/32601c0d815c10f1743f366a1a210fbba91aea25/formal/LatinDet10/LatinDet10.lean) · [Successful CI build and axiom audit](https://github.com/AleksandrG11/pair-covering-design-lab/actions/runs/49041680912). Lean 4.36.0 and pinned Mathlib; 14 declarations audited, only `propext`, `Classical.choice`, `Quot.sound` allowed. This formally verifies the existing witness, not maximality or publication priority. Independent human review remains pending. Formalization produced with AI assistance.

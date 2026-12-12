@@ -1,0 +1,7 @@
+# Choosing conformers under a fixed computation budget
+
+Retrospective QMugs benchmark on 626,403 molecules in the feature dataset; the two disjoint size test cohorts contain 285,171 and 161,607 molecules. Three pre-generated conformers per molecule. Models and hyperparameters selected on training and validation size cohorts (<=20 and 21–25, respectively). Test cohorts use sizes 26–34 and >=35. Compare allocation policies at exactly 1.5 computed-reference evaluations per molecule on average, half of evaluating all three conformers. This is a simulated selection budget, not measured DFT runtime or experimental accuracy.
+
+With raw ranking, the observed fraction whose selected conformer is more than 1 kcal/mol above the best of the three falls from 5.633% to 4.244% in the intermediate test cohort and 5.042% to 4.870% in the large cohort compared with the gap allocation policy. In the latter cohort, bounded-residual ranking instead worsens that risk (5.382% to 5.505%). Do not claim universal improvement or statistically significant superiority. The additional exact allocation of predicted avoided risk has almost no observed effect; see the exact rows in the data file. The benchmark is exploratory, and independent prospective validation and comparisons against further published methods are required.
+
+Source dataset: [QMugs](https://doi.org/10.1038/s41597-022-01390-7). The JSON contains aggregate metrics at the specified budget, not the underlying predictions or raw energy values. AI-assisted research and preparation; no independent human review claimed.

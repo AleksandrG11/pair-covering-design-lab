@@ -15,8 +15,14 @@ def IsLatin (M : Matrix (Fin 10) (Fin 10) ℤ) : Prop :=
   (∀ i, Function.Injective (M i)) ∧
   (∀ j, Function.Injective (fun i => M i j))
 theorem A_latin : IsLatin A := by
-  unfold IsLatin Function.Injective
-  decide
+  unfold IsLatin
+  refine ⟨?_, ?_, ?_⟩
+  · intro i j
+    fin_cases i <;> fin_cases j <;> decide
+  · intro i
+    fin_cases i <;> decide
+  · intro j
+    fin_cases j <;> decide
 theorem mul_certificate : E * A = U := by
   ext i j
   fin_cases i <;> fin_cases j <;> norm_num [E, A, U, Matrix.mul_apply, Fin.sum_univ_succ]

@@ -1,0 +1,3 @@
+# Experimental Lean formalization
+
+Draft only, not yet a verified formalization. Statement: an integer 10×10 matrix has distinct entries from 1 to 10 in each row and column and determinant 36,990,043,200. The triangular integer certificate has already been checked using exact Python arithmetic and JavaScript BigInt. This branch tests whether the corresponding formal proof compiles under Lean 4.36.0 and Mathlib at a fixed revision. Submitting contributor: Aleksandr Gaifi; computational and formalization assistance disclosed in the source project's records. No maximality, novelty, or independent human review is asserted.

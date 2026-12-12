@@ -4,12 +4,12 @@
 \usepackage[hidelinks]{hyperref}
 \title{Two explicit 36-block pair-covering designs on 58 and 63 points}
 \author{Submitting contributor: Aleksandr Gaifi}
-\date{11 December 2026}
+\date{12 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
 Two explicit pair-covering designs give $C(58,11,2)\le36$ and
-$C(63,12,2)\le36$. Both match the 36-block constructions already recorded in the live Covering Repository on 23 October 2026, credited there to Hossein F.
+$C(63,12,2)\le36$. Both attain the previously published block count of Farahani \cite{version}. For each parameter set the number of pairs covered exactly once distinguishes our design from the corresponding design in that release.
 We list the blocks, report the full pair-multiplicity distribution,
 and provide a standalone exact verifier. These are verification examples, not new numerical bounds.
 \end{abstract}
@@ -17,7 +17,9 @@ and provide a standalone exact verifier. These are verification examples, not ne
 A $(v,k,2)$ covering is a family of $k$-subsets of $\{1,\ldots,v\}$
 such that each pair of distinct points occurs in at least one block.
 Write $C(v,k,2)$ for the smallest number of blocks. The two designs
-in this note each have 36 distinct blocks. The archived catalogue \cite{ljcr} reports upper bounds of 37, but the live catalogue \cite{live58,live63} already records 36 blocks for both parameters, credited to Hossein F on 23 October 2026. Its entries cite the deposit \cite{prior}. Checked 12 December 2026. Equivalence of the two sets of constructions has not been determined.
+in this note each have 36 distinct blocks. The archived catalogue \cite{ljcr} reports upper bounds of 37.
+Farahani's release \cite{version} already provides 36 blocks in
+both cases. This corrects the incomplete comparison in version 1.
 The classical recursive counting lower bound is
 $\lceil(v/k)\lceil(v-1)/(k-1)\rceil\rceil$.
 For each parameter set this gives 32 (and the archived catalogue
@@ -35,7 +37,7 @@ Both exact procedures agree on the multiplicity histograms below.
 \begin{center}
 \begin{tabular}{rrrrr}
 \toprule
-$v$&$k$&Blocks&Distinct pairs&Live upper bound\\
+$v$&$k$&Blocks&Distinct pairs&Prior upper bound\\
 \midrule
 58&11&36&1653&36\\
 63&12&36&1953&36\\
@@ -97,6 +99,29 @@ Pair-multiplicity frequencies: $1:1659$, $2:265$, $3:2$, $6:8$, $7:19$.
 01 10 14 21 32 45 46 50 53 57 62 63 & 03 04 05 09 12 13 16 23 44 46 50 63\\
 \end{tabular}\end{center}
 
+\section{Comparison with Farahani's examples}
+Let $h_1$ count unordered point pairs occurring in exactly one block.
+A bijection on points induces a bijection on pairs and preserves
+their multiplicities when it maps one block family to the other.
+Reordering blocks also preserves $h_1$. Direct enumeration gives
+\begin{center}
+\begin{tabular}{rr rr}
+\toprule
+$v$ & $k$ & $h_1$ (this note) & $h_1$ (Farahani v1.5.1)\\
+\midrule
+58 & 11 & 1436 & 1438\\
+63 & 12 & 1659 & 1658\\
+\bottomrule
+\end{tabular}
+\end{center}
+Thus neither design is isomorphic to its counterpart in
+\cite{version}. This comparison concerns only these two files.
+It does not classify all solutions or establish historical priority.
+To reproduce it, download the unmodified ZIP from \cite{version}
+and run \texttt{python3 anc/compare.py PATH} from the extracted
+source of this note, replacing PATH with the downloaded ZIP path.
+The script checks the archive digest and both families of coverings.
+
 \section{Weighted quotient structure}
 A point can be identified by its incidence mask. Merge points
 with identical masks into classes, with weight equal to the
@@ -119,7 +144,7 @@ construction is a new general method.
 \section{Reproducibility and limitations}
 The ancillary directory contains the two block lists in JSON,
 their checksums and statistics, and a verifier requiring only
-the Python standard library. Run \texttt{python anc/verify.py}
+the Python standard library. Use Python 3.10 or later without optimization. Run \texttt{python3 anc/verify.py} and \texttt{python3 anc/verify\_quotient.py}
 from the extracted source archive.
 The constructions originated in a local computational research
 project. The search and preparation of this note involved
@@ -127,13 +152,13 @@ substantial AI assistance; personal mathematical understanding
 and independent human review have not been established.
 The numerical certificates establish feasibility, not the
 novelty, optimality, or effectiveness of a general search method.
-The earlier catalogue entries establish that the numerical bounds themselves are not new. The contribution is a reproducible description and verification of these particular examples.
+The earlier examples establish that the numerical bounds themselves are not new. The contribution is a reproducible description and verification of these particular examples.
 \begin{thebibliography}{9}
 \bibitem{ljcr} D. M. Gordon, \emph{La Jolla Coverings Repository},
 version 1.2.1, 10 November 2026, Zenodo.
 \url{https://doi.org/10.5281/zenodo.24119701}.
-\bibitem{live58} \emph{Covering Repository}, entry (58,11,2), credited to Hossein F, 23 October 2026. \url{https://www.coveringrepository.com/systems.aspx?v=58&k=11&t=2&m=2}.
-\bibitem{live63} \emph{Covering Repository}, entry (63,12,2), credited to Hossein F, 23 October 2026. \url{https://www.coveringrepository.com/systems.aspx?v=63&k=12&t=2&m=2}.
-\bibitem{prior} Deposit cited by both live catalogue entries, \url{https://doi.org/10.5281/zenodo.23489072}.
+\bibitem{version} H. Farahani,
+\emph{covering-designs: new covering designs by GPU-parallel weighted local search},
+v1.5.1, Zenodo, \url{https://doi.org/10.5281/zenodo.24793008}.
 \end{thebibliography}
 \end{document}

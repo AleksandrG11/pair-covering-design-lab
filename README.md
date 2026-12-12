@@ -4,6 +4,12 @@ A small, reproducible Python research demonstration for constructing and checkin
 
 This public prototype is AI-assisted and was prepared as a portfolio demonstration; it is not a release of any private research code. It makes no claim of a new mathematical record, optimality, peer review, or original discovery. The greedy method and counting bounds are standard mathematical ideas, not invented here.
 
+## Al G. • Research notes
+
+[Same block count, different designs](research/2026-12-11-coverings/comparison.md) · A short proof, two datasets and a reproducible comparison.
+
+[Research index](research/README.md) · Mathematical certificates, open questions and scientific benchmarks.
+
 ## Quick start
 
 Requires Python 3.9+; no external dependencies.

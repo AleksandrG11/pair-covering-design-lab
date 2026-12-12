@@ -3,7 +3,7 @@
     "v": 58,
     "k": 11,
     "b": 36,
-    "baseline": 37,
+    "archived_ljcr_bound": 37, "baseline": 36,
     "pairs": 1653,
     "pair_multiplicities": {
       "1": 1436,
@@ -23,7 +23,7 @@
     "v": 63,
     "k": 12,
     "b": 36,
-    "baseline": 37,
+    "archived_ljcr_bound": 37, "baseline": 36,
     "pairs": 1953,
     "pair_multiplicities": {
       "1": 1659,

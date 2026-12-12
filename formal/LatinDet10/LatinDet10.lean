@@ -1,6 +1,8 @@
-import Mathlib.LinearAlgebra.Matrix.Block
-import Mathlib.Data.Matrix.Notation
-import Mathlib.Tactic
+module
+
+public import Mathlib
+
+@[expose] public section
 set_option maxRecDepth 10000
 set_option maxHeartbeats 4000000
 set_option warningAsError true

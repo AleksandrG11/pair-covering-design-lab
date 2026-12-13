@@ -1,0 +1,117 @@
+{
+  "source": "https://doi.org/10.5281/zenodo.24793008",
+  "archive_sha256": "20e017f2a2c54f578c04729388bc2e29e962c13a4e0a62e24184912ca2a30493",
+  "prior_designs_license": "CC BY 4.0; Copyright (c) 2026 Hossein Farahani",
+  "comparisons": [
+    {
+      "v": 58,
+      "k": 11,
+      "ours": {
+        "point_degrees": {
+          "6": 12,
+          "7": 44,
+          "8": 2
+        },
+        "pair_multiplicities": {
+          "1": 1436,
+          "2": 194,
+          "6": 5,
+          "7": 18
+        },
+        "block_intersections": {
+          "0": 8,
+          "1": 162,
+          "2": 411,
+          "3": 22,
+          "4": 25,
+          "5": 2
+        },
+        "incidence_twin_classes": {
+          "1": 22,
+          "2": 18
+        },
+        "quotient_classes": 40
+      },
+      "prior": {
+        "point_degrees": {
+          "6": 12,
+          "7": 45,
+          "9": 1
+        },
+        "pair_multiplicities": {
+          "1": 1438,
+          "2": 192,
+          "6": 3,
+          "7": 20
+        },
+        "block_intersections": {
+          "0": 6,
+          "1": 174,
+          "2": 393,
+          "3": 30,
+          "4": 24,
+          "5": 3
+        },
+        "incidence_twin_classes": {
+          "1": 18,
+          "2": 20
+        },
+        "quotient_classes": 38
+      }
+    },
+    {
+      "v": 63,
+      "k": 12,
+      "ours": {
+        "point_degrees": {
+          "6": 9,
+          "7": 54
+        },
+        "pair_multiplicities": {
+          "1": 1659,
+          "2": 265,
+          "3": 2,
+          "6": 8,
+          "7": 19
+        },
+        "block_intersections": {
+          "1": 107,
+          "2": 439,
+          "3": 55,
+          "4": 26,
+          "5": 3
+        },
+        "incidence_twin_classes": {
+          "1": 25,
+          "2": 19
+        },
+        "quotient_classes": 44
+      },
+      "prior": {
+        "point_degrees": {
+          "6": 9,
+          "7": 54
+        },
+        "pair_multiplicities": {
+          "1": 1658,
+          "2": 266,
+          "3": 2,
+          "6": 9,
+          "7": 18
+        },
+        "block_intersections": {
+          "1": 103,
+          "2": 446,
+          "3": 53,
+          "4": 25,
+          "5": 3
+        },
+        "incidence_twin_classes": {
+          "1": 27,
+          "2": 18
+        },
+        "quotient_classes": 45
+      }
+    }
+  ]
+}

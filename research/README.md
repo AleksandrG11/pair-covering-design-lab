@@ -72,3 +72,5 @@ These two entries are distinct from earlier research questions. Each is a single
 - [Conditional seismic magnitude classification](2026-12-13-seismic-magnitude-marks/): 188,934 catalogued events, nine configurations, separate temporal tests; small mixed gains over an online regional baseline. New geophysics note, not a warning model or a verified discovery. External reproduction and novelty review pending.
 
 - [General cost-16 balanced Gram classification](2026-12-13-latin-cost16-classification/): two local algorithms agree on 20,757 spectral profiles; 29 conditional determinant upper bounds for other Latin-square orders; exact portable replay tested at cost 8. Distinct general classification, not a new count of the order-ten or order-192 results. External priority and independent review pending.
+
+- [White-dwarf pair catalogue vetting](2026-12-13-white-dwarf-pair-vetting/): 125 selected pairs, 123 matched in published Heyl/El-Badry catalogues, two unmatched robust candidates. All 125 exact IDs and sensitivity scores released with executable crossmatching code. Not a discovery or binding claim; distinct from prior TESS work.

@@ -109,3 +109,27 @@ console.log(valuationCensus());
 ```
 
 The original local study additionally performed 150 determinant controls and 95,858 small square-condition tests (15 passing the necessary square test). These are internal checks, not external peer review or proof of optimality.
+
+## Figure-eight support: a further prime-valuation exclusion
+
+Let C be the positive upper-triangular squared cost, and suppose v=C−1 active vertices. Since every active vertex has at least two nonzero incident entries, v≤e≤C for e the number of support edges. An edge of magnitude ≥2 would imply C−e≥3, impossible. All weights are therefore ±1, e=C, and row balance forces even degrees. The excess degree above 2 is exactly two; one vertex has degree four and all other active vertices degree two. Components are alternating even cycles except for a figure-eight component, two simple cycles sharing their degree-four vertex. The two figure-eight cycles have matching parity: an odd cycle contributes two equal signs at its shared vertex and an even cycle contributes opposite signs.
+
+Let P(t) be the nonzero spectral factor of det(tI+E). For a length-2k alternating cycle the rank is 2k−2 and |P(0)|=k². For a figure-eight of lengths 2k,2l, choosing the bipartition with the shared vertex in the row class gives the oriented incidence matrix of two cycles of lengths k,l sharing a vertex as its off-diagonal block (allowing parallel edges when k=2). That connected multigraph has k+l−1 vertices, k+l edges, rank k+l−2 and kl spanning trees. Its Laplacian therefore has product of nonzero eigenvalues (k+l−1)kl by the matrix-tree theorem. The figure-eight signed adjacency has rank 2(k+l−2) and |P(0)|=(k+l−1)kl.
+
+For two odd cycles of lengths a,b, use E with zero row sums as a signed Laplacian with signed edge weights −E_ij. The cofactor is the signed sum over spanning trees. Removing one edge per cycle shows this sum factors into two signed cycle tree sums. In an odd alternating cycle the sign sum is ±1, so each signed cycle tree sum has absolute value 1. The cofactor has absolute value 1; the rank is a+b−2 and |P(0)|=a+b−1 by the cofactor identity. In every case the rank is even and prime factors of |P(0)| are strictly less than C; this also holds after multiplying the other cycle factors.
+
+For even n with integral nonsquare μ, suppose there is an odd prime p>C with odd valuation in μ. Then P(μ) is a p-adic unit, since P(μ)≡P(0) mod p. The square condition μ^(n−1−rank E)P(μ) square is impossible: the exponent of μ is odd. Thus v=C−1 is excluded as well as v=C, proving v≤C−2 and rank(E)≤C−3 for these orders and costs. This is a necessary restriction on nonsingular Latin-square Gram candidates, not a determinant maximum.
+
+### Controls
+
+The local archive checked 60 finite-census profiles in this sector. In the current pass, a separate exact Newton-identity computation checked 30 figure-eight components with both cycle lengths between 3 and 12 and matching parity. All predicted ranks and nonzero spectral products matched. This code checks those cases, not all graph shapes.
+
+```js
+function verifyFigure8(){
+ function poly(E){const n=E.length,A=E.map(r=>r.map(BigInt));let P=Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>BigInt(i===j))),tr=[0n],c=[1n];for(let k=1;k<=n;k++){P=P.map(r=>A[0].map((_,j)=>r.reduce((s,x,l)=>s+x*A[l][j],0n)));tr.push(P.reduce((s,r,i)=>s+r[i],0n));let z=0n;for(let j=1;j<=k;j++)z+=(j%2?1n:-1n)*c[k-j]*tr[j];if(z%BigInt(k))throw Error("Newton");c.push(z/BigInt(k))}while(c.at(-1)===0n)c.pop();return c}
+ let count=0;for(let a=3;a<=12;a++)for(let b=a;b<=12;b++){if((a-b)%2)continue;let n=a+b-1,E=Array.from({length:n},()=>Array(n).fill(0));for(const [l,start,sg] of [[a,1,1],[b,a,a%2?-1:1]]){let ids=[0,...Array.from({length:l-1},(_,i)=>i+start)];for(let j=0;j<l;j++){let u=ids[j],v=ids[(j+1)%l];E[u][v]=E[v][u]=sg*(j%2?-1:1)}}if(E.some(r=>r.reduce((s,x)=>s+x,0)))throw Error("balance");let c=poly(E),rank=c.length-1,last=c.at(-1);if(last<0n)last=-last;let want=a%2?BigInt(a+b-1):BigInt(a/2+b/2-1)*BigInt(a/2)*BigInt(b/2);let r=a%2?a+b-2:a+b-4;if(last!==want||rank!==r)throw Error(`Mismatch ${a} ${b} ${rank} ${last}`);count++}return count
+}
+console.log(verifyFigure8());
+```
+
+The proof and controls extend the same structural-obstruction study, not a separate claim of a new record. External priority and independent mathematical review remain pending.

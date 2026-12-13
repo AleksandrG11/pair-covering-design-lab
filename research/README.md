@@ -80,3 +80,7 @@ These two entries are distinct from earlier research questions. Each is a single
 
 - [QMugs composition-proxy transfer and direct comparator audit](2026-12-13-qmugs-composition-comparators/): 32,424 and 31,414 test molecules across two retrospective splits; pair correction improves raw ranking but does not establish superiority over direct regression; full aggregate trial evidence.
 - [WEO point-forecast revision decomposition](2026-12-13-weo-revision-decomposition/): nine configurations, two scoring references; primary GDP diagnostic worsens MAE, no deployment or universal claim. Distinct from interval calibration.
+
+## Submission readiness
+
+[Deduplicated submission register and pinned manuscript preflight results](SUBMISSION_STATUS_2026-12-13.md). Nine public manuscripts passed the certXiv TCB-3 text/reference audit; eight extracted identifiers resolved. This is not publication, peer review or a successful proof replay by certXiv.

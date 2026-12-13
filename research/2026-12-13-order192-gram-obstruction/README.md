@@ -61,4 +61,4 @@ console.log(JSON.stringify(out,null,2));
 
 The lab's separate low-cost classification and determinant-square census suggest these are the only surviving forms of cost ≤14 at n=192. Completeness of that classification has not been verified for this release. This note establishes exclusion of the two specified forms only. A universal cost ≥16 theorem remains conditional; no exact maximum or historical first is asserted.
 
-Background: [maximum determinant discussion](https://math.stackexchange.com/questions/885481/maximum-determinant-of-latin-squares); [classical rational congruence criteria](https://doi.org/10.4153/CJM-1963-068-8). The Hasse invariant method itself is classical.
+Background: [maximum determinant discussion](https://math.stackexchange.com/questions/885481/maximum-determinant-of-latin-squares); [Hasse invariant, Encyclopedia of Mathematics](https://encyclopediaofmath.org/wiki/Hasse_invariant). The Hasse invariant method itself is classical.

@@ -1,0 +1,43 @@
+name: Check Palomar statement and solution
+on:
+  push:
+    branches: [research/palomar-latin-det-20261213]
+    paths:
+      - 'formal/LatinDet10/**'
+      - '.github/workflows/check-palomar-latin.yml'
+permissions:
+  contents: read
+jobs:
+  verification:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          lake-package-directory: formal/LatinDet10
+          auto-config: false
+          build: true
+          test: false
+          lint: false
+          use-mathlib-cache: true
+          use-github-cache: false
+          axiom-audit: true
+          axiom-audit-root: Solution
+      - name: Install required comparator sandbox
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq bubblewrap
+      - name: Compare the independent statement with the solution
+        working-directory: formal/LatinDet10
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, subprocess
+          p = pathlib.Path("comparator.json")
+          config = json.loads(p.read_text())
+          prefix = pathlib.Path(subprocess.check_output(["lean", "--print-prefix"], text=True).strip())
+          config.pop("enable_nanoda", None)
+          config["external_kernels"] = {"nanoda": [str(prefix/"bin"/"nanoda_bin")], "con-ron": [str(prefix/"bin"/"con-ron")]}
+          pathlib.Path("comparator-runtime.json").write_text(json.dumps(config))
+          PY
+          lake comparator --config comparator-runtime.json

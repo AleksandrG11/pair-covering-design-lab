@@ -68,3 +68,5 @@ The Latin determinant witness passed the separate Challenge/Solution comparison,
 - [Population-grid aggregation sensitivity](2026-12-13-population-grid-aggregation/): 48 configurations across four Germany/Switzerland time cohorts, with exact-baseline-count stratified permutations. New population geography study, separate from bathymetry. Aggregate results only; full external reproduction and novelty review pending.
 
 These two entries are distinct from earlier research questions. Each is a single public record; future evidence should update that record rather than be counted as a new discovery. Neither has received independent peer review.
+
+- [Conditional seismic magnitude classification](2026-12-13-seismic-magnitude-marks/): 188,934 catalogued events, nine configurations, separate temporal tests; small mixed gains over an online regional baseline. New geophysics note, not a warning model or a verified discovery. External reproduction and novelty review pending.

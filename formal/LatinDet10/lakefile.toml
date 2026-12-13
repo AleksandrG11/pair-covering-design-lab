@@ -1,6 +1,6 @@
 name = "LatinDet10"
 version = "0.1.0"
-defaultTargets = ["LatinDet10", "CoveringWitnesses"]
+defaultTargets = ["LatinDet10", "CoveringWitnesses", "CoveringInvariants"]
 
 [[require]]
 name = "mathlib"
@@ -12,3 +12,6 @@ name = "LatinDet10"
 
 [[lean_lib]]
 name = "CoveringWitnesses"
+
+[[lean_lib]]
+name = "CoveringInvariants"

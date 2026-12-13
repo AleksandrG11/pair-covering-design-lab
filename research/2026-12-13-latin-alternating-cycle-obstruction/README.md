@@ -53,3 +53,59 @@ console.log(checkCycles());
 ```
 
 The earlier local archive additionally reports 76 cycle determinant controls and 21 matching finite-census profiles. The present release proves only the unit-weight cycle family, not arbitrary weighted degree-two supports. Related context: [Latin determinant discussion](https://math.stackexchange.com/questions/885481/maximum-determinant-of-latin-squares), [the earlier finite cost-16 study](../2026-12-13-latin-cost16-classification/). Literature priority is not established.
+
+## Weighted-cycle extension: a necessary lower bound from prime valuations
+
+A further unpublished result in the same research direction extends the analysis to all integer weights on degree-two supports. Zero row sums imply constant alternating magnitudes a>0 around each cycle. Positive definiteness of the Gram form on the orthogonal complement of 1 forces 2a<μ for cycles of length divisible by four; all factors below are therefore positive. The spectral argument above scales the squared singular values by a². The determinant-square test reduces to the condition that μ times the product of (μ²−4a²) over cycles whose lengths are divisible by four is an integer square.
+
+For each odd prime p with odd e=v_p(μ), at least one factor μ²−4a² must have odd p-valuation. If v_p(a)≠e the valuation of this difference is twice the smaller valuation, hence even. With v_p(a)=e it is even unless 2a/p^e ≡ ±μ/p^e modulo p. Thus a necessary condition is that some length-4k component has weight divisible by p^e and a/p^e≡±r modulo p, where r is the nonzero residue (μ/p^e)/2 modulo p.
+
+Consequently the cost C obeys both bounds:
+
+- C ≥ 4 max_p [p^e min(r,p−r)]².
+- C ≥ 4 sum_p p^(2e).
+
+For the second inequality, assign each odd-valuation prime to one component that repairs its valuation. Each assigned component weight is divisible by the product of its assigned prime powers. Its squared weight is at least their squared product, which is at least their squared sum (for distinct primes ≥3; use equality for a singleton). Each such component has at least four edges. Sum the resulting cost inequalities. Taking the larger bound is valid. In the even integral-mean family, the 2-valuation of μ=(n/2)²(n+1)/3 is even, so every nonsquare μ has an odd-valuation odd prime.
+
+This result applies only to degree-two support graphs and is not a lower bound for all balanced perturbations. It does not establish sufficiency.
+
+### Full finite arithmetic census
+
+Independently evaluated all even orders 6≤n≤100000 with integral μ. There are 33,242 nonsquare-μ orders and 90 square-μ orders. The weighted-cycle necessary cost exceeds the following thresholds in the indicated numbers of nonsquare orders:
+
+| Threshold | Orders above threshold |
+|---:|---:|
+| 18 | 33242 |
+| 50 | 33137 |
+| 100 | 33137 |
+| 1000 | 33017 |
+| 10000 | 32744 |
+| 1000000 | 30671 |
+
+The independent integer implementation reproduced every aggregate from the original local archive. Examples:
+
+| n | μ | Necessary weighted-cycle cost |
+|---:|---:|---:|
+| 6 | 21 | 784 |
+| 8 | 48 | 36 |
+| 12 | 156 | 24336 |
+| 14 | 245 | 400 |
+| 18 | 513 | 23104 |
+| 20 | 700 | 196 |
+| 24 | 1200 | 36 |
+| 30 | 2325 | 311364 |
+
+Save the following as weighted.js and run node weighted.js.
+
+```js
+function valuationCensus(){
+ function factors(n){let o=new Map();for(let p=2;p*p<=n;p=p===2?3:p+2){let v=0;while(n%p===0){n/=p;v++}if(v)o.set(p,v)}if(n>1)o.set(n,1);return o}
+ const hist={"18":0,"50":0,"100":0,"1000":0,"10000":0,"1000000":0,ideal_square:0};let total=0,examples=[];
+ for(let n=6;n<=100000;n+=2){let N=BigInt(n),numerator=N*N*(N+1n);if(numerator%12n)continue;let mu=numerator/12n,d=new Map();for(const [p,e] of factors(n/2))d.set(p,2*e);for(const [p,e] of factors(n+1))d.set(p,(d.get(p)||0)+e);d.set(3,(d.get(3)||0)-1);let product=1n,sum=0n,max=0n;for(const [p,e] of d){if(e<0)throw Error("factor");let P=BigInt(p),q=P**BigInt(e);product*=q;if(e%2){if(p===2)throw Error("2 valuation");sum+=q*q;let r=(mu/q)*((P+1n)/2n)%P;if(r===0n)throw Error("unit");let a=q*(r<P-r?r:P-r);if(a*a>max)max=a*a}}
+ if(product!==mu)throw Error("factorization");if(!sum){hist.ideal_square++;continue}let lb=4n*(sum>max?sum:max);total++;for(const k of [18,50,100,1000,10000,1000000])if(lb>BigInt(k))hist[k]++;if(examples.length<8)examples.push([n,mu.toString(),lb.toString()]);
+ }return {total,hist,examples}
+}
+console.log(valuationCensus());
+```
+
+The original local study additionally performed 150 determinant controls and 95,858 small square-condition tests (15 passing the necessary square test). These are internal checks, not external peer review or proof of optimality.

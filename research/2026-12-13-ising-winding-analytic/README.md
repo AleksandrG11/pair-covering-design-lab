@@ -61,3 +61,22 @@ for(const L of [4,8,12,16,20,32,64,128,256,512,1024,4096,16384])for(const aspect
 ## Related literature and limitations
 
 The even-subgraph expansion and winding-sector partition functions are classical; see [Ising duality and boundary sectors](https://integrable.org/statistical-mechanics/ising-duality-and-boundary-sectors/) and [Boundary disorder correlation for the Ising model on a cylinder](https://arxiv.org/abs/2407.03100). The proposed contribution concerns this explicitly defined matched chain generator, not a claim of priority for the graphical expansion or of a new universal law. The previous [numerical experiment](../2026-12-12-ising-disorder/) is supporting context, not counted as another analytical discovery. Full original computation archives are not mirrored; independent peer review and literature priority remain pending.
+
+## Arbitrary segment lengths: existence and asymptotic invariance of the weak-correlation threshold
+
+Extend the matched-chain generator from b=4 to any integer b≥2. Require even L≥4 divisible by b and H≥max(8,2b). In a field with h rows, use uniform phases modulo b and exactly L floor((h−b+1)/b) selected chains, with the same copying rule. The weak-correlation derivative depends only on single adjacent copied pairs, since at rho=0 terms with two copies are second order. The transverse adjacency probabilities become X=(b−1) floor((H−b+1)/b)/H and Y=(b−1) floor((H−b)/b)/(H−1). Across the axial vertical field, the adjacency probabilities sum to (b−1) floor((H−b)/b), because each selected chain contributes b−1 adjacent pairs and columns are exchangeable.
+
+Retain T,U from the previous section, and define V'=[4 C(L,2)+6 C(L,3)](H−1). Then A=TX+(U−V')Y, B=2(H−1)L[(L−2)X+Y]. The derivative remains 2(1−m²)m^L(Am²−B).
+
+For u=L−4, v=H−8, let P0,P1,Q0,Q1 be polynomials given by these ascending coefficient lists:
+
+| Polynomial | Coefficients in increasing powers of u |
+|---|---|
+| P0 | 2112, 4920, 3950, 1457, 262, 19 |
+| P1 | 384, 840, 654, 237, 42, 3 |
+| Q0 | 0, 56, 38, 6 |
+| Q1 | 8, 14, 7, 1 |
+
+Direct polynomial expansion yields T−2(H−1)L(L−2)=(P0(u)+vP1(u))/12 and U−V'−2(H−1)L=Q0(u)+vQ1(u). All coefficients are nonnegative, P0 has positive constant term, and X>0. Hence A−B>0, B>0 on the stated domain. The derivative sign threshold p*=(1−sqrt(B/A))/2 therefore exists for every such geometry. At fixed b and positive fixed aspect H/L, both X and Y tend to (b−1)/b; the leading factor cancels in B/A~8/L³, yielding 1/2−p*~sqrt(2)L^(−3/2), independent of fixed segment length.
+
+[Exact offline Python verifier](verify_segments.py): checks the polynomial identities by degree-bounded interpolation, reproduces 9 independent path enumeration controls including odd b, and matches all 39 previous length-four rational values. The released script was executed successfully on HP (exit 0, 4.36 seconds reported by the execution tool). It requires only the Python standard library; run python verify_segments.py. The verification of the counting formulas on finite controls and the algebraic positivity certificate are distinct from a complete formalization of the high-temperature graphical reduction. This is an extension of the existing analytic study rather than another counted discovery. Not a thermodynamic phase transition, not independent peer review.

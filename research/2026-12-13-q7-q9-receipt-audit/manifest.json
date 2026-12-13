@@ -1,0 +1,42 @@
+{
+  "script_sha": "5756baf95c3d931bceab91f8af215fdd4d9354dad875b81c7ed498f60f3abe94",
+  "worker_sha": "24390c6e2b7390eb123576256505418ba05be5641bdc50734e7f5908d7bd172b",
+  "strict_sha": "69ce85da9f7a29b573765979244eca42ad2e03cac4c012847f9efdc58e8a3bd1",
+  "early_sha": "952ecc7fbd355804d262efd437ccff8721257d960b91b15defa929683f25fcd8",
+  "sources": [
+    {
+      "q": 7,
+      "manifest_sha": "1e218afc1cfad9cd944fe487dc130f25aa7ec24dc51c0de8eaab26c7271b352a",
+      "summary_sha": "6612d5771d983dafbd8840ea9f5177b8369b9fd48ca71668adfa67856b0bc0fc"
+    },
+    {
+      "q": 8,
+      "manifest_sha": "d245228abdfc0d7564087cd4a4f55881e6f48993338d5e8a625ac3d6c3a529c4",
+      "summary_sha": "49f339974d59c4e7c1ee6076ea011e8a720cb05445d2ec828437d064703d3d66"
+    },
+    {
+      "q": 9,
+      "manifest_sha": "51e180834beef5089a8a3c24790467b673eb304e5a870b59c4f312975d752756",
+      "summary_sha": "08085d5e58dff64a10ab50f489810aaec3ad7fd4e2dbe8e8ad9359171113bcba"
+    }
+  ],
+  "planned_classes": 427494,
+  "planned_matrices": 643688947,
+  "levels": {
+    "7": [
+      11430,
+      86096078
+    ],
+    "8": [
+      62700,
+      175669508
+    ],
+    "9": [
+      353364,
+      381923361
+    ]
+  },
+  "workers": 12,
+  "deadline_epoch": 1797106989.7267094,
+  "scope": "full residual labelled enumeration and two exact determinant paths; original manifests immutable; fixed finite workload"
+}

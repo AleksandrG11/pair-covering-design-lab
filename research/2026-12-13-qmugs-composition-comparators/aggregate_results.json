@@ -1,0 +1,1568 @@
+{
+  "atomic_proxy": {
+    "status": "complete",
+    "split": {
+      "train": 211470,
+      "small_train": 39467,
+      "validation": 78412,
+      "test": 31414,
+      "composition_proxy_groups": [
+        42268,
+        15949,
+        14521
+      ],
+      "unmatched": 0
+    },
+    "selected": {
+      "domain": "broad",
+      "kind": "interaction",
+      "alpha": 10000,
+      "shrink": 1,
+      "validation": {
+        "molecules": 78412,
+        "pair_mae": 1.3289586170629193,
+        "pair_rmse": 1.9227614389602896,
+        "ranking_accuracy": 0.9100850781546864,
+        "mean_regret": 0.2563883335614879,
+        "regret_over_1": 0.088710911595164
+      },
+      "train": 39467
+    },
+    "trials": [
+      {
+        "domain": "small",
+        "kind": "linear",
+        "alpha": 1000,
+        "shrink": 0,
+        "validation": {
+          "molecules": 78412,
+          "pair_mae": 1.4912696426865104,
+          "pair_rmse": 2.1690911918164693,
+          "ranking_accuracy": 0.8980929870096414,
+          "mean_regret": 0.29713194821865047,
+          "regret_over_1": 0.10071162577156557
+        },
+        "train": 39467
+      },
+      {
+        "domain": "small",
+        "kind": "linear",
+        "alpha": 1000,
+        "shrink": 0.25,
+        "validation": {
+          "molecules": 78412,
+          "pair_mae": 1.449535904592572,
+          "pair_rmse": 2.1083279557679138,
+          "ranking_accuracy": 0.9019379270813878,
+          "mean_regret": 0.2847876448155216,
+          "regret_over_1": 0.0967071366627557
+        },
+        "train": 39467
+      },
+      {
+        "domain": "small",
+        "kind": "linear",
+        "alpha": 1000,
+        "shrink": 0.5,
+        "validation": {
+          "molecules": 78412,
+          "pair_mae": 1.4209282128160299,
+          "pair_rmse": 2.06634029781857,
+          "ranking_accuracy": 0.9036446425236203,
+          "mean_regret": 0.2789388472505957,
+          "regret_over_1": 0.09488343620874357
+        },
+        "train": 39467
+      },
+      {
+        "domain": "small",
+        "kind": "linear",
+        "alpha": 1000,
+        "shrink": 1,
+        "validation": {
+          "molecules": 78412,
+          "pair_mae": 1.4056671844394781,
+          "pair_rmse": 2.0428090955840443,
+          "ranking_accuracy": 0.9022277466847858,
+          "mean_regret": 0.2846140685778849,
+          "regret_over_1": 0.09705147171351323
+        },
+        "train": 39467
+      },
+      {
+        "domain": "small",
+        "kind": "interaction",
+        "alpha": 10000,
+        "shrink": 0,
+        "validation": {
+          "molecules": 78412,
+          "pair_mae": 1.4912696426865104,
+          "pair_rmse": 2.1690911918164693,
+          "ranking_accuracy": 0.8980929870096414,
+          "mean_regret": 0.29713194821865047,
+          "regret_over_1": 0.10071162577156557
+        },
+        "train": 39467
+      },
+      {
+        "domain": "small",
+        "kind": "interaction",
+        "alpha": 10000,
+        "shrink": 0.25,
+        "validation": {
+          "molecules": 78412,
+          "pair_mae": 1.437537779892901,
+          "pair_rmse": 2.0854250227632374,
+          "ranking_accuracy": 0.9014870965872132,
+          "mean_regret": 0.28491765017519155,
+          "regret_over_1": 0.09747232566443911
+        },
+        "train": 39467
+      },
+      {
+        "domain": "small",
+        "kind": "interaction",
+        "alpha": 10000,
+        "shrink": 0.5,
+        "validation": {
+          "molecules": 78412,
+          "pair_mae": 1.402773542338692,
+          "pair_rmse": 2.0291932396610233,
+          "ranking_accuracy": 0.902549768466339,
+          "mean_regret": 0.27963823839154767,
+          "regret_over_1": 0.09633729531194204
+        },
+        "train": 39467
+      },
+      {
+        "domain": "small",
+        "kind": "interaction",
+        "alpha": 10000,
+        "shrink": 1,
+        "validation": {
+          "molecules": 78412,
+          "pair_mae": 1.3952265184214458,
+          "pair_rmse": 2.0071474320604805,
+          "ranking_accuracy": 0.9015128583297374,
+          "mean_regret": 0.2824663456004793,
+          "regret_over_1": 0.09794419221547722
+        },
+        "train": 39467
+      },
+      {
+        "domain": "small",
+        "kind": "interaction",
+        "alpha": 100000,
+        "shrink": 0,
+        "validation": {
+          "molecules": 78412,
+          "pair_mae": 1.4912696426865104,
+          "pair_rmse": 2.1690911918164693,
+          "ranking_accuracy": 0.8980929870096414,
+          "mean_regret": 0.29713194821865047,
+          "regret_over_1": 0.10071162577156557
+        },
+        "train": 39467
+      },
+      {
+        "domain": "small",
+        "kind": "interaction",
+        "alpha": 100000,
+        "shrink": 0.25,
+        "validation": {
+          "molecules": 78412,
+          "pair_mae": 1.4506066356189602,
+          "pair_rmse": 2.106878388515548,
+          "ranking_accuracy": 0.9007464464896405,
+          "mean_regret": 0.2879854287884609,
+          "regret_over_1": 0.09803346426567362
+        },
+        "train": 39467
+      },
+      {
+        "domain": "small",
+        "kind": "interaction",
+        "alpha": 100000,
+        "shrink": 0.5,
+        "validation": {
+          "molecules": 78412,
+          "pair_mae": 1.4198314761689943,
+          "pair_rmse": 2.0585656694818106,
+          "ranking_accuracy": 0.9022213062491546,
+          "mean_regret": 0.28224507771378915,
+          "regret_over_1": 0.09637555476202622
+        },
+        "train": 39467
+      },
+      {
+        "domain": "small",
+        "kind": "interaction",
+        "alpha": 100000,
+        "shrink": 1,
+        "validation": {
+          "molecules": 78412,
+          "pair_mae": 1.3902652106528168,
+          "pair_rmse": 2.0073697060359748,
+          "ranking_accuracy": 0.9025755302088633,
+          "mean_regret": 0.280521581645537,
+          "regret_over_1": 0.09651583941233485
+        },
+        "train": 39467
+      },
+      {
+        "domain": "broad",
+        "kind": "linear",
+        "alpha": 1000,
+        "shrink": 0,
+        "validation": {
+          "molecules": 78412,
+          "pair_mae": 1.4912696426865104,
+          "pair_rmse": 2.1690911918164693,
+          "ranking_accuracy": 0.8980929870096414,
+          "mean_regret": 0.29713194821865047,
+          "regret_over_1": 0.10071162577156557
+        },
+        "train": 39467
+      },
+      {
+        "domain": "broad",
+        "kind": "linear",
+        "alpha": 1000,
+        "shrink": 0.25,
+        "validation": {
+          "molecules": 78412,
+          "pair_mae": 1.4385008436017024,
+          "pair_rmse": 2.0928480225972557,
+          "ranking_accuracy": 0.9021633423284751,
+          "mean_regret": 0.2830969437727678,
+          "regret_over_1": 0.09647757996225068
+        },
+        "train": 39467
+      },
+      {
+        "domain": "broad",
+        "kind": "linear",
+        "alpha": 1000,
+        "shrink": 0.5,
+        "validation": {
+          "molecules": 78412,
+          "pair_mae": 1.399321525996964,
+          "pair_rmse": 2.0355006539456966,
+          "ranking_accuracy": 0.9045398630763385,
+          "mean_regret": 0.27463253255409326,
+          "regret_over_1": 0.093863184206499
+        },
+        "train": 39467
+      },
+      {
+        "domain": "broad",
+        "kind": "linear",
+        "alpha": 1000,
+        "shrink": 1,
+        "validation": {
+          "molecules": 78412,
+          "pair_mae": 1.3656476100451176,
+          "pair_rmse": 1.9835182134312708,
+          "ranking_accuracy": 0.9064913150725515,
+          "mean_regret": 0.27016908019284247,
+          "regret_over_1": 0.09233280620313217
+        },
+        "train": 39467
+      },
+      {
+        "domain": "broad",
+        "kind": "interaction",
+        "alpha": 10000,
+        "shrink": 0,
+        "validation": {
+          "molecules": 78412,
+          "pair_mae": 1.4912696426865104,
+          "pair_rmse": 2.1690911918164693,
+          "ranking_accuracy": 0.8980929870096414,
+          "mean_regret": 0.29713194821865047,
+          "regret_over_1": 0.10071162577156557
+        },
+        "train": 39467
+      },
+      {
+        "domain": "broad",
+        "kind": "interaction",
+        "alpha": 10000,
+        "shrink": 0.25,
+        "validation": {
+          "molecules": 78412,
+          "pair_mae": 1.4222950228543463,
+          "pair_rmse": 2.0668708489070236,
+          "ranking_accuracy": 0.9040632708396396,
+          "mean_regret": 0.2773473938104179,
+          "regret_over_1": 0.09459011375809825
+        },
+        "train": 39467
+      },
+      {
+        "domain": "broad",
+        "kind": "interaction",
+        "alpha": 10000,
+        "shrink": 0.5,
+        "validation": {
+          "molecules": 78412,
+          "pair_mae": 1.3709237670387753,
+          "pair_rmse": 1.9898820151120513,
+          "ranking_accuracy": 0.9073285717045901,
+          "mean_regret": 0.26638000948275403,
+          "regret_over_1": 0.09144008570116818
+        },
+        "train": 39467
+      },
+      {
+        "domain": "broad",
+        "kind": "interaction",
+        "alpha": 10000,
+        "shrink": 1,
+        "validation": {
+          "molecules": 78412,
+          "pair_mae": 1.3289586170629193,
+          "pair_rmse": 1.9227614389602896,
+          "ranking_accuracy": 0.9100850781546864,
+          "mean_regret": 0.2563883335614879,
+          "regret_over_1": 0.088710911595164
+        },
+        "train": 39467
+      },
+      {
+        "domain": "broad",
+        "kind": "interaction",
+        "alpha": 100000,
+        "shrink": 0,
+        "validation": {
+          "molecules": 78412,
+          "pair_mae": 1.4912696426865104,
+          "pair_rmse": 2.1690911918164693,
+          "ranking_accuracy": 0.8980929870096414,
+          "mean_regret": 0.29713194821865047,
+          "regret_over_1": 0.10071162577156557
+        },
+        "train": 39467
+      },
+      {
+        "domain": "broad",
+        "kind": "interaction",
+        "alpha": 100000,
+        "shrink": 0.25,
+        "validation": {
+          "molecules": 78412,
+          "pair_mae": 1.4298534045058107,
+          "pair_rmse": 2.0787747900506366,
+          "ranking_accuracy": 0.9030972054949796,
+          "mean_regret": 0.2804871216163935,
+          "regret_over_1": 0.09559761261031474
+        },
+        "train": 39467
+      },
+      {
+        "domain": "broad",
+        "kind": "interaction",
+        "alpha": 100000,
+        "shrink": 0.5,
+        "validation": {
+          "molecules": 78412,
+          "pair_mae": 1.3832188792703974,
+          "pair_rmse": 2.00952456881668,
+          "ranking_accuracy": 0.9058150693312895,
+          "mean_regret": 0.2709987417411613,
+          "regret_over_1": 0.09291945110442279
+        },
+        "train": 39467
+      },
+      {
+        "domain": "broad",
+        "kind": "interaction",
+        "alpha": 100000,
+        "shrink": 1,
+        "validation": {
+          "molecules": 78412,
+          "pair_mae": 1.3400988929597264,
+          "pair_rmse": 1.9425670462854074,
+          "ranking_accuracy": 0.9085586949101238,
+          "mean_regret": 0.26334339888166136,
+          "regret_over_1": 0.09024128959853084
+        },
+        "train": 39467
+      }
+    ],
+    "baseline": {
+      "molecules": 31414,
+      "pair_mae": 2.426938263221417,
+      "pair_rmse": 3.4589593941702366,
+      "ranking_accuracy": 0.8934448873278346,
+      "mean_regret": 0.4203267202758711,
+      "regret_over_1": 0.1275545934933469
+    },
+    "test": {
+      "molecules": 31414,
+      "pair_mae": 2.117764643030513,
+      "pair_rmse": 3.0033554100959985,
+      "ranking_accuracy": 0.9028243682334215,
+      "mean_regret": 0.37380063601100694,
+      "regret_over_1": 0.11692239129050741
+    },
+    "gain": 0.04652608426486418,
+    "proxy_group_bootstrap_ci95": [
+      0.03620447597525905,
+      0.05670714293691523
+    ],
+    "max_test_group_fraction": 0.0026421340803463424,
+    "scope": "atomic-reference composition-proxy disjoint, same retrospective dataset, DFT computational reference only"
+  },
+  "comparator": {
+    "status": "complete",
+    "baseline": {
+      "molecules": 32424,
+      "pair_mae": 2.4358533869106735,
+      "pair_rmse": 3.5120395713077373,
+      "ranking_accuracy": 0.8948071783123329,
+      "mean_regret": 0.4148959311035629,
+      "regret_over_1": 0.12472242783123612
+    },
+    "pair": {
+      "molecules": 32424,
+      "pair_mae": 2.1261418985711145,
+      "pair_rmse": 3.074701628898851,
+      "ranking_accuracy": 0.9041618938526155,
+      "mean_regret": 0.36637436759659536,
+      "regret_over_1": 0.11374290648902048
+    },
+    "direct": {
+      "molecules": 32424,
+      "pair_mae": 2.122857877196991,
+      "pair_rmse": 3.0725214996328134,
+      "ranking_accuracy": 0.9050019091256205,
+      "mean_regret": 0.3665667618092301,
+      "regret_over_1": 0.11355785837651122
+    },
+    "chosen_direct": {
+      "kind": "interaction",
+      "alpha": 100,
+      "shrink": 1,
+      "validation": {
+        "molecules": 80185,
+        "pair_mae": 1.3148846399858998,
+        "pair_rmse": 1.90022346703979,
+        "ranking_accuracy": 0.9113240627630688,
+        "mean_regret": 0.2521357450962138,
+        "regret_over_1": 0.0866122092660722
+      }
+    },
+    "pair_gain_over_direct": 0.0001923942126347443,
+    "group_ci95": [
+      -0.007088596426441029,
+      0.007412950099562523
+    ],
+    "strata": [
+      {
+        "lo": 35,
+        "hi": 40,
+        "n": 17527,
+        "raw": {
+          "molecules": 17527,
+          "pair_mae": 1.9903846676058379,
+          "pair_rmse": 2.747866539505884,
+          "ranking_accuracy": 0.8971295387634937,
+          "mean_regret": 0.3586045668339198,
+          "regret_over_1": 0.11764705882352941
+        },
+        "pair": {
+          "molecules": 17527,
+          "pair_mae": 1.7553174276038865,
+          "pair_rmse": 2.4154823812798334,
+          "ranking_accuracy": 0.9092492639842983,
+          "mean_regret": 0.3071106577648776,
+          "regret_over_1": 0.10412506418668341
+        },
+        "direct": {
+          "molecules": 17527,
+          "pair_mae": 1.744932861856809,
+          "pair_rmse": 2.3997151689474823,
+          "ranking_accuracy": 0.9100588812561334,
+          "mean_regret": 0.30700307232001234,
+          "regret_over_1": 0.10389684486791807
+        }
+      },
+      {
+        "lo": 40,
+        "hi": 45,
+        "n": 7669,
+        "raw": {
+          "molecules": 7669,
+          "pair_mae": 2.367443352380304,
+          "pair_rmse": 3.256986507381877,
+          "ranking_accuracy": 0.8951974386339381,
+          "mean_regret": 0.39615512179139256,
+          "regret_over_1": 0.12557047855000653
+        },
+        "pair": {
+          "molecules": 7669,
+          "pair_mae": 2.0515080117715296,
+          "pair_rmse": 2.8146908628609184,
+          "ranking_accuracy": 0.9050160085378869,
+          "mean_regret": 0.3505721357889229,
+          "regret_over_1": 0.11526926587560307
+        },
+        "direct": {
+          "molecules": 7669,
+          "pair_mae": 2.0448999392366103,
+          "pair_rmse": 2.8040939058250554,
+          "ranking_accuracy": 0.9068303094983992,
+          "mean_regret": 0.3425215083791899,
+          "regret_over_1": 0.11240057373842743
+        }
+      },
+      {
+        "lo": 45,
+        "hi": 50,
+        "n": 2961,
+        "raw": {
+          "molecules": 2961,
+          "pair_mae": 2.819898562225376,
+          "pair_rmse": 3.8545758822240628,
+          "ranking_accuracy": 0.8961279238800053,
+          "mean_regret": 0.4417751856147142,
+          "regret_over_1": 0.12529550827423167
+        },
+        "pair": {
+          "molecules": 2961,
+          "pair_mae": 2.416732222286002,
+          "pair_rmse": 3.3200799792980273,
+          "ranking_accuracy": 0.9019426456984274,
+          "mean_regret": 0.39692512898772264,
+          "regret_over_1": 0.11854103343465046
+        },
+        "direct": {
+          "molecules": 2961,
+          "pair_mae": 2.4227408260004792,
+          "pair_rmse": 3.3226251319610323,
+          "ranking_accuracy": 0.9019426456984274,
+          "mean_regret": 0.39602035365804367,
+          "regret_over_1": 0.1198919284025667
+        }
+      },
+      {
+        "lo": 50,
+        "hi": 1000,
+        "n": 4267,
+        "raw": {
+          "molecules": 4267,
+          "pair_mae": 4.12209876632535,
+          "pair_rmse": 5.773692295245463,
+          "ranking_accuracy": 0.8850734590976267,
+          "mean_regret": 0.6611468182752406,
+          "regret_over_1": 0.15186313569252402
+        },
+        "pair": {
+          "molecules": 4267,
+          "pair_mae": 3.581817978249775,
+          "pair_rmse": 5.09738783654125,
+          "ranking_accuracy": 0.8862035990611145,
+          "mean_regret": 0.6170051511621986,
+          "regret_over_1": 0.14717600187485352
+        },
+        "direct": {
+          "molecules": 4267,
+          "pair_mae": 3.607225760646346,
+          "pair_rmse": 5.12724716212895,
+          "ranking_accuracy": 0.8861166652177693,
+          "mean_regret": 0.6340061217267743,
+          "regret_over_1": 0.15092570892898993
+        }
+      }
+    ],
+    "trials": [
+      {
+        "kind": "linear",
+        "alpha": 100,
+        "shrink": 0,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4957207909143673,
+          "pair_rmse": 2.172546472104935,
+          "ranking_accuracy": 0.8958928040204822,
+          "mean_regret": 0.30151942412240623,
+          "regret_over_1": 0.1024755253476336
+        }
+      },
+      {
+        "kind": "linear",
+        "alpha": 100,
+        "shrink": 0.25,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.441702316787125,
+          "pair_rmse": 2.0945268373606565,
+          "ranking_accuracy": 0.9002538119259957,
+          "mean_regret": 0.2870928432133445,
+          "regret_over_1": 0.09779884018207895
+        }
+      },
+      {
+        "kind": "linear",
+        "alpha": 100,
+        "shrink": 0.5,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.400737227258151,
+          "pair_rmse": 2.03478541109697,
+          "ranking_accuracy": 0.9031273933325316,
+          "mean_regret": 0.2777832682696341,
+          "regret_over_1": 0.0950177714036291
+        }
+      },
+      {
+        "kind": "linear",
+        "alpha": 100,
+        "shrink": 1,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.3621038809655337,
+          "pair_rmse": 1.976270010968372,
+          "ranking_accuracy": 0.9056845010158806,
+          "mean_regret": 0.2699984492727178,
+          "regret_over_1": 0.09243624119224293
+        }
+      },
+      {
+        "kind": "linear",
+        "alpha": 1000,
+        "shrink": 0,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4957207909143673,
+          "pair_rmse": 2.172546472104935,
+          "ranking_accuracy": 0.8958928040204822,
+          "mean_regret": 0.30151942412240623,
+          "regret_over_1": 0.1024755253476336
+        }
+      },
+      {
+        "kind": "linear",
+        "alpha": 1000,
+        "shrink": 0.25,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4453505903750312,
+          "pair_rmse": 2.0999529992830746,
+          "ranking_accuracy": 0.8995322518371299,
+          "mean_regret": 0.2891536784315733,
+          "regret_over_1": 0.09855958096900917
+        }
+      },
+      {
+        "kind": "linear",
+        "alpha": 1000,
+        "shrink": 0.5,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4070821905204622,
+          "pair_rmse": 2.0443659459185533,
+          "ranking_accuracy": 0.9020513826736966,
+          "mean_regret": 0.28043867711418075,
+          "regret_over_1": 0.09580345451144229
+        }
+      },
+      {
+        "kind": "linear",
+        "alpha": 1000,
+        "shrink": 1,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.3706278437817625,
+          "pair_rmse": 1.9894839662012154,
+          "ranking_accuracy": 0.9041274502978017,
+          "mean_regret": 0.27379036663990997,
+          "regret_over_1": 0.09378312651992268
+        }
+      },
+      {
+        "kind": "linear",
+        "alpha": 10000,
+        "shrink": 0,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4957207909143673,
+          "pair_rmse": 2.172546472104935,
+          "ranking_accuracy": 0.8958928040204822,
+          "mean_regret": 0.30151942412240623,
+          "regret_over_1": 0.1024755253476336
+        }
+      },
+      {
+        "kind": "linear",
+        "alpha": 10000,
+        "shrink": 0.25,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4495044380768565,
+          "pair_rmse": 2.106557893343133,
+          "ranking_accuracy": 0.8991778012671607,
+          "mean_regret": 0.290965731939471,
+          "regret_over_1": 0.09894618694269502
+        }
+      },
+      {
+        "kind": "linear",
+        "alpha": 10000,
+        "shrink": 0.5,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4137923113142603,
+          "pair_rmse": 2.0555839559515268,
+          "ranking_accuracy": 0.9012412099423385,
+          "mean_regret": 0.28372009195609826,
+          "regret_over_1": 0.09673879154455323
+        }
+      },
+      {
+        "kind": "linear",
+        "alpha": 10000,
+        "shrink": 1,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.3773297100721429,
+          "pair_rmse": 2.0029322644834258,
+          "ranking_accuracy": 0.9031147343836041,
+          "mean_regret": 0.27684778301769475,
+          "regret_over_1": 0.09431938641890628
+        }
+      },
+      {
+        "kind": "linear",
+        "alpha": 100000,
+        "shrink": 0,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4957207909143673,
+          "pair_rmse": 2.172546472104935,
+          "ranking_accuracy": 0.8958928040204822,
+          "mean_regret": 0.30151942412240623,
+          "regret_over_1": 0.1024755253476336
+        }
+      },
+      {
+        "kind": "linear",
+        "alpha": 100000,
+        "shrink": 0.25,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4626275444285717,
+          "pair_rmse": 2.1258245109664946,
+          "ranking_accuracy": 0.8980638137615434,
+          "mean_regret": 0.2951722317079758,
+          "regret_over_1": 0.10025565878905032
+        }
+      },
+      {
+        "kind": "linear",
+        "alpha": 100000,
+        "shrink": 0.5,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4346117618293206,
+          "pair_rmse": 2.086511855727915,
+          "ranking_accuracy": 0.8993930033989278,
+          "mean_regret": 0.289954949625917,
+          "regret_over_1": 0.09869676373386543
+        }
+      },
+      {
+        "kind": "linear",
+        "alpha": 100000,
+        "shrink": 1,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.3953730745395114,
+          "pair_rmse": 2.031754427463663,
+          "ranking_accuracy": 0.901228550993411,
+          "mean_regret": 0.2837018944858942,
+          "regret_over_1": 0.09672632038411175
+        }
+      },
+      {
+        "kind": "nonlinear",
+        "alpha": 100,
+        "shrink": 0,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4957207909143673,
+          "pair_rmse": 2.172546472104935,
+          "ranking_accuracy": 0.8958928040204822,
+          "mean_regret": 0.30151942412240623,
+          "regret_over_1": 0.1024755253476336
+        }
+      },
+      {
+        "kind": "nonlinear",
+        "alpha": 100,
+        "shrink": 0.25,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4370623505472644,
+          "pair_rmse": 2.087330524179087,
+          "ranking_accuracy": 0.9011715857232374,
+          "mean_regret": 0.2843794585034843,
+          "regret_over_1": 0.09707551287647316
+        }
+      },
+      {
+        "kind": "nonlinear",
+        "alpha": 100,
+        "shrink": 0.5,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.3920288102371217,
+          "pair_rmse": 2.022114849760843,
+          "ranking_accuracy": 0.9047603977441753,
+          "mean_regret": 0.2728717171540279,
+          "regret_over_1": 0.09334663590447091
+        }
+      },
+      {
+        "kind": "nonlinear",
+        "alpha": 100,
+        "shrink": 1,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.3488045006438683,
+          "pair_rmse": 1.9590751840469942,
+          "ranking_accuracy": 0.90814033710781,
+          "mean_regret": 0.2630892172175656,
+          "regret_over_1": 0.08994200910394712
+        }
+      },
+      {
+        "kind": "nonlinear",
+        "alpha": 1000,
+        "shrink": 0,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4957207909143673,
+          "pair_rmse": 2.172546472104935,
+          "ranking_accuracy": 0.8958928040204822,
+          "mean_regret": 0.30151942412240623,
+          "regret_over_1": 0.1024755253476336
+        }
+      },
+      {
+        "kind": "nonlinear",
+        "alpha": 1000,
+        "shrink": 0.25,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.44341802495065,
+          "pair_rmse": 2.096201305649658,
+          "ranking_accuracy": 0.90005759821762,
+          "mean_regret": 0.28748751676498124,
+          "regret_over_1": 0.09798590758870113
+        }
+      },
+      {
+        "kind": "nonlinear",
+        "alpha": 1000,
+        "shrink": 0.5,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4033592726074458,
+          "pair_rmse": 2.0376513899991986,
+          "ranking_accuracy": 0.9028678848795184,
+          "mean_regret": 0.2775769197799631,
+          "regret_over_1": 0.0950801272058365
+        }
+      },
+      {
+        "kind": "nonlinear",
+        "alpha": 1000,
+        "shrink": 1,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.3642397739250993,
+          "pair_rmse": 1.9797813851287074,
+          "ranking_accuracy": 0.9050958598907533,
+          "mean_regret": 0.27126138854342674,
+          "regret_over_1": 0.09262330859886513
+        }
+      },
+      {
+        "kind": "nonlinear",
+        "alpha": 10000,
+        "shrink": 0,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4957207909143673,
+          "pair_rmse": 2.172546472104935,
+          "ranking_accuracy": 0.8958928040204822,
+          "mean_regret": 0.30151942412240623,
+          "regret_over_1": 0.1024755253476336
+        }
+      },
+      {
+        "kind": "nonlinear",
+        "alpha": 10000,
+        "shrink": 0.25,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4485225413733303,
+          "pair_rmse": 2.1046787349181284,
+          "ranking_accuracy": 0.8992790728585806,
+          "mean_regret": 0.29056641028140706,
+          "regret_over_1": 0.09898360042401945
+        }
+      },
+      {
+        "kind": "nonlinear",
+        "alpha": 10000,
+        "shrink": 0.5,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4120687696684942,
+          "pair_rmse": 2.0522523794550978,
+          "ranking_accuracy": 0.9016146489356989,
+          "mean_regret": 0.282747355943937,
+          "regret_over_1": 0.09643948369395772
+        }
+      },
+      {
+        "kind": "nonlinear",
+        "alpha": 10000,
+        "shrink": 1,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.3748890993265117,
+          "pair_rmse": 1.99823243805841,
+          "ranking_accuracy": 0.9033679133621535,
+          "mean_regret": 0.27669741166706774,
+          "regret_over_1": 0.0943069152584648
+        }
+      },
+      {
+        "kind": "nonlinear",
+        "alpha": 100000,
+        "shrink": 0,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4957207909143673,
+          "pair_rmse": 2.172546472104935,
+          "ranking_accuracy": 0.8958928040204822,
+          "mean_regret": 0.30151942412240623,
+          "regret_over_1": 0.1024755253476336
+        }
+      },
+      {
+        "kind": "nonlinear",
+        "alpha": 100000,
+        "shrink": 0.25,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4601830466289858,
+          "pair_rmse": 2.1224305348796952,
+          "ranking_accuracy": 0.8981840737763543,
+          "mean_regret": 0.29468946244680716,
+          "regret_over_1": 0.10010600486375257
+        }
+      },
+      {
+        "kind": "nonlinear",
+        "alpha": 100000,
+        "shrink": 0.5,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4306248179007637,
+          "pair_rmse": 2.0808869543186814,
+          "ranking_accuracy": 0.8999183497794179,
+          "mean_regret": 0.28858233978658604,
+          "regret_over_1": 0.09817297499532332
+        }
+      },
+      {
+        "kind": "nonlinear",
+        "alpha": 100000,
+        "shrink": 1,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.3912712848331035,
+          "pair_rmse": 2.0255188513492492,
+          "ranking_accuracy": 0.9017918742206834,
+          "mean_regret": 0.2817812098170465,
+          "regret_over_1": 0.09622747396645258
+        }
+      },
+      {
+        "kind": "interaction",
+        "alpha": 100,
+        "shrink": 0,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4957207909143673,
+          "pair_rmse": 2.172546472104935,
+          "ranking_accuracy": 0.8958928040204822,
+          "mean_regret": 0.30151942412240623,
+          "regret_over_1": 0.1024755253476336
+        }
+      },
+      {
+        "kind": "interaction",
+        "alpha": 100,
+        "shrink": 0.25,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4195035262260776,
+          "pair_rmse": 2.0603600834177564,
+          "ranking_accuracy": 0.9032349943984151,
+          "mean_regret": 0.2778070300349157,
+          "regret_over_1": 0.09489305979921432
+        }
+      },
+      {
+        "kind": "interaction",
+        "alpha": 100,
+        "shrink": 0.5,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.3621792494886964,
+          "pair_rmse": 1.975333055928026,
+          "ranking_accuracy": 0.9081973023779836,
+          "mean_regret": 0.2615948860634256,
+          "regret_over_1": 0.08979235517864938
+        }
+      },
+      {
+        "kind": "interaction",
+        "alpha": 100,
+        "shrink": 1,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.3148846399858998,
+          "pair_rmse": 1.90022346703979,
+          "ranking_accuracy": 0.9113240627630688,
+          "mean_regret": 0.2521357450962138,
+          "regret_over_1": 0.0866122092660722
+        }
+      },
+      {
+        "kind": "interaction",
+        "alpha": 1000,
+        "shrink": 0,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4957207909143673,
+          "pair_rmse": 2.172546472104935,
+          "ranking_accuracy": 0.8958928040204822,
+          "mean_regret": 0.30151942412240623,
+          "regret_over_1": 0.1024755253476336
+        }
+      },
+      {
+        "kind": "interaction",
+        "alpha": 1000,
+        "shrink": 0.25,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4257052902559713,
+          "pair_rmse": 2.069118536970956,
+          "ranking_accuracy": 0.9021210068927977,
+          "mean_regret": 0.2815688480588346,
+          "regret_over_1": 0.09611523352247926
+        }
+      },
+      {
+        "kind": "interaction",
+        "alpha": 1000,
+        "shrink": 0.5,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.3732352794883396,
+          "pair_rmse": 1.99066812067365,
+          "ranking_accuracy": 0.9063744137324278,
+          "mean_regret": 0.2666368681399022,
+          "regret_over_1": 0.09151337531957349
+        }
+      },
+      {
+        "kind": "interaction",
+        "alpha": 1000,
+        "shrink": 1,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.3291572637368037,
+          "pair_rmse": 1.9200051458447505,
+          "ranking_accuracy": 0.9089441803647044,
+          "mean_regret": 0.25799253117705584,
+          "regret_over_1": 0.08857018145538442
+        }
+      },
+      {
+        "kind": "interaction",
+        "alpha": 10000,
+        "shrink": 0,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4957207909143673,
+          "pair_rmse": 2.172546472104935,
+          "ranking_accuracy": 0.8958928040204822,
+          "mean_regret": 0.30151942412240623,
+          "regret_over_1": 0.1024755253476336
+        }
+      },
+      {
+        "kind": "interaction",
+        "alpha": 10000,
+        "shrink": 0.25,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4323831930569455,
+          "pair_rmse": 2.0799561577531067,
+          "ranking_accuracy": 0.9010196783361077,
+          "mean_regret": 0.28391713139234476,
+          "regret_over_1": 0.09690091663029245
+        }
+      },
+      {
+        "kind": "interaction",
+        "alpha": 10000,
+        "shrink": 0.5,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.3842784381388298,
+          "pair_rmse": 2.008795118622466,
+          "ranking_accuracy": 0.9044629124443797,
+          "mean_regret": 0.2730527932873589,
+          "regret_over_1": 0.09344640518800275
+        }
+      },
+      {
+        "kind": "interaction",
+        "alpha": 10000,
+        "shrink": 1,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.3397903781662164,
+          "pair_rmse": 1.9395052324175197,
+          "ranking_accuracy": 0.9074630833401902,
+          "mean_regret": 0.2641842747366693,
+          "regret_over_1": 0.09021637463365967
+        }
+      },
+      {
+        "kind": "interaction",
+        "alpha": 100000,
+        "shrink": 0,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4957207909143673,
+          "pair_rmse": 2.172546472104935,
+          "ranking_accuracy": 0.8958928040204822,
+          "mean_regret": 0.30151942412240623,
+          "regret_over_1": 0.1024755253476336
+        }
+      },
+      {
+        "kind": "interaction",
+        "alpha": 100000,
+        "shrink": 0.25,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4487549754660891,
+          "pair_rmse": 2.1044611554832113,
+          "ranking_accuracy": 0.8995892171073036,
+          "mean_regret": 0.28971061777247364,
+          "regret_over_1": 0.09863440793165804
+        }
+      },
+      {
+        "kind": "interaction",
+        "alpha": 100000,
+        "shrink": 0.5,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.410234756926845,
+          "pair_rmse": 2.048512541210062,
+          "ranking_accuracy": 0.9020703710970878,
+          "mean_regret": 0.28199894558133964,
+          "regret_over_1": 0.09594063727629856
+        }
+      },
+      {
+        "kind": "interaction",
+        "alpha": 100000,
+        "shrink": 1,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.3615309154707447,
+          "pair_rmse": 1.9769274821890577,
+          "ranking_accuracy": 0.9051654841098543,
+          "mean_regret": 0.2713506905604234,
+          "regret_over_1": 0.09300991457255098
+        }
+      }
+    ],
+    "scope": "same retrospective data and split; no external or scaffold holdout, DFT computational labels"
+  },
+  "ablation": {
+    "status": "complete",
+    "train": 37568,
+    "validation": 80185,
+    "test": 32424,
+    "baseline": {
+      "molecules": 32424,
+      "pair_mae": 2.4358533869106735,
+      "pair_rmse": 3.5120395713077373,
+      "ranking_accuracy": 0.8948071783123329,
+      "mean_regret": 0.4148959311035629,
+      "regret_over_1": 0.12472242783123612
+    },
+    "rows": [
+      {
+        "name": "energy_only",
+        "features": [
+          0
+        ],
+        "alpha": 100,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4321707882039696,
+          "pair_rmse": 2.084979048875287,
+          "ranking_accuracy": 0.8958928040204822,
+          "mean_regret": 0.30151942412240623,
+          "regret_over_1": 0.1024755253476336
+        },
+        "test": {
+          "molecules": 32424,
+          "pair_mae": 2.249897712012537,
+          "pair_rmse": 3.2642945192544666,
+          "ranking_accuracy": 0.8948071783123329,
+          "mean_regret": 0.4148959311035629,
+          "regret_over_1": 0.12472242783123612
+        },
+        "gain_pct": 0
+      },
+      {
+        "name": "all",
+        "features": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "alpha": 100,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.3219701870758676,
+          "pair_rmse": 1.9086057857763552,
+          "ranking_accuracy": 0.9101720984106689,
+          "mean_regret": 0.2554427850215714,
+          "regret_over_1": 0.08812121967949117
+        },
+        "test": {
+          "molecules": 32424,
+          "pair_mae": 2.1495065326252063,
+          "pair_rmse": 3.1195485680712927,
+          "ranking_accuracy": 0.903016418480336,
+          "mean_regret": 0.3769247297828501,
+          "regret_over_1": 0.1159634838391315
+        },
+        "gain_pct": 9.151982093368549
+      },
+      {
+        "name": "without_thermal",
+        "features": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "alpha": 1000,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.350628317218473,
+          "pair_rmse": 1.9596186227262027,
+          "ranking_accuracy": 0.9062478242431531,
+          "mean_regret": 0.26630894501517205,
+          "regret_over_1": 0.09148843299869053
+        },
+        "test": {
+          "molecules": 32424,
+          "pair_mae": 2.1646631921600834,
+          "pair_rmse": 3.142408013716016,
+          "ranking_accuracy": 0.9012218403970982,
+          "mean_regret": 0.38412821809724745,
+          "regret_over_1": 0.11695040710584752
+        },
+        "gain_pct": 7.415766388568279
+      },
+      {
+        "name": "without_geometry_dipole",
+        "features": [
+          0,
+          1,
+          2,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "alpha": 100,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.329146880371504,
+          "pair_rmse": 1.9200331204284389,
+          "ranking_accuracy": 0.9099062604831921,
+          "mean_regret": 0.25700195719658964,
+          "regret_over_1": 0.08850782565317702
+        },
+        "test": {
+          "molecules": 32424,
+          "pair_mae": 2.182658304992008,
+          "pair_rmse": 3.173985203653549,
+          "ranking_accuracy": 0.9023291332569683,
+          "mean_regret": 0.38309216659540063,
+          "regret_over_1": 0.11679620034542314
+        },
+        "gain_pct": 7.6654799731510685
+      },
+      {
+        "name": "without_orbital",
+        "features": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14
+        ],
+        "alpha": 100,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.3536079639359218,
+          "pair_rmse": 1.96016441724355,
+          "ranking_accuracy": 0.9069124190618453,
+          "mean_regret": 0.26736473253415527,
+          "regret_over_1": 0.09165055808442976
+        },
+        "test": {
+          "molecules": 32424,
+          "pair_mae": 2.2072762235981505,
+          "pair_rmse": 3.2055910125140437,
+          "ranking_accuracy": 0.8991854397352679,
+          "mean_regret": 0.3959135095162761,
+          "regret_over_1": 0.11981865284974093
+        },
+        "gain_pct": 4.5752248128335005
+      },
+      {
+        "name": "without_dispersion_polarizability",
+        "features": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "alpha": 1000,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.3301358272573154,
+          "pair_rmse": 1.9244487921709037,
+          "ranking_accuracy": 0.908545423473489,
+          "mean_regret": 0.25987631307276393,
+          "regret_over_1": 0.08919373947745837
+        },
+        "test": {
+          "molecules": 32424,
+          "pair_mae": 2.115720718185262,
+          "pair_rmse": 3.064295021983428,
+          "ranking_accuracy": 0.9037927962326587,
+          "mean_regret": 0.37208388979883894,
+          "regret_over_1": 0.1149765605724155
+        },
+        "gain_pct": 10.318742145976255
+      },
+      {
+        "name": "energy_plus_thermal",
+        "features": [
+          0,
+          1,
+          2,
+          7,
+          8,
+          9
+        ],
+        "alpha": 100,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.3707517969173497,
+          "pair_rmse": 1.9920625593522223,
+          "ranking_accuracy": 0.9045072187656259,
+          "mean_regret": 0.27644625468554634,
+          "regret_over_1": 0.09379559768036416
+        },
+        "test": {
+          "molecules": 32424,
+          "pair_mae": 2.2049309343475088,
+          "pair_rmse": 3.208658003372648,
+          "ranking_accuracy": 0.8986763395698104,
+          "mean_regret": 0.3986574120073281,
+          "regret_over_1": 0.12043547989143844
+        },
+        "gain_pct": 3.913877644700603
+      },
+      {
+        "name": "energy_plus_geometry_dipole",
+        "features": [
+          0,
+          3,
+          4,
+          5,
+          6
+        ],
+        "alpha": 100,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4123182462352428,
+          "pair_rmse": 2.0539022561512925,
+          "ranking_accuracy": 0.8984435822293675,
+          "mean_regret": 0.29371158849887247,
+          "regret_over_1": 0.09978175469227411
+        },
+        "test": {
+          "molecules": 32424,
+          "pair_mae": 2.2044896965459966,
+          "pair_rmse": 3.197380241004826,
+          "ranking_accuracy": 0.8966908489245259,
+          "mean_regret": 0.40277737687250487,
+          "regret_over_1": 0.12185418208734271
+        },
+        "gain_pct": 2.920866010622092
+      },
+      {
+        "name": "energy_plus_orbital",
+        "features": [
+          0,
+          10,
+          11,
+          12
+        ],
+        "alpha": 1000,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.3946295196196759,
+          "pair_rmse": 2.0191522440536436,
+          "ranking_accuracy": 0.8994879455158838,
+          "mean_regret": 0.28600683272625105,
+          "regret_over_1": 0.09849722516680177
+        },
+        "test": {
+          "molecules": 32424,
+          "pair_mae": 2.2054651738921636,
+          "pair_rmse": 3.190477148695982,
+          "ranking_accuracy": 0.8975308641975308,
+          "mean_regret": 0.3980968144120265,
+          "regret_over_1": 0.12142240315815446
+        },
+        "gain_pct": 4.0489952858426825
+      },
+      {
+        "name": "energy_plus_dispersion_polarizability",
+        "features": [
+          0,
+          13,
+          14
+        ],
+        "alpha": 100,
+        "validation": {
+          "molecules": 80185,
+          "pair_mae": 1.4092675761136495,
+          "pair_rmse": 2.0548702741391027,
+          "ranking_accuracy": 0.899342367603218,
+          "mean_regret": 0.29059932218974277,
+          "regret_over_1": 0.09877159069651431
+        },
+        "test": {
+          "molecules": 32424,
+          "pair_mae": 2.2895155643317358,
+          "pair_rmse": 3.3325793955324694,
+          "ranking_accuracy": 0.894578083237877,
+          "mean_regret": 0.4208678017583953,
+          "regret_over_1": 0.12413644214162349
+        },
+        "gain_pct": -1.4393659245941715
+      }
+    ],
+    "ablation_contrasts": [
+      {
+        "name": "without_thermal",
+        "regret_increase_without": 0.007203488314397394,
+        "nominal_group_ci95": [
+          -0.0008632235502411676,
+          0.015504664143673177
+        ]
+      },
+      {
+        "name": "without_geometry_dipole",
+        "regret_increase_without": 0.006167436812550574,
+        "nominal_group_ci95": [
+          -0.0027241906736337235,
+          0.01558277182915799
+        ]
+      },
+      {
+        "name": "without_orbital",
+        "regret_increase_without": 0.018988779733425987,
+        "nominal_group_ci95": [
+          0.012128836916195082,
+          0.026095250087761784
+        ]
+      },
+      {
+        "name": "without_dispersion_polarizability",
+        "regret_increase_without": -0.004840839984011147,
+        "nominal_group_ci95": [
+          -0.013314339260183983,
+          0.0040611670100487865
+        ]
+      }
+    ],
+    "scope": "Same retrospective group-disjoint QMugs split and computational labels as previous comparator; physical feature ablations, validation-selected alpha; multiple exploratory contrasts and no independent/scaffold/experimental claim."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "status": "complete",
+  "classes": 427494,
+  "planned": 427494,
+  "matrices": 643688947,
+  "planned_matrices": 643688947,
+  "survivors": 0,
+  "held": 0,
+  "levels": [
+    [
+      7,
+      11430,
+      86096078,
+      0,
+      0
+    ],
+    [
+      8,
+      62700,
+      175669508,
+      0,
+      0
+    ],
+    [
+      9,
+      353364,
+      381923361,
+      0,
+      0
+    ]
+  ],
+  "seconds": 3294.4782425999874,
+  "scope": "full labelled replay, no external proof review"
+}

@@ -9,7 +9,7 @@ namespace CoveringInvariants
 
 /-- Number of blocks containing both specified points. -/
 def mult {v : ℕ} (B : List (List (Fin v))) (x y : Fin v) : ℕ :=
-  (B.filter fun t => x ∈ t ∧ y ∈ t).length
+  (B.filter fun t => decide (x ∈ t ∧ y ∈ t)).length
 
 /-- Ordered pairs of distinct points whose multiplicity is one. -/
 abbrev OncePairs {v : ℕ} (B : List (List (Fin v))) :=
@@ -147,5 +147,28 @@ theorem no_pairIso63 : ¬ PairIso CoveringWitnesses.blocks63 prior63 := by
   omega
 
 #print axioms no_pairIso63
+
+/-- Isomorphism of block families, ignoring the order of blocks and the order
+of points inside each block. -/
+def BlockIso {v : ℕ} (A B : List (List (Fin v))) : Prop :=
+  ∃ e : Fin v ≃ Fin v,
+    (A.map fun t => t.toFinset.map e.toEmbedding).Perm (B.map List.toFinset)
+
+theorem pairIso_of_blockIso {v : ℕ} {A B : List (List (Fin v))}
+    (h : BlockIso A B) : PairIso A B := by
+  rcases h with ⟨e, he⟩
+  refine ⟨e, ?_⟩
+  intro x y
+  have hf := (he.filter (fun t : Finset (Fin v) => decide (e x ∈ t ∧ e y ∈ t))).length_eq
+  simpa [mult, List.filter_map, Function.comp_def] using hf
+
+theorem no_blockIso58 : ¬ BlockIso CoveringWitnesses.blocks58 prior58 :=
+  fun h => no_pairIso58 (pairIso_of_blockIso h)
+
+theorem no_blockIso63 : ¬ BlockIso CoveringWitnesses.blocks63 prior63 :=
+  fun h => no_pairIso63 (pairIso_of_blockIso h)
+
+#print axioms no_blockIso58
+#print axioms no_blockIso63
 
 end CoveringInvariants

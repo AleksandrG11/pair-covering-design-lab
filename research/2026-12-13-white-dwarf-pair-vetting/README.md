@@ -14,8 +14,8 @@ The 24 rotated-catalogue controls yielded no eligible unique pairs; this is not 
 
 ## External verification
 
-1. [Heyl 2024, White-Dwarf Wide Binaries from Gaia EDR3](https://doi.org/10.5281/zenodo.12803292): retrieved all three binary FITS files; verified published MD5 checksums. Read exact signed 64-bit source identifiers as integers, not floating point.
-2. [El-Badry, Rix & Heintz 2021](https://doi.org/10.1093/mnras/stab323): queried the full 1,817,594-row binary catalogue via [CDS VizieR J/MNRAS/506/2269/catalog](https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J%2FMNRAS%2F506%2F2269%2Fcatalog), 13 December 2026. Both members of all seven remaining pairs were included in the Source1 filter, so either orientation could match.
+1. [Heyl 2024, White-Dwarf Wide Binaries from Gaia EDR3](https://doi.org/10.5281/zenodo.12803292) — retrieved all three binary FITS files; verified published MD5 checksums. Read exact signed 64-bit source identifiers as integers, not floating point.
+2. [El-Badry, Rix & Heintz 2021](https://doi.org/10.1093/mnras/stab323) — queried the full 1,817,594-row binary catalogue via [CDS VizieR J/MNRAS/506/2269/catalog](https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J%2FMNRAS%2F506%2F2269%2Fcatalog), 13 December 2026. Both members of all seven remaining pairs were included in the Source1 filter, so either orientation could match.
 
 | Stage | All pairs | Robust pairs |
 |---|---:|---:|

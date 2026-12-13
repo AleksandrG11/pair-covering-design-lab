@@ -1,0 +1,156 @@
+{
+  "local_square_census": {
+    "status": "complete",
+    "orders": 33332,
+    "planned": 33332,
+    "histogram": {
+      "0": 90,
+      "24": 2,
+      "36": 33240
+    },
+    "exceptions": [
+      {
+        "n": 6,
+        "mu": 21,
+        "cutoff": 24,
+        "tests": [
+          {
+            "parity": 0,
+            "polynomial": [
+              1,
+              0,
+              -12,
+              16
+            ],
+            "min_cost": 12,
+            "active_costs": [
+              [
+                12,
+                4
+              ],
+              [
+                12,
+                6
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "n": 192,
+        "mu": 592896,
+        "cutoff": 24,
+        "tests": [
+          {
+            "parity": 0,
+            "polynomial": [
+              1,
+              0,
+              -16,
+              16,
+              52,
+              -64,
+              -48,
+              64
+            ],
+            "min_cost": 16,
+            "active_costs": [
+              [
+                16,
+                8
+              ]
+            ]
+          },
+          {
+            "parity": 0,
+            "polynomial": [
+              1,
+              0,
+              -12,
+              16
+            ],
+            "min_cost": 12,
+            "active_costs": [
+              [
+                12,
+                4
+              ],
+              [
+                12,
+                6
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "exact_tests": 5,
+    "manifest": {
+      "source_sha": [
+        "4d4d6a2ddf879c7fa3811283eccb02e3bb66967b5056900e43dfb790ccd6bafb",
+        "bc10435b91e4f379cbd4a6a895d5801542e460f4bcb4269b298a65e2ff404205"
+      ],
+      "profiles": 20757,
+      "distinct_tests": 18573,
+      "primes": [
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83,
+        89,
+        97,
+        101,
+        103,
+        107,
+        109,
+        113,
+        127,
+        131,
+        137,
+        139,
+        149,
+        151
+      ],
+      "scope": "Exact square condition for cost<=16; not sufficient for realization; all profiles independently matched."
+    }
+  },
+  "final_local_census": {
+    "status": "complete_internal_computational_certificate",
+    "orders": 33332,
+    "variance_cutoff_histogram": {
+      "0": 90,
+      "24": 1,
+      "36": 33241
+    },
+    "order192_upper": "3866136978032560350753761926375357272196826458717835092350879878467295455802962412765159777245122876086671302745467812677816369626520032507027692930034197203378964326165641201202070431854012878068305729178503961812314633281711717268948544750552028439688478027940264828931340802687600617000947805111348521267327651016407741738541215573325948839262569237944796853389697008789029472368471755857054925722104465264073578652058425771575273048279949621960870661800263582401102714797939974957363154409874966195667527150767871824372921340575393743857259250119009600",
+    "order192_prior_upper": "3866136978043558407583707121735444240890415303144984150847828578053025035699147378549379465692050029119949725272239169135146019519413766719909219036792368796219518309486116954344878672109731751160465909113960307150077035289209769001523516840061200634517752622496223691348778128428511675120300126475576384237802964892643653263338697947017176084899843674511174179807656909251322661411767692283366606699550891351725565638467687079051719911186985593406984991567197361513050386344438092397664070877408227086962700686894192135008685227928594731514385934928405280",
+    "source_sha": {
+      "latin_cost16_census100k\\summary.json": "09346862ca23536babc3c4f195bc980199348d7b68cd69fff1208af5f621367c",
+      "latin_cost16_reproducibility\\summary.json": "2a9ebec142542a28c1c77dec598fd892b158cc4e71cbbc76e308c5700c1c8788",
+      "latin_order192_certificate\\summary.json": "e6dc34ecc9cb98781d52aef751031c0bbee60dab6e8175f43161a490f894bf6a",
+      "latin_order192_cost16\\summary.json": "a26c4aca08467f1766e8589d3ebf2ab5ddd60d622b31b365cd37b309ecd325f3",
+      "latin_order192_cost16_exact\\summary.json": "3da8e75d9487c10e3bed54906e92361ab5124058e4fc87c446bbff6f91644400",
+      "latin_cost16_modular_progressions\\summary.json": "73ed71f6ade22f61cf3d9f9287badad14f5fc1b5d39a35c786db5e4e2e85acff"
+    },
+    "scope": "Finite census of even integral-mean orders 6 through 100000. Cost16 profile classification, square condition, and rational obstructions at 192. No proof of exact maxima or world priority."
+  },
+  "scope": "Internal source-hash and aggregate record. This release does not include the full 100000-order replay, the complete census archive or an independent proof of exhaustion."
+}

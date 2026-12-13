@@ -1,0 +1,289 @@
+{
+  "date": "2026-12-13",
+  "service": "https://certxiv.org/api/v1/audit",
+  "requested_tcb": "TCB-3",
+  "scope": "Public preflight/reference check only. Not a submission, publication, proof replay, endorsement, or peer review.",
+  "results": [
+    {
+      "record": "2026-12-13-latin-alternating-cycle-obstruction",
+      "passed": true,
+      "earned_tcb": "TCB-3",
+      "proof_system": null,
+      "merkle_root": "c52fdbe40399d82984faaf3b65ad83d08520140acde74be74547c07c47853483",
+      "citation_summary": {
+        "total": 0,
+        "verified": 0,
+        "ghost_or_mismatch": 0,
+        "unresolved": 0,
+        "unparsed": 0,
+        "lookup_failed": 0
+      },
+      "findings": [],
+      "citations": [],
+      "unparsed_lines": [],
+      "artifact": null,
+      "source_commit": "b3f9137fb5f4230a995dc58bda4d6d481c699f08",
+      "source_sha256": "7226d8ae7c90a0a2591c9f1f08d4f1855333608847ebca31d05f5015e25ed768"
+    },
+    {
+      "record": "2026-12-13-ising-winding-analytic",
+      "passed": true,
+      "earned_tcb": "TCB-3",
+      "proof_system": null,
+      "merkle_root": "c8763d45ca4f8e1202806a2edbf25c818836150a6a5778dcc5de88740787bb60",
+      "citation_summary": {
+        "total": 1,
+        "verified": 1,
+        "ghost_or_mismatch": 0,
+        "unresolved": 0,
+        "unparsed": 0,
+        "lookup_failed": 0
+      },
+      "findings": [],
+      "citations": [
+        {
+          "cite_key": "inline-arxiv:2407.03100",
+          "raw_title": null,
+          "doi": null,
+          "arxiv_id": "2407.03100",
+          "status": "verified",
+          "resolved_title": "The boundary disorder correlation for the Ising model on a cylinder",
+          "resolver": "arxiv",
+          "similarity": 1
+        }
+      ],
+      "unparsed_lines": [],
+      "artifact": null,
+      "source_commit": "944c4ba05c45dba646f345efa8edd965fe684522",
+      "source_sha256": "1bb5e064f7b8a2c6e90d7505e0c06316ef9a540fb38d6f011e7f0a9c48814f4b"
+    },
+    {
+      "record": "2026-12-13-latin-cost16-classification",
+      "passed": true,
+      "earned_tcb": "TCB-3",
+      "proof_system": null,
+      "merkle_root": "b78cb15502b761324fcd69b442f51a084fc642d1da3e233ee14abf5e8f2210dc",
+      "citation_summary": {
+        "total": 0,
+        "verified": 0,
+        "ghost_or_mismatch": 0,
+        "unresolved": 0,
+        "unparsed": 0,
+        "lookup_failed": 0
+      },
+      "findings": [],
+      "citations": [],
+      "unparsed_lines": [],
+      "artifact": null,
+      "source_commit": "a2a08fe7e4118569ea0dfe2185945b3e6013646d",
+      "source_sha256": "15d2ed67d0c23c5792714e69ddb4caaea99f0c67673cd3215fa31cb1067b89f4"
+    },
+    {
+      "record": "2026-12-13-white-dwarf-pair-vetting",
+      "passed": true,
+      "earned_tcb": "TCB-3",
+      "proof_system": null,
+      "merkle_root": "b332783e50dd590d0dc80eadec1e94ad01687a19c1d3e90d27968e5a0f69c539",
+      "citation_summary": {
+        "total": 3,
+        "verified": 3,
+        "ghost_or_mismatch": 0,
+        "unresolved": 0,
+        "unparsed": 0,
+        "lookup_failed": 0
+      },
+      "findings": [],
+      "citations": [
+        {
+          "cite_key": "inline-doi:10.1093/mnras/stab2672",
+          "raw_title": null,
+          "doi": "10.1093/mnras/stab2672",
+          "doi_url": "https://doi.org/10.1093/mnras/stab2672",
+          "arxiv_id": null,
+          "status": "verified",
+          "resolved_title": "A catalogue of white dwarfs in Gaia EDR3",
+          "resolver": "crossref",
+          "similarity": 1
+        },
+        {
+          "cite_key": "inline-doi:10.5281/zenodo.12803292",
+          "raw_title": null,
+          "doi": "10.5281/zenodo.12803292",
+          "doi_url": "https://doi.org/10.5281/zenodo.12803292",
+          "arxiv_id": null,
+          "status": "verified",
+          "resolved_title": "White-Dwarf Wide Binaries from Gaia EDR3",
+          "resolver": "zenodo",
+          "similarity": 1
+        },
+        {
+          "cite_key": "inline-doi:10.1093/mnras/stab323",
+          "raw_title": null,
+          "doi": "10.1093/mnras/stab323",
+          "doi_url": "https://doi.org/10.1093/mnras/stab323",
+          "arxiv_id": null,
+          "status": "verified",
+          "resolved_title": "A million binaries from Gaia eDR3: sample selection and validation of Gaia parallax uncertainties",
+          "resolver": "crossref",
+          "similarity": 1
+        }
+      ],
+      "unparsed_lines": [],
+      "artifact": null,
+      "source_commit": "5c49a7e91699d413f36b6611be9f79ec78c898fa",
+      "source_sha256": "8453ff681a76ca64a32ddce563b4ef4d435d54e9265db3ec171f8e41dc7d9b0f"
+    },
+    {
+      "record": "2026-12-13-qmugs-composition-comparators",
+      "passed": true,
+      "earned_tcb": "TCB-3",
+      "proof_system": null,
+      "merkle_root": "155973ee6edd7aa3f55ced23f9b1c28bb93e6e7c860c9cf457ee946cbccdb46d",
+      "citation_summary": {
+        "total": 1,
+        "verified": 1,
+        "ghost_or_mismatch": 0,
+        "unresolved": 0,
+        "unparsed": 0,
+        "lookup_failed": 0
+      },
+      "findings": [],
+      "citations": [
+        {
+          "cite_key": "inline-doi:10.1038/s41597-022-01390-7",
+          "raw_title": null,
+          "doi": "10.1038/s41597-022-01390-7",
+          "doi_url": "https://doi.org/10.1038/s41597-022-01390-7",
+          "arxiv_id": null,
+          "status": "verified",
+          "resolved_title": "QMugs, quantum mechanical properties of drug-like molecules",
+          "resolver": "crossref",
+          "similarity": 1
+        }
+      ],
+      "unparsed_lines": [],
+      "artifact": null,
+      "source_commit": "f43797c4c66af3caf0fd6fd038de4e17b462e369",
+      "source_sha256": "340d384462b57c1eda1c12d28e39a0fd47e6e6069ca5308fed5cbe1d8ab6903c"
+    },
+    {
+      "record": "2026-12-13-weo-revision-decomposition",
+      "passed": true,
+      "earned_tcb": "TCB-3",
+      "proof_system": null,
+      "merkle_root": "f90d1fc6136f5b24d41f89457b2baeb2437bc6f6adfb6a3cf95d8192031b2779",
+      "citation_summary": {
+        "total": 0,
+        "verified": 0,
+        "ghost_or_mismatch": 0,
+        "unresolved": 0,
+        "unparsed": 0,
+        "lookup_failed": 0
+      },
+      "findings": [],
+      "citations": [],
+      "unparsed_lines": [],
+      "artifact": null,
+      "source_commit": "63d28546b196663346aae9fe9d301f1125e3fef2",
+      "source_sha256": "78b13a9859a04cce4562e9c45e28544e568372139f4cc76469800a3cd8591a4b"
+    },
+    {
+      "record": "2026-12-13-population-grid-aggregation",
+      "passed": true,
+      "earned_tcb": "TCB-3",
+      "proof_system": null,
+      "merkle_root": "d7c638b2ad9bbc6de4414b300366e84670f4fa2c3cb035efd66a661a6b8baf3c",
+      "citation_summary": {
+        "total": 2,
+        "verified": 2,
+        "ghost_or_mismatch": 0,
+        "unresolved": 0,
+        "unparsed": 0,
+        "lookup_failed": 0
+      },
+      "findings": [],
+      "citations": [
+        {
+          "cite_key": "inline-doi:10.1002/9781118526729.ch3",
+          "raw_title": null,
+          "doi": "10.1002/9781118526729.ch3",
+          "doi_url": "https://doi.org/10.1002/9781118526729.ch3",
+          "arxiv_id": null,
+          "status": "verified",
+          "resolved_title": "The Modifiable Areal Unit Problem",
+          "resolver": "crossref",
+          "similarity": 1
+        },
+        {
+          "cite_key": "inline-doi:10.5194/essd-11-1385-2019",
+          "raw_title": null,
+          "doi": "10.5194/essd-11-1385-2019",
+          "doi_url": "https://doi.org/10.5194/essd-11-1385-2019",
+          "arxiv_id": null,
+          "status": "verified",
+          "resolved_title": "The spatial allocation of population: a review of large-scale gridded population data products and their fitness for use",
+          "resolver": "crossref",
+          "similarity": 1
+        }
+      ],
+      "unparsed_lines": [],
+      "artifact": null,
+      "source_commit": "a7a2a15e993f82bd67d163fabe8dc16851ce2dc4",
+      "source_sha256": "2a57d7786fd5e3b68e8e392d56a5cf382348949fd203274e19604445043745e3"
+    },
+    {
+      "record": "2026-12-13-seismic-magnitude-marks",
+      "passed": true,
+      "earned_tcb": "TCB-3",
+      "proof_system": null,
+      "merkle_root": "f2e8876f9e95912282cee8dce75e7eb892df0eab181d8fc0df33d4657d391dd4",
+      "citation_summary": {
+        "total": 1,
+        "verified": 1,
+        "ghost_or_mismatch": 0,
+        "unresolved": 0,
+        "unparsed": 0,
+        "lookup_failed": 0
+      },
+      "findings": [],
+      "citations": [
+        {
+          "cite_key": "inline-doi:10.1007/s00024-010-0074-4",
+          "raw_title": null,
+          "doi": "10.1007/s00024-010-0074-4",
+          "doi_url": "https://doi.org/10.1007/s00024-010-0074-4",
+          "arxiv_id": null,
+          "status": "verified",
+          "resolved_title": "Earthquake Forecasting in Diverse Tectonic Zones of the Globe",
+          "resolver": "crossref",
+          "similarity": 1
+        }
+      ],
+      "unparsed_lines": [],
+      "artifact": null,
+      "source_commit": "799a44ea3c3abb4c689af93090a98b438bd6b41e",
+      "source_sha256": "9bda4fe3bfcafa0bf3bc222f071c9f65ee3089f9d29e9d899d66f013cac4f2b5"
+    },
+    {
+      "record": "2026-12-13-order192-gram-obstruction",
+      "passed": true,
+      "earned_tcb": "TCB-3",
+      "proof_system": null,
+      "merkle_root": "202ebfafe26379e7e6e5405f86713ec574f09709f06721507c7b839cfe2bec9e",
+      "citation_summary": {
+        "total": 0,
+        "verified": 0,
+        "ghost_or_mismatch": 0,
+        "unresolved": 0,
+        "unparsed": 0,
+        "lookup_failed": 0
+      },
+      "findings": [],
+      "citations": [],
+      "unparsed_lines": [],
+      "artifact": null,
+      "source_commit": "0eb97e11ee5428cd90c6fd606f7b6ad7a29f722e",
+      "source_sha256": "e78c9aa32cfe9f10edf204bc3e709898b8ba3f3239c5847c1b9f969b93c2ca1c"
+    }
+  ]
+}

@@ -72,3 +72,17 @@ All numbers in this table were recomputed using integer arithmetic in the curren
 [Portable enumeration and square-condition test](replay.js): Node.js 18+, no external dependencies. Run node replay.js 8 for a small control, node replay.js 16 for full enumeration (expensive). The new port was tested through cost 8, matching the counts 1,2,8; its full run has not been executed. The two original HP implementations completed cost 16. Stored original summary SHA-256 values: `bc10435b91e4f379cbd4a6a895d5801542e460f4bcb4269b298a65e2ff404205`, `4d4d6a2ddf879c7fa3811283eccb02e3bb66967b5056900e43dfb790ccd6bafb`. Original archives are not yet mirrored. Literature comparison beyond [OEIS A309985](https://oeis.org/A309985) and the [Latin determinant discussion](https://math.stackexchange.com/questions/885481/maximum-determinant-of-latin-squares) remains necessary.
 
 This is a single general classification study, distinct from the order-ten witness and the specific order-192 obstruction. No claim of independent acceptance.
+
+## Extended order census through 100,000
+
+The separate local exact square-condition census subsequently completed all 33,332 even orders 6≤n≤100,000 with integral Gram mean μ. For 33,240 orders it excludes costs ≤16, including zero; orders 6 and 192 have square-compatible low-cost candidates, and 90 orders have square ideal determinant.
+
+The order-192 analysis now separately excludes the two cost-12 forms and the additional cost-16 form by rational Hasse invariants; see the [updated explicit certificates](../2026-12-13-order192-gram-obstruction/). Conditional on completeness of the underlying classification of profiles and these candidate forms, the final internal finite census is:
+
+| Necessary squared spectral deviation | Orders |
+|---:|---:|
+| ≥36 | 33,241 |
+| ≥24 (order 6) | 1 |
+| 0 (ideal square test not excluded) | 90 |
+
+These counts are disjoint. The 90 orders are not assertions of existence of a Latin square achieving the ideal. The variance statement concerns nonsingular squares; singular ones have zero determinant. [Aggregate source records and archive hashes](extended_census_summary.json). A complete external replay of the 100,000-order enumeration has not been released. The present pass independently checked the third order-192 Hasse certificate, but did not rerun the full finite census. No exact maxima or world-priority claims are made.

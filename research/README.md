@@ -77,3 +77,6 @@ These two entries are distinct from earlier research questions. Each is a single
 
 - [Alternating-cycle Gram obstruction at arbitrary cost](2026-12-13-latin-alternating-cycle-obstruction/): general proof excluding nonempty unit-weight degree-two supports for even integral nonsquare Gram mean; 480 exact cycle-partition controls. Distinct structural theorem, not a new finite census.
 - [Analytical winding coefficients in correlated-disorder Ising cylinders](2026-12-13-ising-winding-analytic/): strict leading and first-correction inequalities for the specified Markov generator, third-coefficient weak-correlation threshold and 39 exact arithmetic checks. No finite-temperature universality or priority claim.
+
+- [QMugs composition-proxy transfer and direct comparator audit](2026-12-13-qmugs-composition-comparators/): 32,424 and 31,414 test molecules across two retrospective splits; pair correction improves raw ranking but does not establish superiority over direct regression; full aggregate trial evidence.
+- [WEO point-forecast revision decomposition](2026-12-13-weo-revision-decomposition/): nine configurations, two scoring references; primary GDP diagnostic worsens MAE, no deployment or universal claim. Distinct from interval calibration.

@@ -1,0 +1,60 @@
+# Draft metadata — not a valid submission until the repository licence is chosen.
+version: "v0.4"
+project:
+  name: "An explicit order-10 Latin square determinant witness"
+  description: >-
+    A machine-checked existence theorem for an integer Latin square with
+    determinant 36,990,043,200. No assertion of the maximum.
+  authors:
+    - name: "Aleksandr Gaifi"
+      orcid: "0009-0005-1975-9900"
+  license: "PENDING"
+  responsible_maintainers:
+    - name: "Aleksandr Gaifi"
+      orcid: "0009-0005-1975-9900"
+classification:
+  arxiv: ["math.CO", "math.LO"]
+  msc2020: ["05B15", "15A15", "68V20"]
+sources:
+  - title: "An explicit order-10 Latin square with determinant 36,990,043,200"
+    contributors:
+      - name: "Aleksandr Gaifi"
+        role: "Submitting contributor; project direction and dissemination"
+    id: "https://hexagonmath.org/2612.01277v1"
+    type: "preprint"
+    relationship: "formalizes"
+    note: "The source discloses substantial AI assistance and does not claim independent human proof verification."
+  - title: "OEIS A309985"
+    id: "https://oeis.org/A309985"
+    relationship: "background"
+status:
+  scope: "Existence of a Latin witness with signed determinant 36,990,043,200; neither maximality nor priority is formalized."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: "agent"
+      models: ["ChatGPT"]
+      tool_setup: "Formal proof developed with AI assistance, exact integer certificates, Lean 4.36.0 and pinned Mathlib."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "GitHub Actions and local research computers"
+  spend_usd: "not tracked"
+  notes: "The submitting contributor directs the research project; proof code and exposition produced with substantial AI assistance. No personal human proof audit established."
+fidelity:
+  divergences: "Only the exact witness is formalized. No OEIS comparison, upper bound, or search completeness claim is part of the theorem."
+review:
+  status: "self-assessed"
+  reviewers: ["none"]
+  notes: "The original Lean source compiled and passed an axiom audit. Comparator adaptation requires its own verification. No independent human review established."
+alignment:
+  namespace: "PalomarLatinDet10"
+  statements:
+    - source: "Explicit order-10 Latin-square witness in Hexagon 2612.01277v1"
+      lean: "PalomarLatinDet10.exists_latin_det"
+      module: "Solution"
+      status: "proved"
+      note: "Injective rows and columns with entries in 1–10; positive exact determinant."
+acknowledgements: "Lean and Mathlib contributors."

@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "classes": 427494,
+  "matrices": 643688947,
+  "levels": [
+    {
+      "q": 7,
+      "classes": 11430,
+      "matrices": 86096078,
+      "ordered_receipt_digest": "10d367c21fdf1f4ce76e49be67c779b33e87d7b9e67df25d9dc9c5c091b80f4d"
+    },
+    {
+      "q": 8,
+      "classes": 62700,
+      "matrices": 175669508,
+      "ordered_receipt_digest": "3b7de6a1cdfbc4d805081aa54d8022f8cb58ab3368956d553d4b4d5db0969d9b"
+    },
+    {
+      "q": 9,
+      "classes": 353364,
+      "matrices": 381923361,
+      "ordered_receipt_digest": "aec9978303e81e566df873d6c5149f0632c3029daae9fdfbb62cf3f3aa839eef"
+    }
+  ],
+  "scope": "receipt inventory, uncompressed code SHA256 and aggregates; does not re-enumerate Gram matrices or establish canonical census completeness",
+  "seconds": 48.05724440002814
+}

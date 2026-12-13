@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "rows": [
+    {
+      "q": 7,
+      "matrices": 5040
+    },
+    {
+      "q": 8,
+      "matrices": 21
+    },
+    {
+      "q": 9,
+      "matrices": 0
+    }
+  ]
+}

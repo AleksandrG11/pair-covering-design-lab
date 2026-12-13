@@ -61,3 +61,10 @@ The Latin determinant witness passed the separate Challenge/Solution comparison,
 ## Further structural invariants of the covering examples
 
 [Exact comparison and verifier](2026-12-13-covering-invariants/) against Farahani v1.5.1 (DOI 10.5281/zenodo.24793008). Incidence-twin quotient class counts differ: 40 versus 38 on 58 points, and 44 versus 45 on 63 points. Four block lists verified by two methods, with four relabeling and four malformed-block controls; both normal and optimized Python passed. These are further invariants of the same two comparisons, not additional new bounds. The original design records are CC BY 4.0 (Hossein Farahani), as stated in the archive's LICENSE. A separate Lean formalization of block-family non-isomorphism is under compilation; no formal acceptance is claimed yet.
+
+## Distinct new research results (13 December 2026)
+
+- [Order-192 rational Gram obstruction](2026-12-13-order192-gram-obstruction/): two explicit positive-definite Gram candidates have square integer determinants but Hasse invariant −1 at 23, excluding rational AAᵀ representations. Includes exact replay. The full low-cost classification and general cost bound are not claimed proven. Not another publication of the order-ten witness.
+- [Population-grid aggregation sensitivity](2026-12-13-population-grid-aggregation/): 48 configurations across four Germany/Switzerland time cohorts, with exact-baseline-count stratified permutations. New population geography study, separate from bathymetry. Aggregate results only; full external reproduction and novelty review pending.
+
+These two entries are distinct from earlier research questions. Each is a single public record; future evidence should update that record rather than be counted as a new discovery. Neither has received independent peer review.

@@ -20,6 +20,9 @@ The standard-library checker covers finite ranks, connectedness, a weight-six lo
 
 ## Dissemination and review
 
+- [Delphi Science index and scientific discussion](https://delphi.science/r/zenodo/25306487).
+- [ORCID research profile](https://orcid.org/0009-0005-1975-9900), preprint imported by DOI.
+
 - [Zenodo preprint v0.2](https://zenodo.org/records/25306487), published 16 December 2026.
 - Hexagon submission **2612.03066**, receipt confirmed; awaiting moderation.
 - [Post-Cutoff catalogue submission](https://github.com/icyklop/ai-math-catalogue/issues/7), pending external assessment.

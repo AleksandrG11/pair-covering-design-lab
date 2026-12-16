@@ -71,3 +71,22 @@ Retain the exact URL, observation date, claim, version and status. Update existi
 - The WordPress site was launched on the free plan. These articles are dissemination of existing work, not new scholarly papers or independent citations.
 - Zenodo record https://zenodo.org/records/25070622 — direct browser observation on 16 December: 47 views, 16 downloads, zero citations shown. This is a dated snapshot, not a count of independent readers.
 - Reddit Google sign-in led to new-user registration, not an existing account; no Reddit post was published. Bluesky requested email verification; no new post confirmed. No paid promotion purchased.
+
+## E-009 — Additional older-work dissemination and review updates
+
+Verified 16 December 2026. The latest separate quantum-code discovery is outside this dissemination batch.
+
+- https://gaifi2.wordpress.com/2026/12/16/a-structural-obstruction-for-latin-square-gram-matrices/
+- https://gaifi2.wordpress.com/2026/12/16/same-number-of-blocks-different-combinatorial-designs/
+- https://gaifi2.wordpress.com/2026/12/16/directional-disorder-in-the-finite-ising-model/
+
+These three previously published explanatory articles were independently confirmed in the public WordPress API, which lists five research posts plus the default Hello World post. They are not new scholarly papers.
+
+Newly posted and read back on 16 December:
+
+- https://github.com/icyklop/ai-math-catalogue/issues/5#issuecomment-7785349394 — weighted degree-two Gram obstruction, quantitative prime-valuation condition and exact arithmetic census.
+- https://github.com/icyklop/ai-math-catalogue/issues/6#issuecomment-7785350861 — finite Ising arbitrary segment-length extension, formula scope and offline verifier.
+
+These are substantive supplements to existing review requests, not new discoveries or external acceptance.
+
+Reddit login was confirmed in the browser. A suitable explicitly permitted discussion venue was located: https://www.reddit.com/r/mathematics/comments/1yabvsp/ai_breakthroughs_research_megathread_december_2026/ . No Reddit submission was made in this batch: another agent was simultaneously operating the same foreground browser, so the shared desktop was left undisturbed. No new social accounts, paid promotion, or private outreach.

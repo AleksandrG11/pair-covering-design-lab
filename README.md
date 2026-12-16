@@ -10,6 +10,8 @@ This public prototype is AI-assisted and was prepared as a portfolio demonstrati
 
 [Research index](research/README.md) · Mathematical certificates, open questions and scientific benchmarks.
 
+[Five citable research materials and review questions](research/CITABLE_RESULTS.md) · [External recognition evidence](research/EXTERNAL_RECOGNITION_2026-12-16.md) · [Full research inventory](research/PUBLIC_RESEARCH_REGISTER_2026-12-16.md).
+
 ## Quick start
 
 Requires Python 3.9+; no external dependencies.

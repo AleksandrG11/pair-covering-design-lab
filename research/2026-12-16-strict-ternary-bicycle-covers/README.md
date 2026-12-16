@@ -24,8 +24,9 @@ Both checkers use Python 3 and its standard library; run with assertions enabled
 ## Dissemination and review
 
 - [Zenodo v0.3](https://zenodo.org/records/25308524), published 16 December 2026; [earlier v0.2](https://zenodo.org/records/25306487) remains an archival version.
-- Hexagon **2612.03066**: revised consolidated submission received on 16 December 2026; private compile preview succeeded; public moderation pending.
-- [aiXiv:2612.06096](https://aixiv.online/abs/2612.06096) and [Delphi Science](https://delphi.science/r/zenodo/25306487): earlier strict-family records.
+- Hexagon **2612.03066**: revised consolidated package received and server PDF compiled successfully; public moderation pending.
+- [aiXiv:2612.06096v2](https://aixiv.online/abs/2612.06096): consolidated version with PDF and source; public listing check pending.
+- [Delphi Science — consolidated revision](https://delphi.science/r/zenodo/25308524).
 - [ORCID research profile](https://orcid.org/0009-0005-1975-9900).
 - [Post-Cutoff catalogue submission](https://github.com/icyklop/ai-math-catalogue/issues/7), external assessment pending.
 - [Reddit discussion](https://www.reddit.com/r/QuantumComputing/comments/1ymk4oy/can_a_connected_degreethree_cover_reduce_the/) · [X](https://x.com/Aleksandrffi/status/2133302289062572077) · [Bluesky](https://bsky.app/profile/gaifi.bsky.social/post/3n4sv54kroc2s) · [Accessible explanation](https://gaifi2.wordpress.com/2026/12/16/can-graph-covers-make-quantum-codes-less-robust-a-candidate-infinite-counterexample-family/).

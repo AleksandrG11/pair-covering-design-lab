@@ -51,3 +51,14 @@ Retain the exact URL, observation date, claim, version and status. Update existi
 - Five linked summaries: [Latin determinant](https://gaifi-mathematical-research.vercel.app/latin-determinant.html), [two covering exclusions](https://gaifi-mathematical-research.vercel.app/pair-covering-exclusions.html), [C(55,8,2)](https://gaifi-mathematical-research.vercel.app/symmetric-covering-55.html), [alternating-cycle obstruction](https://gaifi-mathematical-research.vercel.app/alternating-cycle-obstruction.html), [Ising coefficients](https://gaifi-mathematical-research.vercel.app/ising-winding-coefficients.html).
 - Deployment dpl_4Pj5U1cSbeGcT8oRZXRirdp6U5n3 reported READY; independent web extraction returned the landing page and all five titles on 16 December. Search indexing and public access from every browser have not been independently established.
 - Classification: additional author-controlled dissemination, not five new research results, citations, or independent journal publications.
+
+## E-006 — External catalogue submissions, 16 December
+
+- https://github.com/icyklop/ai-math-catalogue/issues/1#issuecomment-7782626685 — supplementary exact q=0–3 audit of the existing Latin determinant work, publicly posted and read back. No additional discovery count.
+- https://github.com/icyklop/ai-math-catalogue/issues/5 — alternating-cycle Gram obstruction, distinct analytical candidate, newly filed and confirmed open.
+- https://github.com/icyklop/ai-math-catalogue/issues/6 — finite Ising cylinder winding coefficients, distinct analytical candidate, newly filed and confirmed open.
+- All are external public review requests, not confirmed catalogue inclusion, peer review or independent citations.
+
+## E-007 — Additional public-facing research collection
+
+- https://gaifi-mathematical-research.vercel.app — existing separate research collection found in the connected Vercel account, deployment dpl_4Pj5U1cSbeGcT8oRZXRirdp6U5n3 reports READY in production. Source file listing contains an index and five research pages. This was already deployed at inspection; not a new deployment by this audit. Anonymous external retrieval could not be verified, so do not claim public search indexing or traffic.

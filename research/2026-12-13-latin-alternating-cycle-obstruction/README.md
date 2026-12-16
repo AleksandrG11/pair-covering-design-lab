@@ -133,3 +133,7 @@ console.log(verifyFigure8());
 ```
 
 The proof and controls extend the same structural-obstruction study, not a separate claim of a new record. External priority and independent mathematical review remain pending.
+
+## Preprint and reproducibility update — 16 December 2026
+
+[aiXiv:2612.06098](https://aixiv.online/abs/2612.06098) contains the consolidated reading edition, **Structural Obstructions to Latin-Square Gram Matrices: Alternating Cycles, Prime Valuations and Figure-Eight Supports**. All three exact-arithmetic scripts were replayed on 16 December: 480 cycle partitions, 33,242 nonsquare-mean orders through 100,000, and 30 figure-eight components. This is the same structural study, not three separate discoveries; external mathematical review and priority are pending.

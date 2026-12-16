@@ -1,0 +1,203 @@
+{
+  "scope": "Finite ranks, connectivity and explicit logical witnesses. No exhaustive distance calculation.",
+  "cases": [
+    {
+      "p": 2,
+      "s": 2,
+      "q": 4,
+      "M": 8,
+      "base": {
+        "n": 16,
+        "k": 2,
+        "rank_each_check": 7,
+        "connected": true,
+        "logical_witness_weight": 2,
+        "corrupted_witness_rejected": true
+      },
+      "cover": {
+        "n": 32,
+        "k": 4,
+        "rank_each_check": 14,
+        "connected": true,
+        "logical_witness_weight": 2,
+        "corrupted_witness_rejected": true
+      }
+    },
+    {
+      "p": 2,
+      "s": 3,
+      "q": 9,
+      "M": 18,
+      "base": {
+        "n": 36,
+        "k": 2,
+        "rank_each_check": 17,
+        "connected": true,
+        "logical_witness_weight": 3,
+        "corrupted_witness_rejected": true
+      },
+      "cover": {
+        "n": 72,
+        "k": 4,
+        "rank_each_check": 34,
+        "connected": true,
+        "logical_witness_weight": 2,
+        "corrupted_witness_rejected": true
+      }
+    },
+    {
+      "p": 3,
+      "s": 2,
+      "q": 4,
+      "M": 12,
+      "base": {
+        "n": 24,
+        "k": 2,
+        "rank_each_check": 11,
+        "connected": true,
+        "logical_witness_weight": 5,
+        "corrupted_witness_rejected": true
+      },
+      "cover": {
+        "n": 72,
+        "k": 6,
+        "rank_each_check": 33,
+        "connected": true,
+        "logical_witness_weight": 3,
+        "corrupted_witness_rejected": true
+      }
+    },
+    {
+      "p": 3,
+      "s": 3,
+      "q": 9,
+      "M": 27,
+      "base": {
+        "n": 54,
+        "k": 2,
+        "rank_each_check": 26,
+        "connected": true,
+        "logical_witness_weight": 6,
+        "corrupted_witness_rejected": true
+      },
+      "cover": {
+        "n": 162,
+        "k": 6,
+        "rank_each_check": 78,
+        "connected": true,
+        "logical_witness_weight": 3,
+        "corrupted_witness_rejected": true
+      }
+    },
+    {
+      "p": 3,
+      "s": 6,
+      "q": 36,
+      "M": 108,
+      "base": {
+        "n": 216,
+        "k": 2,
+        "rank_each_check": 107,
+        "connected": true,
+        "logical_witness_weight": 12,
+        "corrupted_witness_rejected": true
+      },
+      "cover": {
+        "n": 648,
+        "k": 6,
+        "rank_each_check": 321,
+        "connected": true,
+        "logical_witness_weight": 3,
+        "corrupted_witness_rejected": true
+      }
+    },
+    {
+      "p": 5,
+      "s": 2,
+      "q": 4,
+      "M": 20,
+      "base": {
+        "n": 40,
+        "k": 2,
+        "rank_each_check": 19,
+        "connected": true,
+        "logical_witness_weight": 5,
+        "corrupted_witness_rejected": true
+      },
+      "cover": {
+        "n": 200,
+        "k": 10,
+        "rank_each_check": 95,
+        "connected": true,
+        "logical_witness_weight": 5,
+        "corrupted_witness_rejected": true
+      }
+    },
+    {
+      "p": 5,
+      "s": 5,
+      "q": 25,
+      "M": 125,
+      "base": {
+        "n": 250,
+        "k": 2,
+        "rank_each_check": 124,
+        "connected": true,
+        "logical_witness_weight": 11,
+        "corrupted_witness_rejected": true
+      },
+      "cover": {
+        "n": 1250,
+        "k": 10,
+        "rank_each_check": 620,
+        "connected": true,
+        "logical_witness_weight": 5,
+        "corrupted_witness_rejected": true
+      }
+    },
+    {
+      "p": 7,
+      "s": 2,
+      "q": 4,
+      "M": 28,
+      "base": {
+        "n": 56,
+        "k": 2,
+        "rank_each_check": 27,
+        "connected": true,
+        "logical_witness_weight": 5,
+        "corrupted_witness_rejected": true
+      },
+      "cover": {
+        "n": 392,
+        "k": 14,
+        "rank_each_check": 189,
+        "connected": true,
+        "logical_witness_weight": 7,
+        "corrupted_witness_rejected": true
+      }
+    },
+    {
+      "p": 7,
+      "s": 7,
+      "q": 49,
+      "M": 343,
+      "base": {
+        "n": 686,
+        "k": 2,
+        "rank_each_check": 342,
+        "connected": true,
+        "logical_witness_weight": 15,
+        "corrupted_witness_rejected": true
+      },
+      "cover": {
+        "n": 4802,
+        "k": 14,
+        "rank_each_check": 2394,
+        "connected": true,
+        "logical_witness_weight": 7,
+        "corrupted_witness_rejected": true
+      }
+    }
+  ]
+}

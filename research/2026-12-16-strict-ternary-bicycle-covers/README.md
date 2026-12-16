@@ -20,6 +20,8 @@ The standard-library checker covers finite ranks, connectedness, a weight-six lo
 
 ## Dissemination and review
 
+- [aiXiv:2612.06096](https://aixiv.online/abs/2612.06096), linked preprint record with timestamp and metadata hash; public listing check pending.
+
 - [Delphi Science index and scientific discussion](https://delphi.science/r/zenodo/25306487).
 - [ORCID research profile](https://orcid.org/0009-0005-1975-9900), preprint imported by DOI.
 

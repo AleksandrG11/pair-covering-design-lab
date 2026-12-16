@@ -44,3 +44,10 @@ This record distinguishes an external reference from indexing, self-publication,
 ## Evidence preservation policy
 
 Retain the exact URL, observation date, claim, version and status. Update existing records when their status changes; do not duplicate a preprint as another discovery. No verified citation count, publication acceptance, award or human peer review is claimed here.
+
+## E-006 — Author-maintained research summaries on Vercel
+
+- Published 16 December 2026: https://gaifi-mathematical-research.vercel.app/
+- Five linked summaries: [Latin determinant](https://gaifi-mathematical-research.vercel.app/latin-determinant.html), [two covering exclusions](https://gaifi-mathematical-research.vercel.app/pair-covering-exclusions.html), [C(55,8,2)](https://gaifi-mathematical-research.vercel.app/symmetric-covering-55.html), [alternating-cycle obstruction](https://gaifi-mathematical-research.vercel.app/alternating-cycle-obstruction.html), [Ising coefficients](https://gaifi-mathematical-research.vercel.app/ising-winding-coefficients.html).
+- Deployment dpl_4Pj5U1cSbeGcT8oRZXRirdp6U5n3 reported READY; independent web extraction returned the landing page and all five titles on 16 December. Search indexing and public access from every browser have not been independently established.
+- Classification: additional author-controlled dissemination, not five new research results, citations, or independent journal publications.

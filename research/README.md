@@ -84,3 +84,10 @@ These two entries are distinct from earlier research questions. Each is a single
 ## Submission readiness
 
 [Deduplicated submission register and pinned manuscript preflight results](SUBMISSION_STATUS_2026-12-13.md). Nine public manuscripts passed the certXiv TCB-3 text/reference audit; eight extracted identifiers resolved. This is not publication, peer review or a successful proof replay by certXiv.
+
+## External indexing and encyclopedic citation — 16 December 2026
+
+- **Wolfram MathWorld:** [Latin Square, Determinants section](https://mathworld.wolfram.com/LatinSquare.html), page version dated 15 December 2026, names Gaifi (2026), reports the order-10 witness and the Gram upper bound, and lists the [Hexagon paper](https://hexagonmath.org/2612.01277v1) in its references. Checked 16 December in the newly indexed full text; an older cached August version lacks the entry. This is an encyclopedic citation, not a journal referee verdict, proof of originality, or award.
+- **Delphi Science:** [indexed Latin determinant paper](https://delphi.science/r/hexagon/2612.01277); an indexed copy, not independent validation.
+- **aiXiv:** [indexed pair-covering paper, aiXiv:2612.04388](https://aixiv.online/abs/2612.04388), indexed 13 December. Its abstract refers to an archived 37-block benchmark; the project's [comparison](2026-12-11-coverings/comparison.md) documents the earlier 36-block constructions, so no numerical record is claimed.
+- **QEC Challenge:** [PR #10944](https://github.com/unitaryfoundation/qldpc-challenge/pull/10944) now points to the certificate repair commit `7b7244f85d84f09a99255603b74f53f4b7a4f7da`. Four Actions workflows on that commit report `action_required`; no jobs were listed. This is an external workflow gate, not a successful or failed mathematical replay. Maintainer action may be needed.

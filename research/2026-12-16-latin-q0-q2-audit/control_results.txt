@@ -1,0 +1,1 @@
+PASS known Latin witness; q=36; square quotient, three modular checks, adjacent nonsquares and small controls.

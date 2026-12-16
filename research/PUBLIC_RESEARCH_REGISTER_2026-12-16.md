@@ -1,6 +1,6 @@
 # Public research inventory and recognition register — 16 December 2026
 
-Inventory of all 25 immediate research directories in this repository, grouped into 18 editorial research families. An editorial family is not a count of verified discoveries. Related manuscripts, checkpoints and reproducibility packages are consolidated; conditional or negative results remain explicitly labelled. The QEC contribution is separately tracked below. The private lab inventory is outside this snapshot; neither completeness of the private collection nor peer review is claimed. Classification is based on repository documentation, not a full rerun of every experiment.
+Inventory of all 26 immediate research directories in this repository, grouped into 18 editorial research families. An editorial family is not a count of verified discoveries. Related manuscripts, checkpoints and reproducibility packages are consolidated; conditional or negative results remain explicitly labelled. The QEC contribution is separately tracked below. The private lab inventory is outside this snapshot; neither completeness of the private collection nor peer review is claimed. Classification is based on repository documentation, not a full rerun of every experiment.
 
 ## Inventory
 
@@ -32,6 +32,8 @@ Inventory of all 25 immediate research directories in this repository, grouped i
 | [2026-12-13-white-dwarf-pair-vetting](2026-12-13-white-dwarf-pair-vetting/) | WD | White-dwarf pair vetting | Two residual candidates | Crossmatch and independent confirmation |
 | [2026-12-15-c55-review](2026-12-15-c55-review/) | COV-55 | C(55,8,2)≥56, conditional | Computational candidate | Structural reductions and priority review |
 
+| [2026-12-16-latin-q0-q2-audit](2026-12-16-latin-q0-q2-audit/) | LAT-10 | q=0–3 exclusion, 4,683,446 checked representatives; tightened upper bound 37,141,975,255 | Supplementary exact verification | Independent human review; does not establish optimality or priority |
+
 ## Externally observable dissemination and verification
 
 | Target | Evidence | State |
@@ -54,3 +56,5 @@ Inventory of all 25 immediate research directories in this repository, grouped i
 5. Empirical families: release complete data lineage, prespecified splits and baseline code before stronger claims.
 
 Authorship must reflect actual personal contribution and AI assistance, particularly in academic and youth competition submissions. No prize, human peer review, or admission outcome is claimed.
+
+**16 December independent audit update:** The exact q=0–3 replay is public with separate counts, modular arithmetic verification and a positive control. It is part of LAT-10, not a nineteenth family. For MathWorld, the freshly crawled search index still reports the named citation, while direct retrieval in this session returned the older August 10 snapshot; record this source-version discrepancy rather than claiming stable live access. QEC official acceptance remains unverified.

@@ -32,3 +32,17 @@ A = strongest next manuscript candidates (mathematical proofs or exact certifica
 - [Zenodo versioning](https://zenodo.org/help/versioning): use new versions for the same result; DOI deposition does not certify a proof.
 
 No license has been selected, no irreversible external submission made, and no fictitious journal receipt or new DOI assigned. The complete research index remains [README.md](README.md).
+
+
+## 16 December 2026 — verified review status
+
+| Result family | Latest observable external status | Next acceptance gate |
+|---|---|---|
+| Order-10 Latin determinant | [Catalogue #1](https://github.com/icyklop/ai-math-catalogue/issues/1) remains open; supplementary [Lean proof and build evidence](https://github.com/icyklop/ai-math-catalogue/issues/1#issuecomment-7668593379) submitted by the project. | Independent confirmation of the witness and literature priority. |
+| C(36,7,2) and C(49,8,2) | [Catalogue #2](https://github.com/icyklop/ai-math-catalogue/issues/2) open; [analytic replay](https://github.com/icyklop/ai-math-catalogue/issues/2#issuecomment-7662146746) supplied by the project, not an independent review. | Review reductions and known bounds before claiming either conclusion. |
+| C(55,8,2) | [Catalogue #4](https://github.com/icyklop/ai-math-catalogue/issues/4), filed 15 December, open with no comments at inspection; distinct candidate. [Pinned review package](https://github.com/AleksandrG11/pair-covering-design-lab/tree/bcee854f0a692f1580621596c8dac31d5f2e7ff7/research/2026-12-15-c55-review). | Independent review of structural exclusions and completeness; establish historical priority. |
+| Two non-isomorphic 36-block examples | [Review thread #1](https://github.com/AleksandrG11/pair-covering-design-lab/issues/1) still awaits external response. Existing 36-block counts predate the project. | Independent incidence-matrix comparison; no new numerical bound claimed. |
+| QEC distance revision (separate project) | [PR #10944](https://github.com/unitaryfoundation/qldpc-challenge/pull/10944), open. [External review on 16 December](https://github.com/unitaryfoundation/qldpc-challenge/pull/10944#issuecomment-7776005423) identifies a dangling partial certificate. | Rebind existing certificate without changing its lower bound or solver provenance; run official checks and await maintainer decision. |
+| Circulant conjecture | [Open Math Agents #190999](https://github.com/lefttosolve2/open-math-agents/issues/190999) closed as previously known; credit belongs to the earlier result and its reviewers. [Our separate later numerical update](https://github.com/lefttosolve2/open-math-agents/issues/190999#issuecomment-7649873472) is not the reviewed finding. | Do not count closure as acceptance of our witness or as our discovery. |
+
+The QEC revision concerns a witnessed upper bound of 92 for an existing code, not construction of a new code or proof of an exact distance. Direct computation from the PR's fixed data verified CSS commutation, ranks 340 and 340, and nontrivial logical operators of weights 98 and 92. This computation is project-side verification, not official CI. No new acceptance, journal review, prize, citation count or view count is asserted here. The three catalogue suggestions are distinct; do not duplicate them.

@@ -38,7 +38,7 @@ actual=[counts(s) for s in cases]
 if actual!=expected:raise RuntimeError((actual,expected))
 print('Independent memoized count:',actual,'total',sum(actual))
 # h = sqrt((20+4q)/72). A rational lower bound h0 gives a safe upper bound.
-for q in (0,3,10):
+for q in (0,3,4,10):
     scale=10**20; h=Fraction(isqrt((20+4*q)*scale**2//72),scale)
     mu=Fraction(275,3)
     bound=(mu+8*h)*(mu-h)**8

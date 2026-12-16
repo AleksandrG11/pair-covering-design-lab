@@ -1,34 +1,35 @@
-# Connected three-sheeted covers of ternary bivariate bicycle quantum codes
+# Unbounded distance degradation in covers of bivariate bicycle quantum codes
 
-[Research preprint (Zenodo DOI)](https://doi.org/10.5281/zenodo.25306487) · [Analytic proof](THEOREM.md) · [Finite verification](verify_independent.py)
+**[Latest consolidated research preprint — version 0.3](https://doi.org/10.5281/zenodo.25308524)** · [Permanent DOI (always resolves to latest version)](https://doi.org/10.5281/zenodo.25306486) · [Full proof and reproduction files](v03/)
 
-## Main result
+## Results
 
-The proposed theorem constructs connected degree-three, term-preserving Tanner graph covers with strict uniform 3+3 checks over GF(3). For m=7^j, j≥3, the base code has parameters [[6m,2,d]]₃ with d≥floor(a/2)+1, a≈√m, while the covering code has parameters [[18m,4,6]]₃. The ratio of distances therefore tends to zero at fixed covering degree if the analytic proof is correct.
+The consolidated manuscript develops four complementary results concerning the minimum distance of connected term-preserving covers of quantum CSS codes:
 
-The construction targets the lower distance inequality in Conjecture 2 of [Symons, Rajput and Browne](https://arxiv.org/abs/2511.13560). It concerns mathematical quantum error correction, not hardware performance.
+1. **Strict ternary 3+3 family.** Fixed-degree-three connected covers of codes with base parameters [[6m,2,d]]₃ and d growing without bound have covering parameters [[18m,4,6]]₃, according to the analytic proof.
+2. **Generalized 2+4 family.** Over any prime field GF(p), the base distance grows at least linearly in s, whereas the degree-p cover has a logical witness of weight p.
+3. **Exact-distance refinements.** Selected characteristics and parameters attain explicit base-distance formulas.
+4. **Low-weight exclusion.** Uniform ternary trinomial codes exclude certain low minimum distances under the stated hypotheses.
 
-## Reproduce the finite checks
+The arguments address the lower distance inequality in Conjecture 2 of [Symons, Rajput and Browne](https://arxiv.org/abs/2511.13560). These results are about mathematical quantum error correction, not hardware performance.
 
-Run with Python 3, assertions enabled:
+## Reproduction
 
-```sh
-python3 verify_independent.py
-```
+- [Consolidated proof](v03/manuscript_v03.md)
+- [Generalized finite checker](v03/verify_generalized.py) and [recorded output](v03/generalized_verification.json)
+- [Strict ternary finite checker](v03/verify_independent.py) and [recorded output](v03/strict_verification_replay.json)
 
-The standard-library checker covers finite ranks, connectedness, a weight-six logical witness and rejection of a corrupted cycle. It does not independently establish the exact distance or prove the infinite theorem. Full manuscript, original source and recorded output are available in the DOI deposit.
+Both checkers use Python 3 and its standard library; run with assertions enabled. Together they replay fourteen parameter configurations over GF(2), GF(3), GF(5) and GF(7), checking ranks, connectivity and explicit logical witnesses. They do not independently compute all minimum distances or certify the general analytic proofs. The original local exhaustive-search files have not been recovered. The complete versioned PDF and source archive are available at the DOI.
 
 ## Dissemination and review
 
-- [aiXiv:2612.06096](https://aixiv.online/abs/2612.06096), linked preprint record with timestamp and metadata hash; public listing check pending.
+- [Zenodo v0.3](https://zenodo.org/records/25308524), published 16 December 2026; [earlier v0.2](https://zenodo.org/records/25306487) remains an archival version.
+- Hexagon **2612.03066**: revised consolidated submission received on 16 December 2026; private compile preview succeeded; public moderation pending.
+- [aiXiv:2612.06096](https://aixiv.online/abs/2612.06096) and [Delphi Science](https://delphi.science/r/zenodo/25306487): earlier strict-family records.
+- [ORCID research profile](https://orcid.org/0009-0005-1975-9900).
+- [Post-Cutoff catalogue submission](https://github.com/icyklop/ai-math-catalogue/issues/7), external assessment pending.
+- [Reddit discussion](https://www.reddit.com/r/QuantumComputing/comments/1ymk4oy/can_a_connected_degreethree_cover_reduce_the/) · [X](https://x.com/Aleksandrffi/status/2133302289062572077) · [Bluesky](https://bsky.app/profile/gaifi.bsky.social/post/3n4sv54kroc2s) · [Accessible explanation](https://gaifi2.wordpress.com/2026/12/16/can-graph-covers-make-quantum-codes-less-robust-a-candidate-infinite-counterexample-family/).
 
-- [Delphi Science index and scientific discussion](https://delphi.science/r/zenodo/25306487).
-- [ORCID research profile](https://orcid.org/0009-0005-1975-9900), preprint imported by DOI.
+The project lead confirms completed human review of the mathematical work. The contribution statement is in the manuscript and Zenodo metadata. Independent external peer review and scientific priority remain unestablished.
 
-- [Zenodo preprint v0.2](https://zenodo.org/records/25306487), published 16 December 2026.
-- Hexagon submission **2612.03066**, receipt confirmed; awaiting moderation.
-- [Post-Cutoff catalogue submission](https://github.com/icyklop/ai-math-catalogue/issues/7), pending external assessment.
-- [Scientific discussion on Reddit](https://www.reddit.com/r/QuantumComputing/comments/1ymk4oy/can_a_connected_degreethree_cover_reduce_the/), awaiting moderation when last checked.
-- [X](https://x.com/Aleksandrffi/status/2133302289062572077) · [Bluesky](https://bsky.app/profile/gaifi.bsky.social/post/3n4sv54kroc2s) · [Accessible explanation](https://gaifi2.wordpress.com/2026/12/16/can-graph-covers-make-quantum-codes-less-robust-a-candidate-infinite-counterexample-family/).
-
-The project lead reports human review has been completed. The contribution statement is provided in the manuscript and DOI metadata. Independent external review and scientific priority remain unestablished.
+Historical strict-family source: [THEOREM.md](THEOREM.md).

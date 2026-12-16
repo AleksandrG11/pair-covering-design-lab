@@ -62,3 +62,12 @@ Retain the exact URL, observation date, claim, version and status. Update existi
 ## E-007 — Additional public-facing research collection
 
 - https://gaifi-mathematical-research.vercel.app — existing separate research collection found in the connected Vercel account, deployment dpl_4Pj5U1cSbeGcT8oRZXRirdp6U5n3 reports READY in production. Source file listing contains an index and five research pages. This was already deployed at inspection; not a new deployment by this audit. Anonymous external retrieval could not be verified, so do not claim public search indexing or traffic.
+
+## E-008 — Public dissemination, 16 December 2026
+
+- X: https://x.com/Aleksandrffi/status/2133281000855859671 — order-10 determinant witness and supplementary exact audit, post receipt confirmed in the browser.
+- WordPress: https://gaifi2.wordpress.com/2026/12/16/how-large-can-the-determinant-of-a-10-x-10-latin-square-be/ — accessible explanatory article, checked without login from the Mac (HTTP 200, witness and DOI present, no noindex found).
+- WordPress: https://gaifi2.wordpress.com/2026/12/16/when-a-pair-covering-cannot-exist/ — explanatory article about the conditional C(55,8,2) exclusion, checked without login (HTTP 200, title and proof-package link present, no noindex found).
+- The WordPress site was launched on the free plan. These articles are dissemination of existing work, not new scholarly papers or independent citations.
+- Zenodo record https://zenodo.org/records/25070622 — direct browser observation on 16 December: 47 views, 16 downloads, zero citations shown. This is a dated snapshot, not a count of independent readers.
+- Reddit Google sign-in led to new-user registration, not an existing account; no Reddit post was published. Bluesky requested email verification; no new post confirmed. No paid promotion purchased.

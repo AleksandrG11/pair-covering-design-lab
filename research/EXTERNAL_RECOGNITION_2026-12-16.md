@@ -2,7 +2,7 @@
 
 This record distinguishes an external reference from indexing, self-publication, mathematical verification and acceptance.
 
-## E-001 — Wolfram MathWorld (provisional indexed citation)
+## E-001 — Wolfram MathWorld (initial indexed observation; superseded by E-010)
 
 - Article: Eric W. Weisstein, "Latin Square", MathWorld—A Wolfram Resource.
 - Canonical URL: https://mathworld.wolfram.com/LatinSquare.html
@@ -90,3 +90,29 @@ Newly posted and read back on 16 December:
 These are substantive supplements to existing review requests, not new discoveries or external acceptance.
 
 Reddit login was confirmed in the browser. A suitable explicitly permitted discussion venue was located: https://www.reddit.com/r/mathematics/comments/1yabvsp/ai_breakthroughs_research_megathread_december_2026/ . No Reddit submission was made in this batch: another agent was simultaneously operating the same foreground browser, so the shared desktop was left undisturbed. No new social accounts, paid promotion, or private outreach.
+
+## E-010 — Live citation confirmation and expanded older-work collection
+
+**MathWorld direct verification supersedes the provisional E-001 status.** On 16 December 2026 at 20:57:55 UTC, a direct unauthenticated HTTP request from the Mac returned the canonical [Latin Square article](https://mathworld.wolfram.com/LatinSquare.html), status 200, with page footer “Last Updated: Wed Dec 16 2026”. In the Determinants text: “Gaifi (2026) gives an order-10 example with determinant 36990043200”. The page reports the original Gram upper estimate 37,160,294,985, notes the maximum is open, and links the Hexagon preprint. This is an externally hosted encyclopedic reference, not a journal acceptance. Earlier cached-version discrepancies are retained above as historical observations.
+
+Personal evidence snapshot saved on Mac in Desktop/HP_RESEARCH_SUBMISSION_20261210/PUBLICATION_EVIDENCE_20261216/MathWorld-LatinSquare-2026-12-16.html (122449 bytes) with MathWorld-evidence.json. SHA-256: `f4c9409ff96ddf6c568c0db688fb23b3badf073a14b7f4cba468638a009e0f4d`. Full third-party HTML is retained locally rather than republished in this repository.
+
+**New external review request:** https://github.com/icyklop/ai-math-catalogue/issues/8 — low-cost Gram classification and the three rational order-192 obstructions. Issue created and read back; open, not accepted. Four prime/form Hasse computations and reversed labelings were rechecked with exact integers; completeness of the extended census was not rerun.
+
+**Expanded existing public site:** https://gaifi-mathematical-research.vercel.app/ — production deployment dpl_HEg6ChUd9B11DooE4PjJBTduamgp READY. Five existing article files and CSS preserved byte-for-byte. Thirteen new explanatory pages, covering all remaining older editorial families, with pinned original research and explicit limitations. The 19 sitemap URLs (homepage plus 18 summaries) and CSS returned HTTP 200 anonymously on the Mac. New pages:
+
+- https://gaifi-mathematical-research.vercel.app/gram-perturbations-cost16.html
+- https://gaifi-mathematical-research.vercel.app/inequivalent-pair-coverings.html
+- https://gaifi-mathematical-research.vercel.app/qm9-relative-energy.html
+- https://gaifi-mathematical-research.vercel.app/bathymetry-interpolation.html
+- https://gaifi-mathematical-research.vercel.app/qmugs-conformer-budget.html
+- https://gaifi-mathematical-research.vercel.app/qmugs-comparator-audit.html
+- https://gaifi-mathematical-research.vercel.app/gaia-white-dwarf-crossmatch.html
+- https://gaifi-mathematical-research.vercel.app/population-grid-aggregation.html
+- https://gaifi-mathematical-research.vercel.app/ising-disorder-benchmark.html
+- https://gaifi-mathematical-research.vercel.app/weo-interval-calibration.html
+- https://gaifi-mathematical-research.vercel.app/weo-revision-decomposition.html
+- https://gaifi-mathematical-research.vercel.app/seismic-conditional-magnitude.html
+- https://gaifi-mathematical-research.vercel.app/tess-vetting-negative.html
+
+These are thirteen new dissemination pages, not thirteen new scholarly papers or confirmed discoveries. The latest separate quantum-code work was excluded. No new Reddit post was made because another agent was actively operating the shared Mac browser. No private messages or paid promotion.

@@ -1,0 +1,13 @@
+q=0 special= representatives=133105 distinct_det=21 square_quotients=0 nodes=411396
+q=1 special=(0,1,-1) representatives=83022 distinct_det=129 square_quotients=0 nodes=257716
+q=1 special=(0,1,2) representatives=76335 distinct_det=24 square_quotients=0 nodes=234773
+q=2 special=(0,1,-1)(2,3,-1) representatives=227070 distinct_det=796 square_quotients=0 nodes=661772
+q=2 special=(0,1,-1)(2,3,2) representatives=12524 distinct_det=136 square_quotients=0 nodes=39293
+q=2 special=(0,1,2)(2,3,2) representatives=11135 distinct_det=29 square_quotients=0 nodes=36796
+q=2 special=(0,1,-1)(0,2,-1) representatives=51005 distinct_det=198 square_quotients=0 nodes=148918
+q=2 special=(0,1,-1)(0,2,2) representatives=47100 distinct_det=259 square_quotients=0 nodes=144807
+q=2 special=(0,1,2)(0,2,2) representatives=0 distinct_det=0 square_quotients=0 nodes=0
+Independent memoized count: [133105, 83022, 76335, 227070, 12524, 11135, 51005, 47100, 0] total 641296
+q >= 0 upper bound 37158865095
+q >= 3 upper bound 37146177145
+q >= 10 upper bound 37116999810

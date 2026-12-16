@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-16",
+  "environment": "Google Colab browser runtime",
+  "source_commit": "07aee08128f28746840e13d432adc713802a1591",
+  "source_sha256": "27acd56a1a9ecb8477677718ab0452eacba393d1c83f4e36fc0ff6e227920d7d",
+  "observed_completion": "GOOGLE_REPLAY_FINAL 8",
+  "scope": "Finite matrix replay; not an independent analytic proof, exact distance computation, peer review, or priority determination.",
+  "results": [
+    {
+      "p": 3,
+      "ell": 7,
+      "m": 7,
+      "a": 2,
+      "h": 3,
+      "base": [
+        42,
+        2
+      ],
+      "cover": [
+        126,
+        4
+      ],
+      "ranks": [
+        20,
+        20,
+        61,
+        61
+      ],
+      "witness_weight": 6,
+      "weighted_cover_vertices": 252,
+      "negative_control": "passed",
+      "analytic_base_lower": 2,
+      "seconds": 0.01
+    },
+    {
+      "p": 3,
+      "ell": 7,
+      "m": 7,
+      "a": 2,
+      "h": 9,
+      "base": [
+        42,
+        2
+      ],
+      "cover": [
+        378,
+        4
+      ],
+      "ranks": [
+        20,
+        20,
+        187,
+        187
+      ],
+      "witness_weight": 6,
+      "weighted_cover_vertices": 756,
+      "negative_control": "passed",
+      "analytic_base_lower": 2,
+      "seconds": 0.109
+    },
+    {
+      "p": 3,
+      "ell": 7,
+      "m": 49,
+      "a": 6,
+      "h": 3,
+      "base": [
+        294,
+        2
+      ],
+      "cover": [
+        882,
+        4
+      ],
+      "ranks": [
+        146,
+        146,
+        439,
+        439
+      ],
+      "witness_weight": 6,
+      "weighted_cover_vertices": 1764,
+      "negative_control": "passed",
+      "analytic_base_lower": 4,
+      "seconds": 0.962
+    },
+    {
+      "p": 5,
+      "ell": 7,
+      "m": 7,
+      "a": 1,
+      "h": 5,
+      "base": [
+        70,
+        2
+      ],
+      "cover": [
+        350,
+        4
+      ],
+      "ranks": [
+        34,
+        34,
+        173,
+        173
+      ],
+      "witness_weight": 10,
+      "weighted_cover_vertices": 700,
+      "negative_control": "passed",
+      "analytic_base_lower": 1,
+      "seconds": 0.069
+    },
+    {
+      "p": 5,
+      "ell": 7,
+      "m": 7,
+      "a": 1,
+      "h": 25,
+      "base": [
+        70,
+        2
+      ],
+      "cover": [
+        1750,
+        4
+      ],
+      "ranks": [
+        34,
+        34,
+        873,
+        873
+      ],
+      "witness_weight": 10,
+      "weighted_cover_vertices": 3500,
+      "negative_control": "passed",
+      "analytic_base_lower": 1,
+      "seconds": 3.992
+    },
+    {
+      "p": 5,
+      "ell": 7,
+      "m": 49,
+      "a": 6,
+      "h": 5,
+      "base": [
+        490,
+        2
+      ],
+      "cover": [
+        2450,
+        4
+      ],
+      "ranks": [
+        244,
+        244,
+        1223,
+        1223
+      ],
+      "witness_weight": 10,
+      "weighted_cover_vertices": 4900,
+      "negative_control": "passed",
+      "analytic_base_lower": 4,
+      "seconds": 16.935
+    },
+    {
+      "p": 7,
+      "ell": 11,
+      "m": 11,
+      "a": 2,
+      "h": 7,
+      "base": [
+        154,
+        2
+      ],
+      "cover": [
+        1078,
+        4
+      ],
+      "ranks": [
+        76,
+        76,
+        537,
+        537
+      ],
+      "witness_weight": 14,
+      "weighted_cover_vertices": 2156,
+      "negative_control": "passed",
+      "analytic_base_lower": 2,
+      "seconds": 1.456
+    },
+    {
+      "p": 11,
+      "ell": 13,
+      "m": 13,
+      "a": 3,
+      "h": 11,
+      "base": [
+        286,
+        2
+      ],
+      "cover": [
+        3146,
+        4
+      ],
+      "ranks": [
+        142,
+        142,
+        1571,
+        1571
+      ],
+      "witness_weight": 22,
+      "weighted_cover_vertices": 6292,
+      "negative_control": "passed",
+      "analytic_base_lower": 2,
+      "seconds": 7.412
+    }
+  ]
+}

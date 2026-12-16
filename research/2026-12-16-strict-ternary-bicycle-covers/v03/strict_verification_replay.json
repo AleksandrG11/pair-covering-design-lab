@@ -1,0 +1,125 @@
+{
+  "method": "independent finite GF(3) ranks and cycle/stabilizer checks; not exact distance or proof certification",
+  "cases": [
+    {
+      "m": 7,
+      "a": 2,
+      "theorem_domain": false,
+      "base": {
+        "n": 42,
+        "rank_each_check": 20,
+        "k": 2,
+        "connected": true,
+        "weight_six_cycle": true,
+        "cycle_nontrivial": false,
+        "corrupted_cycle_rejected": true
+      },
+      "cover": {
+        "n": 126,
+        "rank_each_check": 61,
+        "k": 4,
+        "connected": true,
+        "weight_six_cycle": true,
+        "cycle_nontrivial": true,
+        "corrupted_cycle_rejected": true
+      },
+      "cover_degree": 3
+    },
+    {
+      "m": 49,
+      "a": 6,
+      "theorem_domain": false,
+      "base": {
+        "n": 294,
+        "rank_each_check": 146,
+        "k": 2,
+        "connected": true,
+        "weight_six_cycle": true,
+        "cycle_nontrivial": false,
+        "corrupted_cycle_rejected": true
+      },
+      "cover": {
+        "n": 882,
+        "rank_each_check": 439,
+        "k": 4,
+        "connected": true,
+        "weight_six_cycle": true,
+        "cycle_nontrivial": true,
+        "corrupted_cycle_rejected": true
+      },
+      "cover_degree": 3
+    },
+    {
+      "m": 343,
+      "a": 18,
+      "theorem_domain": true,
+      "base": {
+        "n": 2058,
+        "rank_each_check": 1028,
+        "k": 2,
+        "connected": true,
+        "weight_six_cycle": true,
+        "cycle_nontrivial": false,
+        "corrupted_cycle_rejected": true
+      },
+      "cover": {
+        "n": 6174,
+        "rank_each_check": 3085,
+        "k": 4,
+        "connected": true,
+        "weight_six_cycle": true,
+        "cycle_nontrivial": true,
+        "corrupted_cycle_rejected": true
+      },
+      "cover_degree": 3
+    },
+    {
+      "m": 343,
+      "a": 17,
+      "theorem_domain": false,
+      "base": {
+        "n": 2058,
+        "rank_each_check": 1028,
+        "k": 2,
+        "connected": true,
+        "weight_six_cycle": true,
+        "cycle_nontrivial": false,
+        "corrupted_cycle_rejected": true
+      },
+      "cover": {
+        "n": 6174,
+        "rank_each_check": 3085,
+        "k": 4,
+        "connected": true,
+        "weight_six_cycle": true,
+        "cycle_nontrivial": true,
+        "corrupted_cycle_rejected": true
+      },
+      "cover_degree": 3
+    },
+    {
+      "m": 343,
+      "a": 16,
+      "theorem_domain": false,
+      "base": {
+        "n": 2058,
+        "rank_each_check": 1028,
+        "k": 2,
+        "connected": true,
+        "weight_six_cycle": true,
+        "cycle_nontrivial": false,
+        "corrupted_cycle_rejected": true
+      },
+      "cover": {
+        "n": 6174,
+        "rank_each_check": 3084,
+        "k": 6,
+        "connected": true,
+        "weight_six_cycle": true,
+        "cycle_nontrivial": true,
+        "corrupted_cycle_rejected": true
+      },
+      "cover_degree": 3
+    }
+  ]
+}

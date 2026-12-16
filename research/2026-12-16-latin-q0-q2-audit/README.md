@@ -28,7 +28,7 @@ The source and replay outputs were executed on 16 December in the computational 
 
 ## Extension to q=3 — completed 16 December 2026
 
-Either one exceptional edge has weight −2 or 3, or three exceptional edges have weights −1/2. The simple three-edge graph must be one of a matching, a two-edge path with disjoint edge, a three-edge path, a three-edge star, or a triangle. Enumerate all weight assignments modulo automorphisms of each shape, giving 24 cases plus two one-edge cases. The independent Python counting recurrence and C++ enumeration agree across all 26 cases. A row absolute off-diagonal sum is at most 9; replace the preceding minor bound by 101^r (2·101^18 < 2^127), and the modular-prime product still exceeds 101^10.
+Either one exceptional edge has weight −2 or 3, or three exceptional edges have weights −1 or 2. The simple three-edge graph must be one of a matching, a two-edge path with disjoint edge, a three-edge path, a three-edge star, or a triangle. Enumerate all weight assignments modulo automorphisms of each shape, giving 24 cases plus two one-edge cases. The independent Python counting recurrence and C++ enumeration agree across all 26 cases. A row absolute off-diagonal sum is at most 9; replace the preceding minor bound by 101^r (2·101^18 < 2^127), and the modular-prime product still exceeds 101^10.
 
 All **4,042,150** additional representatives have non-square determinant quotients; across q=0..3 there are **4,683,446**, zero survivors. A positive control on the existing explicit Latin witness (q=36) verifies the expected square quotient and rejects adjacent non-squares. Consequently q≥4, V0=36. Applying the same spectral product bound and exact rational rounding gives **36,990,043,200 ≤ M(10) ≤ 37,141,975,255**, a gap of about 0.411% relative to the existing lower bound. This is independent computational reproduction of part of the previously reported larger campaign, not a claim of a new discovery.
 
@@ -46,4 +46,4 @@ g++ -std=c++17 -O3 -Wall -Wextra positive_control.cpp -o positive_control
 ./positive_control
 ```
 
-The bound for q≥4 uses the same rational expression in count_check.py with q=4. Reproduction outputs: [q0–q2](results.txt), [q3](q3_results.txt), [positive control](control_results.txt). No external human validation of this audit has yet been received.
+The bound for q≥4 is also printed directly by count_check.py. Reproduction outputs: [q0–q2](results.txt), [q3](q3_results.txt), [positive control](control_results.txt). No external human validation of this audit has yet been received.

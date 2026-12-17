@@ -19,17 +19,21 @@ The arguments address the lower distance inequality in Conjecture 2 of [Symons, 
 - [Generalized finite checker](v03/verify_generalized.py) and [recorded output](v03/generalized_verification.json)
 - [Strict ternary finite checker](v03/verify_independent.py) and [recorded output](v03/strict_verification_replay.json)
 
+[One-command reproduction](v03/replay_all.py): `python3 replay_all.py` from the v03 directory. [Citation metadata](v03/CITATION.cff).
+
 Both checkers use Python 3 and its standard library; run with assertions enabled. Together they replay fourteen parameter configurations over GF(2), GF(3), GF(5) and GF(7), checking ranks, connectivity and explicit logical witnesses. They do not independently compute all minimum distances or certify the general analytic proofs. The original local exhaustive-search files have not been recovered. The complete versioned PDF and source archive are available at the DOI.
 
 ## Dissemination and review
 
 - [Zenodo v0.3](https://zenodo.org/records/25308524), published 16 December 2026; [earlier v0.2](https://zenodo.org/records/25306487) remains an archival version.
 - Hexagon **2612.03066**: revised consolidated package received and server PDF compiled successfully; public moderation pending.
-- [aiXiv:2612.06096v2](https://aixiv.online/abs/2612.06096): consolidated version with PDF and source; public listing check pending.
+- [aiXiv:2612.06096v2](https://aixiv.online/abs/2612.06096): consolidated version with PDF and source; [public quantum-physics listing](https://aixiv.online/list/quant-ph) confirmed 17 December 2026.
 - [Delphi Science — consolidated revision](https://delphi.science/r/zenodo/25308524).
 - [ORCID research profile](https://orcid.org/0009-0005-1975-9900).
+- [QIQCOP Zoo proposal #218](https://github.com/Naixu-Guo/quantum-open-problems/issues/218): submitted, open; catalog inclusion and mathematical assessment pending.
+- Editorial story proposals: [QuantumNews](https://quantumnews.ai/contact/) and [Quantum Spectator](https://quantumspectator.com/contact/) confirmed receipt via their web forms. No editorial publication or citation confirmed.
 - [Post-Cutoff catalogue submission](https://github.com/icyklop/ai-math-catalogue/issues/7), external assessment pending.
-- [Reddit discussion](https://www.reddit.com/r/QuantumComputing/comments/1ymk4oy/can_a_connected_degreethree_cover_reduce_the/) · [X](https://x.com/Aleksandrffi/status/2133302289062572077) · [Bluesky](https://bsky.app/profile/gaifi.bsky.social/post/3n4sv54kroc2s) · [Accessible explanation](https://gaifi2.wordpress.com/2026/12/16/can-graph-covers-make-quantum-codes-less-robust-a-candidate-infinite-counterexample-family/).
+- [Reddit discussion](https://www.reddit.com/r/QuantumComputing/comments/1ymk4oy/can_a_connected_degreethree_cover_reduce_the/) · [X](https://x.com/Aleksandrffi/status/2133302289062572077) · [Bluesky](https://bsky.app/profile/gaifi.bsky.social/post/3n4sv54kroc2s) · [Bluesky v0.3 update](https://bsky.app/profile/gaifi.bsky.social/post/3n4u5md5nc22b) · [Accessible explanation](https://gaifi2.wordpress.com/2026/12/16/can-graph-covers-make-quantum-codes-less-robust-a-candidate-infinite-counterexample-family/).
 
 The project lead confirms completed human review of the mathematical work. The contribution statement is in the manuscript and Zenodo metadata. Independent external peer review and scientific priority remain unestablished.
 

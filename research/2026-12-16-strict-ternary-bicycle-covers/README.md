@@ -23,6 +23,8 @@ The arguments address the lower distance inequality in Conjecture 2 of [Symons, 
 
 Both checkers use Python 3 and its standard library; run with assertions enabled. Together they replay fourteen parameter configurations over GF(2), GF(3), GF(5) and GF(7), checking ranks, connectivity and explicit logical witnesses. They do not independently compute all minimum distances or certify the general analytic proofs. The original local exhaustive-search files have not been recovered. The complete versioned PDF and source archive are available at the DOI.
 
+- [Supplemental finite distance certificate](v03/verify_finite_distance.py) and [output](v03/finite_distance_verification.json), added 17 December: base [[2058,2,d]] with d ≥ 10; cover [[6174,4,6]], via bounded syndrome search and stabilizer-span checks. Separate from the original v0.3 archive.
+
 ## Dissemination and review
 
 - [Zenodo v0.3](https://zenodo.org/records/25308524), published 16 December 2026; [earlier v0.2](https://zenodo.org/records/25306487) remains an archival version.

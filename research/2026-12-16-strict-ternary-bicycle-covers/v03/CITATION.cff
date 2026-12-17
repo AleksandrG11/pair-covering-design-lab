@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this research, cite the versioned preprint."
+title: "Unbounded Distance Degradation in Fixed-Degree Covers of Bivariate Bicycle Quantum Codes"
+type: dataset
+authors:
+  - family-names: Gaifi
+    given-names: Aleksandr
+    orcid: "https://orcid.org/0009-0005-1975-9900"
+version: "0.3"
+date-released: 2026-12-16
+doi: "10.5281/zenodo.25308524"
+url: "https://zenodo.org/records/25308524"
+license: CC-BY-4.0
+preferred-citation:
+  type: manuscript
+  title: "Unbounded Distance Degradation in Fixed-Degree Covers of Bivariate Bicycle Quantum Codes"
+  authors:
+    - family-names: Gaifi
+      given-names: Aleksandr
+      orcid: "https://orcid.org/0009-0005-1975-9900"
+  year: 2026
+  version: "0.3"
+  doi: "10.5281/zenodo.25308524"
+  url: "https://zenodo.org/records/25308524"

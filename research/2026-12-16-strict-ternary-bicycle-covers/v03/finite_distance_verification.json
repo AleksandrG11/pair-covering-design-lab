@@ -1,0 +1,201 @@
+{
+  "method": "rooted GF(3) syndrome search plus independently implemented sparse row reduction; finite only, not infinite theorem verification",
+  "base": {
+    "period": 343,
+    "a": 18,
+    "cutoff": 9,
+    "n": 2058,
+    "k": 2,
+    "rank_each_check": 1028,
+    "minimum_distance": null,
+    "distance_lower_bound": 10,
+    "roots": [
+      {
+        "root_block": 0,
+        "states_by_weight": {
+          "1": 1,
+          "2": 10,
+          "3": 80,
+          "4": 558,
+          "5": 3922,
+          "6": 27310,
+          "7": 115897,
+          "8": 15221,
+          "9": 96
+        },
+        "terminal_zero_cycles": {
+          "6": 4,
+          "8": 12
+        },
+        "nontrivial_logical_cycles": {},
+        "shortest_logical_witness": null
+      },
+      {
+        "root_block": 1,
+        "states_by_weight": {
+          "1": 1,
+          "2": 10,
+          "3": 80,
+          "4": 558,
+          "5": 3923,
+          "6": 27381,
+          "7": 114290,
+          "8": 14302,
+          "9": 96
+        },
+        "terminal_zero_cycles": {
+          "6": 4,
+          "8": 12
+        },
+        "nontrivial_logical_cycles": {},
+        "shortest_logical_witness": null
+      }
+    ]
+  },
+  "cover": {
+    "period": 1029,
+    "a": 18,
+    "cutoff": 6,
+    "n": 6174,
+    "k": 4,
+    "rank_each_check": 3085,
+    "minimum_distance": 6,
+    "distance_lower_bound": 6,
+    "roots": [
+      {
+        "root_block": 0,
+        "states_by_weight": {
+          "1": 1,
+          "2": 10,
+          "3": 80,
+          "4": 558,
+          "5": 1398,
+          "6": 40
+        },
+        "terminal_zero_cycles": {
+          "6": 4
+        },
+        "nontrivial_logical_cycles": {
+          "6": 1
+        },
+        "shortest_logical_witness": [
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            1
+          ],
+          [
+            [
+              0,
+              1,
+              0
+            ],
+            1
+          ],
+          [
+            [
+              0,
+              2,
+              0
+            ],
+            1
+          ],
+          [
+            [
+              1,
+              0,
+              1
+            ],
+            1
+          ],
+          [
+            [
+              1,
+              1,
+              1
+            ],
+            1
+          ],
+          [
+            [
+              1,
+              2,
+              1
+            ],
+            1
+          ]
+        ]
+      },
+      {
+        "root_block": 1,
+        "states_by_weight": {
+          "1": 1,
+          "2": 10,
+          "3": 80,
+          "4": 558,
+          "5": 1391,
+          "6": 40
+        },
+        "terminal_zero_cycles": {
+          "6": 4
+        },
+        "nontrivial_logical_cycles": {
+          "6": 1
+        },
+        "shortest_logical_witness": [
+          [
+            [
+              0,
+              0,
+              1028
+            ],
+            1
+          ],
+          [
+            [
+              0,
+              1,
+              1028
+            ],
+            1
+          ],
+          [
+            [
+              0,
+              2,
+              1028
+            ],
+            1
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            1
+          ],
+          [
+            [
+              1,
+              1,
+              0
+            ],
+            1
+          ],
+          [
+            [
+              1,
+              2,
+              0
+            ],
+            1
+          ]
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,623 @@
+{
+  "scope": "full computational replay; mathematical lemmas and priority require independent review",
+  "checks": [
+    {
+      "cycles": [
+        2,
+        2,
+        3,
+        4,
+        6,
+        12,
+        12
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -8
+    },
+    {
+      "cycles": [
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        6,
+        6,
+        12
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -12
+    },
+    {
+      "cycles": [
+        2,
+        3,
+        3,
+        6,
+        9,
+        9,
+        9
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -54
+    },
+    {
+      "cycles": [
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        9,
+        9,
+        9
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -48
+    },
+    {
+      "cycles": [
+        2,
+        3,
+        6,
+        6,
+        8,
+        8,
+        8
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -288
+    },
+    {
+      "cycles": [
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        8,
+        8,
+        8
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -288
+    },
+    {
+      "cycles": [
+        2,
+        2,
+        3,
+        3,
+        3,
+        6,
+        6,
+        8,
+        8
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -4
+    },
+    {
+      "cycles": [
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        6,
+        8,
+        8
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -48
+    },
+    {
+      "cycles": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        6,
+        8,
+        8
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -96
+    },
+    {
+      "cycles": [
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        8,
+        8
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -4
+    },
+    {
+      "cycles": [
+        2,
+        2,
+        3,
+        4,
+        4,
+        6,
+        6,
+        6,
+        8
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -144
+    },
+    {
+      "cycles": [
+        2,
+        3,
+        4,
+        4,
+        4,
+        4,
+        6,
+        6,
+        8
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -192
+    },
+    {
+      "cycles": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        4,
+        4,
+        6,
+        6,
+        8
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -96
+    },
+    {
+      "cycles": [
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        6,
+        8
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -72
+    },
+    {
+      "cycles": [
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        6,
+        8
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -48
+    },
+    {
+      "cycles": [
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        8
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -96
+    },
+    {
+      "cycles": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        8
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -96
+    },
+    {
+      "cycles": [
+        2,
+        3,
+        3,
+        3,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -21
+    },
+    {
+      "cycles": [
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        6,
+        6,
+        6,
+        6
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -48
+    },
+    {
+      "cycles": [
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        6,
+        6,
+        6
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -307227519
+    },
+    {
+      "cycles": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        6,
+        6,
+        6
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -48
+    },
+    {
+      "cycles": [
+        2,
+        2,
+        2,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        6,
+        6
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -240
+    },
+    {
+      "cycles": [
+        2,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        6,
+        6
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -192
+    },
+    {
+      "cycles": [
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        6,
+        6
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -12
+    },
+    {
+      "cycles": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        6,
+        6
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -1437
+    },
+    {
+      "cycles": [
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        5,
+        5,
+        5,
+        5,
+        6
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -12
+    },
+    {
+      "cycles": [
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        6
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -144
+    },
+    {
+      "cycles": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        6
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -96
+    },
+    {
+      "cycles": [
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        6
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -9
+    },
+    {
+      "cycles": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        6
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -9
+    },
+    {
+      "cycles": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        6
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -87
+    },
+    {
+      "cycles": [
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -72
+    },
+    {
+      "cycles": [
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -16
+    },
+    {
+      "cycles": [
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -48
+    },
+    {
+      "cycles": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -120
+    }
+  ],
+  "passed": 35,
+  "simple": {
+    "hamilton_no_cyclic_base": 1,
+    "nonsquare_gram_determinant": 1034,
+    "row_moment_impossible": 1038,
+    "no_common_compatible_component": 2
+  },
+  "profiles": {
+    "excluded_no_column": 787,
+    "excluded_component_moments": 1761,
+    "not_excluded": 35
+  },
+  "all_partitions": 7245
+}

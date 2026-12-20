@@ -92,3 +92,7 @@ These two entries are distinct from earlier research questions. Each is a single
 - **Delphi Science:** [indexed Latin determinant paper](https://delphi.science/r/hexagon/2612.01277); an indexed copy, not independent validation.
 - **aiXiv:** [indexed pair-covering paper, aiXiv:2612.04388](https://aixiv.online/abs/2612.04388), indexed 13 December. Its abstract refers to an archived 37-block benchmark; the project's [comparison](2026-12-11-coverings/comparison.md) documents the earlier 36-block constructions, so no numerical record is claimed.
 - **QEC Challenge:** [PR #10944](https://github.com/unitaryfoundation/qldpc-challenge/pull/10944) now points to the certificate repair commit `7b7244f85d84f09a99255603b74f53f4b7a4f7da`. Four Actions workflows on that commit report `action_required`; no jobs were listed. This is an external workflow gate, not a successful or failed mathematical replay. Maintainer action may be needed.
+
+## 20 December 2026 verification update
+
+- [Four cyclic CSS logical-witness fixtures](2026-12-20-cyclic-css-witnesses/) — two 434-qubit and two 730-qubit constructions, each with a verified nontrivial logical witness of weight 18. This establishes an upper bound only; novelty, exact distance, and external review remain open.

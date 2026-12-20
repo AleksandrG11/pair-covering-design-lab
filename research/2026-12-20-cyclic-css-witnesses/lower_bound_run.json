@@ -1,0 +1,415 @@
+{
+  "state": "finished",
+  "total": 8,
+  "done": 8,
+  "results": [
+    {
+      "case": 1,
+      "sector": "Z",
+      "n": 434,
+      "k": 16,
+      "stages": [
+        {
+          "bound": 6,
+          "status": "excluded",
+          "lower_bound": 8,
+          "nodes": 1422,
+          "elapsed": 0.0027253000007476658
+        },
+        {
+          "bound": 8,
+          "status": "excluded",
+          "lower_bound": 10,
+          "nodes": 13879,
+          "elapsed": 0.019466300000203773
+        },
+        {
+          "bound": 10,
+          "status": "excluded",
+          "lower_bound": 12,
+          "nodes": 152760,
+          "elapsed": 0.24295040000288282
+        },
+        {
+          "bound": 12,
+          "status": "excluded",
+          "lower_bound": 14,
+          "nodes": 1588697,
+          "elapsed": 2.5703429999994114
+        },
+        {
+          "bound": 14,
+          "status": "excluded",
+          "lower_bound": 16,
+          "nodes": 16302920,
+          "elapsed": 26.70815759999823
+        },
+        {
+          "bound": 16,
+          "status": "excluded",
+          "lower_bound": 18,
+          "nodes": 167012779,
+          "elapsed": 294.7557988999979
+        }
+      ],
+      "scope": "bounded exact enumeration; exclusions require independent mathematical review; no priority claim"
+    },
+    {
+      "case": 1,
+      "sector": "X",
+      "n": 434,
+      "k": 16,
+      "stages": [
+        {
+          "bound": 6,
+          "status": "excluded",
+          "lower_bound": 8,
+          "nodes": 1398,
+          "elapsed": 0.0034156000037910417
+        },
+        {
+          "bound": 8,
+          "status": "excluded",
+          "lower_bound": 10,
+          "nodes": 12933,
+          "elapsed": 0.018640900001628324
+        },
+        {
+          "bound": 10,
+          "status": "excluded",
+          "lower_bound": 12,
+          "nodes": 146858,
+          "elapsed": 0.25826560000132304
+        },
+        {
+          "bound": 12,
+          "status": "excluded",
+          "lower_bound": 14,
+          "nodes": 1499388,
+          "elapsed": 2.494151900005818
+        },
+        {
+          "bound": 14,
+          "status": "excluded",
+          "lower_bound": 16,
+          "nodes": 15410932,
+          "elapsed": 27.313315699997474
+        },
+        {
+          "bound": 16,
+          "status": "excluded",
+          "lower_bound": 18,
+          "nodes": 156852780,
+          "elapsed": 295.9295497999992
+        }
+      ],
+      "scope": "bounded exact enumeration; exclusions require independent mathematical review; no priority claim"
+    },
+    {
+      "case": 0,
+      "sector": "X",
+      "n": 434,
+      "k": 16,
+      "stages": [
+        {
+          "bound": 6,
+          "status": "excluded",
+          "lower_bound": 8,
+          "nodes": 1493,
+          "elapsed": 0.001998600004299078
+        },
+        {
+          "bound": 8,
+          "status": "excluded",
+          "lower_bound": 10,
+          "nodes": 11382,
+          "elapsed": 0.017671099994913675
+        },
+        {
+          "bound": 10,
+          "status": "excluded",
+          "lower_bound": 12,
+          "nodes": 159791,
+          "elapsed": 0.2520358999972814
+        },
+        {
+          "bound": 12,
+          "status": "excluded",
+          "lower_bound": 14,
+          "nodes": 1511529,
+          "elapsed": 2.5243563000040012
+        },
+        {
+          "bound": 14,
+          "status": "excluded",
+          "lower_bound": 16,
+          "nodes": 17253662,
+          "elapsed": 30.89933700000256
+        },
+        {
+          "bound": 16,
+          "status": "excluded",
+          "lower_bound": 18,
+          "nodes": 175655328,
+          "elapsed": 334.608024000001
+        }
+      ],
+      "scope": "bounded exact enumeration; exclusions require independent mathematical review; no priority claim"
+    },
+    {
+      "case": 0,
+      "sector": "Z",
+      "n": 434,
+      "k": 16,
+      "stages": [
+        {
+          "bound": 6,
+          "status": "excluded",
+          "lower_bound": 8,
+          "nodes": 1518,
+          "elapsed": 0.007078499998897314
+        },
+        {
+          "bound": 8,
+          "status": "excluded",
+          "lower_bound": 10,
+          "nodes": 11515,
+          "elapsed": 0.01992199999949662
+        },
+        {
+          "bound": 10,
+          "status": "excluded",
+          "lower_bound": 12,
+          "nodes": 168115,
+          "elapsed": 0.2610835000014049
+        },
+        {
+          "bound": 12,
+          "status": "excluded",
+          "lower_bound": 14,
+          "nodes": 1564534,
+          "elapsed": 2.545573900002637
+        },
+        {
+          "bound": 14,
+          "status": "excluded",
+          "lower_bound": 16,
+          "nodes": 18291234,
+          "elapsed": 32.29032940000616
+        },
+        {
+          "bound": 16,
+          "status": "excluded",
+          "lower_bound": 18,
+          "nodes": 185884859,
+          "elapsed": 348.7259660999989
+        }
+      ],
+      "scope": "bounded exact enumeration; exclusions require independent mathematical review; no priority claim"
+    },
+    {
+      "case": 2,
+      "sector": "X",
+      "n": 730,
+      "k": 18,
+      "stages": [
+        {
+          "bound": 6,
+          "status": "excluded",
+          "lower_bound": 8,
+          "nodes": 1487,
+          "elapsed": 0.002208899997640401
+        },
+        {
+          "bound": 8,
+          "status": "excluded",
+          "lower_bound": 10,
+          "nodes": 12233,
+          "elapsed": 0.01831829999719048
+        },
+        {
+          "bound": 10,
+          "status": "excluded",
+          "lower_bound": 12,
+          "nodes": 156737,
+          "elapsed": 0.25747439999395283
+        },
+        {
+          "bound": 12,
+          "status": "excluded",
+          "lower_bound": 14,
+          "nodes": 1483634,
+          "elapsed": 2.590086100004555
+        },
+        {
+          "bound": 14,
+          "status": "excluded",
+          "lower_bound": 16,
+          "nodes": 15865036,
+          "elapsed": 30.66840450000018
+        },
+        {
+          "bound": 16,
+          "status": "excluded",
+          "lower_bound": 18,
+          "nodes": 154138218,
+          "elapsed": 310.9397173000034
+        }
+      ],
+      "scope": "bounded exact enumeration; exclusions require independent mathematical review; no priority claim"
+    },
+    {
+      "case": 2,
+      "sector": "Z",
+      "n": 730,
+      "k": 18,
+      "stages": [
+        {
+          "bound": 6,
+          "status": "excluded",
+          "lower_bound": 8,
+          "nodes": 1539,
+          "elapsed": 0.002401600002485793
+        },
+        {
+          "bound": 8,
+          "status": "excluded",
+          "lower_bound": 10,
+          "nodes": 12288,
+          "elapsed": 0.018502300001273397
+        },
+        {
+          "bound": 10,
+          "status": "excluded",
+          "lower_bound": 12,
+          "nodes": 159876,
+          "elapsed": 0.31651009999768576
+        },
+        {
+          "bound": 12,
+          "status": "excluded",
+          "lower_bound": 14,
+          "nodes": 1483258,
+          "elapsed": 2.621266000001924
+        },
+        {
+          "bound": 14,
+          "status": "excluded",
+          "lower_bound": 16,
+          "nodes": 15779818,
+          "elapsed": 30.35237849999976
+        },
+        {
+          "bound": 16,
+          "status": "excluded",
+          "lower_bound": 18,
+          "nodes": 152889050,
+          "elapsed": 311.7692371999947
+        }
+      ],
+      "scope": "bounded exact enumeration; exclusions require independent mathematical review; no priority claim"
+    },
+    {
+      "case": 3,
+      "sector": "X",
+      "n": 730,
+      "k": 18,
+      "stages": [
+        {
+          "bound": 6,
+          "status": "excluded",
+          "lower_bound": 8,
+          "nodes": 1501,
+          "elapsed": 0.0023776000016368926
+        },
+        {
+          "bound": 8,
+          "status": "excluded",
+          "lower_bound": 10,
+          "nodes": 12275,
+          "elapsed": 0.01874580000003334
+        },
+        {
+          "bound": 10,
+          "status": "excluded",
+          "lower_bound": 12,
+          "nodes": 158633,
+          "elapsed": 0.29261090000363765
+        },
+        {
+          "bound": 12,
+          "status": "excluded",
+          "lower_bound": 14,
+          "nodes": 1501069,
+          "elapsed": 2.643373699997028
+        },
+        {
+          "bound": 14,
+          "status": "excluded",
+          "lower_bound": 16,
+          "nodes": 16515102,
+          "elapsed": 32.06350089999614
+        },
+        {
+          "bound": 16,
+          "status": "excluded",
+          "lower_bound": 18,
+          "nodes": 164555844,
+          "elapsed": 337.85359009999956
+        }
+      ],
+      "scope": "bounded exact enumeration; exclusions require independent mathematical review; no priority claim"
+    },
+    {
+      "case": 3,
+      "sector": "Z",
+      "n": 730,
+      "k": 18,
+      "stages": [
+        {
+          "bound": 6,
+          "status": "excluded",
+          "lower_bound": 8,
+          "nodes": 1614,
+          "elapsed": 0.0024476999969920143
+        },
+        {
+          "bound": 8,
+          "status": "excluded",
+          "lower_bound": 10,
+          "nodes": 13044,
+          "elapsed": 0.019374399998923764
+        },
+        {
+          "bound": 10,
+          "status": "excluded",
+          "lower_bound": 12,
+          "nodes": 171831,
+          "elapsed": 0.287496299999475
+        },
+        {
+          "bound": 12,
+          "status": "excluded",
+          "lower_bound": 14,
+          "nodes": 1586907,
+          "elapsed": 2.853296400004183
+        },
+        {
+          "bound": 14,
+          "status": "excluded",
+          "lower_bound": 16,
+          "nodes": 17338382,
+          "elapsed": 33.69228800000565
+        },
+        {
+          "bound": 16,
+          "status": "excluded",
+          "lower_bound": 18,
+          "nodes": 168594441,
+          "elapsed": 342.39386319999903
+        }
+      ],
+      "scope": "bounded exact enumeration; exclusions require independent mathematical review; no priority claim"
+    }
+  ]
+}

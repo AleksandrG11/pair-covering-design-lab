@@ -1,0 +1,52 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\usepackage[margin=1in]{geometry}
+\newtheorem{proposition}{Proposition}
+\title{Exact column-moment certificates for a 41-point pair-covering obstruction}
+\author{Aleksandr Gaifi}
+\date{December 20, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We describe a reproducible exact-arithmetic obstruction test for a hypothetical pair covering with 41 points and 41 blocks of size 7. The excess multigraph has degree two, and each incidence column must satisfy a fixed rational quadratic equality. This gives a finite family of admissible column types and integer moment constraints. We provide 35 explicit integer separation certificates for residual nonsimple cycle profiles, and a standard-library verifier that checks each inequality over all locally admissible columns. The earlier internal computation reports 2,583 nonsimple profiles surviving the determinant condition, 2,548 eliminated by weaker tests, and 35 by separation. The present note distinguishes the certified residual inequalities from a fully independently reviewed covering-number theorem and makes no priority claim.
+\end{abstract}
+\section{Reduction to an excess multigraph}
+A pair covering on $v$ points consists of $k$-subsets containing every unordered pair. Assume $v=b=41$ and $k=7$. Each point belongs to at least $\lceil40/6\rceil=7$ blocks, so by counting incidences each belongs to exactly seven. Let $B$ be the square binary incidence matrix and $E=BB^\mathsf{T}-6I-J$; here $J$ is the all-ones matrix. Then $E$ has zero diagonal, nonnegative integer entries and row sum two. Its components are simple cycles of length at least three and doubled edges (length two). Put $D=6I+E$. Since the eigenvalues of the symmetric degree-two adjacency matrix lie between $-2$ and $2$, $D$ and $D+J$ are positive definite. Thus $B$ is nonsingular.
+\begin{proposition}
+For every column $x$ of $B$, $\mathbf{1}^{\mathsf T}x=7$ and $x^\mathsf{T}D^{-1}x=9/8$.
+\end{proposition}
+\begin{proof}
+$D\mathbf{1}=8\mathbf{1}$; direct multiplication gives
+$(D+J)^{-1}=D^{-1}-J/(8\cdot49)$. Since $B$ is nonsingular,
+$x^\mathsf{T}(BB^\mathsf{T})^{-1}x=1$ for an incidence column. Substitution yields the claimed equality.
+\end{proof}
+Also $\det(BB^\mathsf{T})=49\det(D)/8$ is a square integer. Cycle determinants can be computed directly by exact fraction-free elimination. This necessary condition is related to earlier nonexistence techniques for symmetric coverings \cite{fhh}.
+\section{Exact finite constraints}
+For a component of length $a$, the inverse of $6I+E_a$ is circulant. Let its first row be $r/d$ with integer $d>0$. A local subset $S$ of size $s$ contributes
+\[
+ (s r_0+2\sum_{\{i,j\}\subset S}r_{(i-j)\bmod a})/d.
+\]
+For length two the doubled edge is included in $E_a$. The verifier enumerates all local subsets up to size seven; for the full weak screen only, nonempty subsets can be translated to contain zero. Aggregation over components tests total size seven and total quadratic contribution $9/8$ using integers with a common denominator. Positivity permits discarding a partial contribution larger than $9/8$.
+For a single component the incidence count over columns is $7a$. The sum of the squares of its local subset sizes is $\mathbf{1}_a^\mathsf{T}BB^\mathsf{T}\mathbf{1}_a=a(a+8)$. Hence their pair-count moment is $a(a+1)/2$. A finite count-and-pair dynamic program tests these moments.
+\section{Separation certificates}
+For each fixed profile let $m_a$ be the multiplicity of length $a$. Define a feature vector for a column by recording a constant one, the selected counts within each length group, the unordered selected pairs at each cyclic distance within individual components, and pairs spanning distinct components (grouped by component lengths). The sum over all columns must equal a specified target $t$:
+\begin{itemize}
+\item 41 columns; selected counts $7am_a$;
+\item within-component distance-$j$ pairs: $m_a$ times the number of unordered distance-$j$ pairs in an $a$-cycle times their multiplicity (three for a doubled edge, two for adjacent points in a simple cycle, one otherwise);
+\item between different components of length $a$: $\binom{m_a}{2}a^2$; between lengths $a,b$: $am_abm_b$.
+\end{itemize}
+\begin{proposition}
+If an integer feature multiplier $y$ satisfies $y^\mathsf{T}f(x)\geq0$ for every admissible column $x$, but $y^\mathsf{T}t<0$, the profile is impossible.
+\end{proposition}
+\begin{proof}
+Summing the column inequalities gives $y^\mathsf{T}t\geq0$, a contradiction.
+\end{proof}
+The accompanying verifier recomputes targets, independently enumerates local binary subsets and obtains the minimum of $y^\mathsf{T}f(x)$ by a finite integer dynamic program. The state records weight and scaled quadratic value; when combining distinct length groups it also records their selected counts to compute cross-group pair products. There is no floating-point feasibility tolerance or LP solver in this verification.
+\section{Computational evidence and limitations}
+An earlier internal replay enumerated 7,245 partitions of 41 into parts at least two, including 5,170 with a doubled edge. For the latter, 2,587 failed the determinant condition, 787 failed the admissible-column test, 1,761 failed the component-moment test and 35 remained. The 35 supplied certificate vectors have been rerun in a portable verifier on December 20: each minimum is nonnegative and each target dot product is strictly negative. The verifier has a full-screen option that reconstructs the banks and checks agreement of the surviving profile set with the certificate set. This note does not treat that option, the simple-cycle structural argument, or a current literature comparison as independently confirmed. In particular, these residual certificates alone do not prove $C(41,7,2)\geq42$. No claim of priority, external peer review, or award eligibility is made.
+\section*{Reproducibility}
+Files: \texttt{verify.py}, \texttt{simple\_verifier.py}, \texttt{farkas\_certificates.json}, and \texttt{residual\_receipt.json}. Run \texttt{python verify.py}; \texttt{python verify.py --full} is the more expensive full computational replay. Assertions must be enabled. The earlier evidence portfolio resides at \url{https://github.com/AleksandrG11/pair-covering-design-lab/tree/main/research/2026-12-20-evidence-portfolio}. Research direction: Aleksandr Gaifi. Mathematical derivation, implementation, and drafting were AI-assisted. This is a review draft; human verification of the manuscript and its declarations is required before formal deposit.
+\begin{thebibliography}{9}
+\bibitem{fhh} N. Franceti\'c, S. Herke and D. Horsley, More nonexistence results for symmetric pair coverings, Linear Algebra and its Applications 487 (2015), arXiv:1505.05949.
+\end{thebibliography}
+\end{document}

@@ -1,6 +1,9 @@
-# Exact residual certificates for C(41,7,2)
-**Status: research review draft. Not a claim of a new covering-number record, peer review, or external verification.**
-20 December 2026: all 35 supplied Farkas inequalities passed exact replay on both Mac and the execution environment. The full portable replay on HP completed 7,245 profiles; weak tests left 35 nonsimple residual profiles, exactly matching the certificate set. See full_receipt.json. The structural lemmas needed for the simple-cycle argument and prior-art/priority checks remain separate review gates.
-Run `python verify.py` (assertions enabled); or `python verify.py --full` to regenerate the complete cycle banks, test the simple profiles, and check surviving profiles.
-Files: verify.py, simple_verifier.py, farkas_certificates.json, residual_receipt.json, full_receipt.json, review-draft.tex.
-Research direction: Aleksandr Gaifi. AI-assisted derivation, implementation and drafting. No independent expert endorsement has been obtained.
+# Computer-assisted candidate exact value C(41,7,2)=42
+**Status: complete internal exact computational replay; mathematical argument and priority remain for independent review.**
+On 20 December 2026 the unified standard-library proof verifier regenerated 281 local banks and screened all 7,245 cycle profiles: 3,621 determinant exclusions; 1,243 no-column exclusions; 2,343 component-moment exclusions; 38 exact integer Farkas certificates; zero unresolved. The unified method avoids the earlier simple-cycle periodicity and Hamiltonian lemmas entirely. All 38 residual certificates also passed a separate Mac replay.
+The publicly reported 42-block construction belongs to IRSI (September 2026), not to this project. Its archive hash and independent check of all 820 unordered pairs are recorded in c41_third_party_upper.json. With the computational lower-bound argument, this gives the candidate exact value 42. No priority, external peer review, or table-maintainer endorsement is claimed.
+## Reproduce
+Run `python verify_all.py` for 38 residual inequalities; run `python verify_all.py --full` for all profiles, with assertions enabled. See unified_full_receipt.json. The source uses verify.py and the exact determinant routine in simple_verifier.py only; neither earlier simple-profile test nor structural lemma is used in the unified run.
+Upper witness: download the publicly attributed IRSI archive from the URL in c41_third_party_upper.json to irsi_public_source.zip, then run `python verify_public_upper.py`. No third-party code is executed or witness redistributed here.
+Earlier 35-certificate files are retained for traceability; use 38-certificate unified files for the current result.
+Research direction: Aleksandr Gaifi. AI-assisted mathematical derivation, implementation and manuscript drafting. Human verification and author review required before formal deposit.

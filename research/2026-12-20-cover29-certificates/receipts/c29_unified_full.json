@@ -1,0 +1,160 @@
+{
+  "status": "complete",
+  "profiles": 847,
+  "determinant": 423,
+  "no_columns": 172,
+  "component_moments": 246,
+  "exact_farkas": [
+    {
+      "cycles": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        6
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -4
+    },
+    {
+      "cycles": [
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        6,
+        6
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -6
+    },
+    {
+      "cycles": [
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -6
+    },
+    {
+      "cycles": [
+        2,
+        3,
+        4,
+        4,
+        4,
+        6,
+        6
+      ],
+      "minimum_over_all_actual_columns": 0,
+      "negative_target": -144
+    }
+  ],
+  "anchored_profiles": [
+    {
+      "cycles": [
+        6,
+        6,
+        6,
+        3,
+        3,
+        3,
+        2
+      ],
+      "enumerated": 475020,
+      "admissible": 8604,
+      "anchor_orbits": 2,
+      "checks": [
+        {
+          "anchor": [
+            0,
+            3,
+            6,
+            9,
+            27,
+            28
+          ],
+          "compatible": 16,
+          "status": "excluded_pair_capacity",
+          "witness": [
+            0,
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "anchor": [
+            0,
+            3,
+            18,
+            21,
+            27,
+            28
+          ],
+          "compatible": 882,
+          "status": "excluded_pair_capacity",
+          "witness": [
+            0,
+            19,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "cycles": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "enumerated": 475020,
+      "admissible": 28574,
+      "anchor_orbits": 1,
+      "checks": [
+        {
+          "anchor": [
+            0,
+            3,
+            6,
+            9,
+            21,
+            22
+          ],
+          "compatible": 4656,
+          "status": "excluded_exact_pair_weights",
+          "min_slack": 0,
+          "target": -54
+        }
+      ]
+    }
+  ],
+  "positive_controls": 2,
+  "unresolved": 0,
+  "scope": "Computational lower-bound proof candidate; mathematical reductions and priority require external review"
+}

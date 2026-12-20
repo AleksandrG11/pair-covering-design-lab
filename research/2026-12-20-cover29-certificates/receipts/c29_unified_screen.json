@@ -1,0 +1,79 @@
+{
+  "status": "complete",
+  "population": 847,
+  "determinant_excluded": 423,
+  "counts": {
+    "excluded_no_column": 172,
+    "excluded_component_moments": 246,
+    "not_excluded": 6
+  },
+  "remaining": [
+    [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6
+    ],
+    [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    [
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4
+    ],
+    [
+      2,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    [
+      2,
+      3,
+      4,
+      4,
+      4,
+      6,
+      6
+    ]
+  ],
+  "scope": "Exact weak screen only. All surviving profiles require further certified contradiction."
+}

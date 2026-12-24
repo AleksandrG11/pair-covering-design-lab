@@ -1,0 +1,119 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Z}{\mathbb{Z}}
+\DeclareMathOperator{\row}{row}
+\DeclareMathOperator{\rank}{rank}
+
+\title{Positive-rate nilpotent lifts have bounded minimum distance,\\with an application to a conjecture of Kasai}
+\author{Aleksandr Gaifi\\\small ORCID 0009-0005-1975-9900}
+\date{24 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Let a CSS code be obtained from a protograph with $L$ columns by substituting permutations taken from a set of $m$ permutations that generates a nilpotent group of class at most $c$. We note that if the rate is at least $\rho>0$, then the minimum distance is bounded by a constant depending only on $L,m,c,\rho$, and not on the lift size; moreover, at least half of the logical qubits admit canonical logical pairs of bounded weight. The proof combines polynomial growth of nilpotent groups with an elementary separator argument, and we claim no novelty for either tool. The main affine-permutation family of Kasai (arXiv:2611.28847) is of this kind, with class two. Consequently its distance satisfies $d_t<2^{1670}$ for every $t$, which proves the existence part of Kasai's conjecture on a finite size-independent distance upper bound. The constant is very far from sharp, and the conjectured improvement of the distance towards a bound is not addressed.
+\end{abstract}
+
+\section{Introduction}
+Kasai \cite{Kasai} gives explicit extensions of quantum LDPC codes built from affine permutation matrices. For the main construction he conjectures the existence of a finite structural distance upper bound, together with improvement of the distance towards that bound as the size increases. This note settles the first of these two assertions for the main family.
+
+For classical codes built from commuting permutation matrices, size-independent distance bounds are well known \cite{MD,SV}. For quantum codes, restrictions on distance coming from the connectivity of the check structure are also well established \cite{BPT,BK}. The argument below is in this tradition: we record that it applies to every nilpotent lift of bounded class at positive rate, and in particular to the family of \cite{Kasai}, whose permutations do not commute.
+
+\section{Setting}
+Let $\Omega$ be a finite set of $P$ elements and $\sigma_1,\dots,\sigma_m$ permutations of $\Omega$ generating a group $\Gamma$. Let $H_X$ and $H_Z$ be block matrices with $L$ block columns whose $P\times P$ blocks are sums over $\F_2$ of matrices of some of the $\sigma_a$ (possibly none); the matrix of $\sigma$ has its one in row $\omega$ in column $\sigma^{-1}\omega$. We assume $H_XH_Z^{\mathsf T}=0$ and set $n=LP$, $k=n-\rank H_X-\rank H_Z$. Qubits are the elements of $V=\{1,\dots,L\}\times\Omega$. Let $G$ be the graph on $V$ in which two distinct qubits are adjacent if some row of $H_X$ or of $H_Z$ contains both. The distance is $d=\min(d_X,d_Z)$, where $d_X$ is the least weight of a vector in $\ker H_Z\setminus\row H_X$, and $d_Z$ is defined symmetrically.
+
+\section{Two lemmas}
+\begin{lemma}[growth]\label{growth}
+If $\Gamma$ is nilpotent of class at most $c$, then every ball of radius $r$ in $G$, or in an induced subgraph of $G$, has at most $F(r)=L\,\gamma_{m,c}(2r)$ vertices, where $\gamma_{m,c}(s)$ is the number of elements of word length at most $s$ in the free nilpotent group of class $c$ on $m$ generators. The function $F$ is polynomially bounded.
+\end{lemma}
+\begin{proof}
+Two qubits in a common row have the form $(l,\sigma_a^{-1}\omega)$ and $(l',\sigma_b^{-1}\omega)$. Hence one step in $G$ applies the element $\sigma_b^{-1}\sigma_a$ to the lift coordinate. A path of length $r$ from $(l_0,\omega_0)$ therefore ends at some $(l,w\omega_0)$ with $w\in\Gamma$ of word length at most $2r$. Since $\Gamma$ is a quotient of the free nilpotent group, the number of such $w$ is at most $\gamma_{m,c}(2r)$. Polynomial growth is a theorem of Bass and Guivarc'h \cite{Bass,Guivarch}. Distances in an induced subgraph are not smaller than in $G$.
+\end{proof}
+
+\begin{lemma}[peeling]\label{peel}
+Let $G$ be a finite graph on $n$ vertices such that every ball of radius $r$ in every induced subgraph has at most $F(r)$ vertices. Let $\varepsilon>0$ and let $R\ge1$ be an integer with $(1+\varepsilon)^R>F(R)$. Then there is a set $T$ of at most $\varepsilon n$ vertices such that $G-T$ is a disjoint union of pieces $U_i$, with no edges between different pieces, and $|U_i|\le F(R)$.
+\end{lemma}
+\begin{proof}
+Take any vertex of the current graph and let $B(r)$ be its ball. If $|B(r+1)\setminus B(r)|>\varepsilon|B(r)|$ for all $r<R$, then $|B(R)|>(1+\varepsilon)^R>F(R)$, which is impossible. So some $r<R$ violates this inequality. Keep $U=B(r)$, put the shell $B(r+1)\setminus B(r)$ into $T$, delete both, and repeat until nothing is left. Every neighbour of $U$ in the current graph lies in $U$ or in the shell, so there are no edges between different kept pieces. Each shell has size at most $\varepsilon$ times its piece, hence $|T|\le\varepsilon\sum|U_i|\le\varepsilon n$.
+\end{proof}
+
+\section{Local logical operators}
+\begin{theorem}\label{main}
+Let $T$ and $U_i$ be as in Lemma \ref{peel}, applied to the graph $G$ of a CSS pair.
+\begin{enumerate}
+\item[(a)] If $|T|<k$, then $d_X$ and $d_Z$ are at most $\max_i|U_i|$.
+\item[(b)] There are at least $k-2|T|$ pairs $(x_j,z_j)$ with $x_j\in\ker H_Z$, $z_j\in\ker H_X$ and $x_j\cdot z_{j'}=\delta_{jj'}$, where for each $j$ both vectors are supported in one and the same piece $U_i$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+Choose a complement $\Lambda_X$ of $\row H_X$ in $\ker H_Z$; it has dimension $k$. The vectors of $\Lambda_X$ vanishing on $T$ form a space of dimension at least $k-|T|$. Such an $x$ is the sum of its restrictions $x|_{U_i}$. The support of a row of $H_Z$ is a clique in $G$, so it meets at most one $U_i$; hence every $x|_{U_i}$ lies in $\ker H_Z$. If $x\ne0$, then $x\notin\row H_X$, so some $x|_{U_i}\notin\row H_X$. This gives (a) for $d_X$, and $d_Z$ is symmetric.
+
+For (b), the dot product induces a perfect pairing between $Q_X=\ker H_Z/\row H_X$ and $Q_Z=\ker H_X/\row H_Z$. Let $A\subseteq Q_X$ be spanned by classes of vectors of $\ker H_Z$ supported in a single piece, and define $B\subseteq Q_Z$ likewise. The previous paragraph shows $\dim A\ge k-|T|$, and similarly $\dim B\ge k-|T|$. The pairing restricted to $A\times B$ has rank at least $\dim A+\dim B-k\ge k-2|T|$. Take for each piece spanning sets of the local elements of $\ker H_Z$ and of $\ker H_X$. Vectors from different pieces are orthogonal, so the matrix of all their dot products is block diagonal, and its rank is the rank of the pairing on $A\times B$. Row and column operations inside each block, which keep supports inside the same piece, produce the required pairs.
+\end{proof}
+
+\begin{corollary}\label{general}
+Suppose $\Gamma$ is nilpotent of class at most $c$ and $k\ge\rho n$ with $\rho>0$. Then $d\le F(R)$ for any $R$ with $(1+\rho/2)^R>F(R)$, and there are at least $k/2$ canonical logical pairs of weight at most $F(R')$ for any $R'$ with $(1+\rho/4)^{R'}>F(R')$. These bounds depend only on $L,m,c,\rho$.
+\end{corollary}
+\begin{proof}
+Apply Lemmas \ref{growth} and \ref{peel} with $\varepsilon=\rho/2$, giving $|T|\le\rho n/2<k$, and with $\varepsilon=\rho/4$, giving $k-2|T|\ge k-\rho n/2\ge k/2$. Then use Theorem \ref{main}. Suitable $R,R'$ exist because $F$ is polynomially bounded.
+\end{proof}
+
+Thus a family of lifts of a fixed size protograph, built from boundedly many permutations, with distance tending to infinity and rate bounded below cannot use nilpotent groups of bounded class. The same proof applies to classical binary codes, using only the first part of Theorem \ref{main}.
+
+\section{Kasai's main family}
+Put $P_t=192\cdot2^t$ and $D_t=96\cdot2^{\lfloor t/2\rfloor}$, so that $D_t^2\equiv0\pmod{P_t}$. The main construction of \cite[eq.~(8)]{Kasai}, with the published rule \cite{Data}, has $J=3$, $L=8$ and uses $48$ maps
+\[f_a(u)=(1+D_ts_a)u+b_a(t)\pmod{P_t},\]
+where the integers $s_a$ are independent of $t$ and satisfy $|s_a|\le4$. There are $3P_t$ rows in each sector and $8P_t$ qubits, so $k\ge 2P_t=n/4$. A commutator $f_af_{a'}f_a^{-1}f_{a'}^{-1}$ is the translation by $D_t(s_ab_{a'}-s_{a'}b_a)$, which commutes with all maps because $D_t^2=0$. So the group has class at most two and Corollary \ref{general} applies. The next lemma gives explicit constants; the shifts $b_a$ play no role.
+
+\begin{lemma}\label{coords}
+Let $S=4$. Every word of length $\ell$ in the maps $f_a^{\pm1}$ equals
+\[u\mapsto\Bigl(1+D_t\sum_av_as_a\Bigr)u+\sum_a(v_a+D_tc_a)b_a\pmod{P_t}\]
+for integers with $\sum_a|v_a|\le\ell$ and $\sum_a|c_a|\le S\ell(\ell+1)/2$.
+\end{lemma}
+\begin{proof}
+Induct on $\ell$, appending $f_a^{e}$, $e=\pm1$, on the right, and note $f_a^{-1}(u)=(1-D_ts_a)u-b_a+D_ts_ab_a$. With $s=\sum_av_as_a$ for the previous word, $v_a$ changes by $e$, and $c_a$ changes by $es$ if $e=1$ and by $es+s_a$ if $e=-1$. At step $j$ we have $|s|\le S(j-1)$, so $c_a$ changes by at most $Sj$ in absolute value.
+\end{proof}
+
+Let $B_q(N)=\sum_i2^i\binom qi\binom Ni$ be the number of integer points $v\in\Z^q$ with $\sum|v_a|\le N$. By Lemma \ref{coords} and the proof of Lemma \ref{growth}, balls of radius $r$ in $G$ have at most
+\[F(r)=8\,B_{48}(2r)\,B_{48}\bigl(4r(2r+1)\bigr)\]
+vertices, uniformly in $t$.
+
+\begin{theorem}\label{kasai}
+For every $t\ge0$ the code of the main family has $d_t<2^{1670}$, and it has at least $k_t/2$ canonical logical pairs all of whose representatives have weight less than $2^{1967}$.
+\end{theorem}
+\begin{proof}
+Exact integer arithmetic (\texttt{anc/bound.py}) shows $(31/25)^{5381}>F(5381)$ with $F(5381)<2^{1670}$, and $(17/16)^{22489}>F(22489)$ with $F(22489)<2^{1967}$. In the first case $|T|\le\frac{6}{25}n<n/4\le k$, and Theorem \ref{main}(a) applies. In the second $|T|\le n/16$, so $k-2|T|\ge k-n/8\ge k/2$, and Theorem \ref{main}(b) applies.
+\end{proof}
+
+\begin{remark}
+These constants are existence bounds only. The published instances have exact distances $26$ at $t=0$ and $32$ at $t=1$ \cite{Data}. Theorem \ref{kasai} does not determine the best bound, does not show monotonicity, and does not show that the bound is approached.
+\end{remark}
+
+\section{Checks and reproducibility}
+The proofs above do not depend on computation apart from the two integer inequalities. The script \texttt{anc/bound.py} evaluates them with the Python standard library. The script \texttt{anc/check\_family.py} checks, on a copy of the public data \cite{Data}, the form of the slopes, $H_XH_Z^{\mathsf T}=0$ and the dimensions of the instances $P=192,384$ ($k=388,772$).
+
+\section*{Authorship and use of AI}
+The author initiated and directed this project. AI systems substantially produced the mathematical argument, the programs and the text; the write-up and the checks reported here were prepared with Anthropic's Claude. The work has not been peer reviewed or formalised in a proof assistant. We are not aware of an earlier proof of Theorem \ref{kasai} (a brief search on 24 December 2026, not exhaustive).
+
+\begin{thebibliography}{9}
+\bibitem{BK} N. Baspin and A. Krishna, Connectivity constrains quantum codes, \emph{Quantum} \textbf{6} (2022), 711.
+\bibitem{Bass} H. Bass, The degree of polynomial growth of finitely generated nilpotent groups, \emph{Proc. London Math. Soc.} (3) \textbf{25} (1972), 603--614.
+\bibitem{BPT} S. Bravyi, D. Poulin and B. Terhal, Tradeoffs for reliable quantum information storage in 2D systems, \emph{Phys. Rev. Lett.} \textbf{104} (2010), 050503.
+\bibitem{Guivarch} Y. Guivarc'h, Croissance polynomiale et p\'eriodes des fonctions harmoniques, \emph{Bull. Soc. Math. France} \textbf{101} (1973), 333--379.
+\bibitem{Kasai} K. Kasai, Increasing quantum LDPC code distance through explicit extensions, arXiv:2611.28847 (2026).
+\bibitem{Data} K. Kasai, apm-pp-distance-extensions, data and rules, commit 02401b9, \url{https://github.com/kasaikenta/apm-pp-distance-extensions}.
+\bibitem{MD} D. J. C. MacKay and M. C. Davey, Evaluation of Gallager codes for short block length and high rate applications, in \emph{Codes, Systems, and Graphical Models}, IMA Vol. Math. Appl. 123, Springer, 2001, 113--130.
+\bibitem{SV} R. Smarandache and P. O. Vontobel, Quasi-cyclic LDPC codes: influence of proto- and Tanner-graph structure on minimum Hamming distance upper bounds, \emph{IEEE Trans. Inform. Theory} \textbf{58} (2012), 585--607.
+\end{thebibliography}
+\end{document}

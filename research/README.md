@@ -4,6 +4,7 @@ The entries below link to reproducible material. The public notes are AI-assiste
 
 | Question | Current evidence | What remains open |
 |---|---|---|
+| [Positive-rate nilpotent lifts have bounded distance; d < 2^1670 for Kasai's main family](2026-12-24-nilpotent-lifts/) | Paper with proof and scripts | Independent review and peer review |
 | [C(36,7,2)=33, C(49,8,2)>=45](2026-12-11-lower-bounds/) | Paper, exact certificates and checker (computer-assisted proof) | Independent review and peer review |
 | [C(29,6,2)=30, C(41,7,2)=42, C(55,8,2)>=56](2026-12-24-covering-numbers/) | Paper with programs and certificates (computer-assisted proof; upper bounds by others) | Independent review and peer review |
 | [Unbounded distance degradation in fixed-degree covers of quantum codes](2026-12-16-strict-ternary-bicycle-covers/) | [Consolidated preprint v0.3](https://doi.org/10.5281/zenodo.25308524): strict ternary theorem, generalized prime-field construction, exact-distance refinements and low-weight exclusion; fourteen finite parameter checks | Independent assessment of the analytic proofs and priority |

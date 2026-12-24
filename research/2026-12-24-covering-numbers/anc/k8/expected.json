@@ -1,0 +1,8 @@
+{
+  "candidate": "C(55,8,2)>=56",
+  "profiles": 65121,
+  "unknown": [],
+  "local_bank_subsets": 11659000,
+  "long_subsets": 119079907,
+  "scope": "Internal computed lower bound; no external peer review."
+}

@@ -1,0 +1,102 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\T}{^{\mathsf T}}
+\title{The covering numbers $C(29,6,2)=30$ and $C(41,7,2)=42$,\\ and the bound $C(55,8,2)\ge 56$}
+\author{Aleksandr Gaifi\\ \small ORCID 0009-0005-1975-9900}
+\date{24 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For $v=k^2-k-1$ and $k\ge4$ the Sch\"onheim bound for pair coverings is $C(v,k,2)\ge v$. We give a computer-assisted proof that it is not attained for $k=6,7,8$: there is no covering of the pairs of $29$, $41$ or $55$ points by, respectively, $29$ blocks of size $6$, $41$ blocks of size $7$ or $55$ blocks of size $8$. Together with published constructions this gives $C(29,6,2)=30$, $C(41,7,2)=42$ and $56\le C(55,8,2)\le57$.
+\end{abstract}
+
+\section{Introduction}
+A \emph{$(v,k,2)$ covering} is a family of $k$-subsets (blocks) of a $v$-set such that every pair of points lies in at least one block; $C(v,k,2)$ is the least number of blocks. Let $v=k^2-k-1$ with $k\ge4$. The Sch\"onheim bound~\cite{sch} equals $v$, and a covering with $v$ blocks is called \emph{symmetric}. Such coverings exist for $k=4,5$. Nonexistence methods for symmetric coverings were developed in~\cite{bbhms,fhh}; the latter leaves $31$, $248$ and $1820$ possible excess types open for $k=6,7,8$.
+
+\begin{theorem}\label{main}
+There is no symmetric $(k^2-k-1,k,2)$ covering for $k\in\{6,7,8\}$. Consequently $C(29,6,2)=30$, $C(41,7,2)=42$ and $56\le C(55,8,2)\le 57$.
+\end{theorem}
+The upper bounds $30$, $42$ and $57$ are taken from the La Jolla Covering Repository~\cite{ljcr}; they are not results of this paper. For $(41,7)$ the $42$-block covering published in~\cite{irsi} was also re-checked pair by pair.
+
+\section{Reduction}
+Suppose a covering with $b\le v$ blocks exists. A point lies in at least $\lceil (v-1)/(k-1)\rceil=k$ blocks, so $bk\ge vk$; hence $b=v$ and every point lies in exactly $k$ blocks. Let $B$ be the $v\times v$ point--block incidence matrix, $J$ the all-ones matrix and $E=BB\T-(k-1)I-J$. Then $E$ is a symmetric non-negative integer matrix with zero diagonal and all row sums $2$: the adjacency matrix of a $2$-regular loopless multigraph. Its components are cycles of length $a\ge 2$, where $a=2$ means a double edge. The multiset of cycle lengths (the \emph{type}) is a partition of $v$ into parts at least $2$; there are $847$, $7245$ and $65121$ types for $k=6,7,8$.
+
+\begin{lemma}\label{col}
+Let $D=(k-1)I+E$. Then $D$ is positive definite, $\det(BB\T)=\frac{k^2}{k+1}\det D$, $B$ is invertible, and any two columns $x,y$ of $B$ satisfy $x\T D^{-1}y=\delta_{xy}+\frac1{k+1}$.
+\end{lemma}
+\begin{proof}
+The eigenvalues of $E$ lie in $[-2,2]$, so $D$ is positive definite, and $D\one=(k+1)\one$. Since $BB\T=D+J$, the matrix determinant lemma gives the determinant, and $(D+J)^{-1}=D^{-1}-J/(k^2(k+1))$. Invertibility of $B$ gives $B\T(BB\T)^{-1}B=I$. Every column of $B$ has $k$ ones, and the claim follows.
+\end{proof}
+In particular $x\T D^{-1}x=\frac{k+2}{k+1}$ for every column. Because $D$ is block diagonal, $x\T D^{-1}x$ is a sum of contributions of the individual cycles, each depending only on the points of $x$ on that cycle. A $0/1$ vector with $k$ ones satisfying this equation is called \emph{admissible}.
+
+\section{Necessary conditions}
+\paragraph{Determinant.} $\det(BB\T)$ must be a square. This excludes exactly the types with an even number of cycles, in agreement with~\cite{bbhms}.
+
+\paragraph{Rational congruence ($k=8$).} $BB\T=D+J$ is rationally congruent to $I$. The matrices $D$ and $D+J$ agree on $\one^\perp$ and have eigenvalues $k+1=9$ and $k^2=64$ on $\one$; as $64/9$ is a square, $D$ is rationally congruent to $I$. So the Hasse--Minkowski invariants of $D$, computed cycle by cycle, must be trivial at every prime.
+
+\paragraph{Existence of columns and moments.} For each cycle length $a$ present in a type, compute the set $S_a$ of numbers $s$ such that some admissible vector has exactly $s$ points on a given $a$-cycle $Z$. If $s_1,\dots,s_v\in S_a$ are these numbers for the $v$ columns, then $\sum s_i=ak$ and $\sum s_i^2=\one_Z\T BB\T\one_Z=a^2+(k+1)a$, so $\sum\binom{s_i}{2}=\binom{a+1}{2}$. A type is impossible if $S_a$ is empty, or if no $v$ elements of $S_a$ satisfy both equations.
+
+\paragraph{Integer separation.} Let $f(x)$ record: the constant $1$; the number of points of $x$ on cycles of each length; the number of pairs of $x$ at each cyclic distance within a cycle (grouped by cycle length); and the number of pairs of $x$ lying on two different cycles (grouped by the two lengths). The sum $t$ of $f(x)$ over all columns is determined by $BB\T=(k-1)I+J+E$. If an integer vector $w$ satisfies $w\T f(x)\ge0$ for every admissible $x$ and $w\T t<0$, the type is impossible. The vectors $w$ are supplied; the minimum of $w\T f(x)$ is recomputed by exact dynamic programming.
+
+\paragraph{Simple excess ($k=8$).}
+\begin{lemma}
+Suppose $E$ has no double edge and let $F=B\T B-7I-J$. Then $F$ is the adjacency matrix of a $2$-regular graph with the same cycle lengths as $E$. The block $M$ of $B$ between a row cycle of length $a$ and a column cycle of length $b$ satisfies: its entries are periodic with period $g=\gcd(a,b)$ in both directions; $M=0$ if neither of $a,b$ divides the other; its row sums are a constant $q$, with $q\le1$ if $a>b$, and $q\in\{0,b/a\}$ if $a<b$.
+\end{lemma}
+\begin{proof}
+$F=B^{-1}EB$ is a symmetric integer matrix with zero diagonal, row sums $2$ and $\operatorname{tr}F^2=\operatorname{tr}E^2=2v=\sum F_{ij}$. Hence $\sum(F_{ij}^2-F_{ij})=0$, so $F$ is a $0/1$ matrix. Similar unions of cycles have the same cycle lengths. From $EB=BF$ we get $C_aM=MC_b$, where $C_n$ is the adjacency matrix of the $n$-cycle. In Fourier coordinates only equal eigenvalues $2\cos(2\pi i/a)=2\cos(2\pi j/b)$ couple, and then $i/a$ is a multiple of $1/g$; this gives periodicity, and since the constant mode couples only to the constant mode, row and column sums of $M$ are constant. If $g<\min(a,b)$ and $M\ne0$: for $g=1$ the block is all ones and two rows share $b\ge3$ columns; for $g\ge2$ two non-adjacent rows at distance $g$ share at least $b/g\ge2$ columns. Both are impossible. If $a>b$, rows at distance $b$ are non-adjacent and agree on $M$, so $q\le1$. If $a<b$, apply the same argument to columns.
+\end{proof}
+Numbering the cycles by $i$, with lengths $a_i$ and block row sums $q_{ij}$, we obtain
+\begin{equation}\label{quot}
+\sum_j q_{ij}=8,\quad \sum_i \frac{a_iq_{ij}}{a_j}=8,\quad \sum_j \frac{a_iq_{ij}^2}{a_j}=9+a_i,\quad \sum_j\frac{q_{ij}q_{lj}}{a_j}=1\ (i\ne l).
+\end{equation}
+A type is impossible if \eqref{quot} has no admissible integer solution.
+
+\paragraph{Anchored columns ($k=6$).} For the types $(6,6,6,3,3,3,2)$ and $(3^7,2^4)$, some column contains both ends of a double edge. Up to the symmetries of the cycles there are two, respectively one, such columns $A$. Every other column $y$ is admissible and has $x_A\T D^{-1}y=1/7$. Enumerating all such $y$, either some pair of points cannot be covered the required number of times, or an explicit integer weighting of pairs is non-negative on every compatible column but negative on the required total.
+
+\section{The last two types for $k=8$}
+Both have simple excess, so the lemma applies.
+
+\paragraph{Type $(5^{11})$.} Up to symmetry an admissible column meets the eleven cycles in $(3,1,1,1,1,1,0^5)$ or $(2,2,2,1,1,0^6)$ points. For the second kind, enumeration of compatible columns leaves a pair of points that cannot be covered; so all columns are of the first kind. Let $Q=(q_{ij})$. By \eqref{quot}, $QQ\T=9I+5J$, and $Q$ has one $3$ and five $1$s in each column; a row has norm $14$ and so at most one $3$. Hence, after ordering, $Q=3I+A$, and $QQ\T=9I+5J$ shows that $A$ is a doubly regular tournament on $11$ vertices. Enumeration gives five normalised possibilities.
+
+A $5\times5$ block with $C_5M=MC_5$ and $0/1$ entries is a circulant or a reversed circulant. The diagonal blocks have weight $3$, and $BB\T$ forces three cyclically consecutive entries; relabel columns so that row $x$ of cycle $i$ meets columns $x+\{-1,0,1\}$. For an arc $i\to j$ of $A$ the block $(i,j)$ is $x\mapsto e_{ij}x+a_{ij}$ with $e_{ij}=\pm1$, $a_{ij}\in\mathbb F_5$. Rows of cycles $i$ and $j$ share exactly one column for each pair, so the contributions of the three common column cycles ($j$ and two common out-neighbours $l,m$) partition $\mathbb Z_5^2$: three parallel lines from $j$ and one line each from $l,m$. Two lines of opposite slopes $\pm1$ meet exactly once, hence $e_{il}e_{jl}=e_{ij}=e_{im}e_{jm}$. After normalising the arcs at one vertex by reflections, this linear system over $\mathbb F_2$ has full rank $55$, so all $e_{ij}=1$. Then the five lines are disjoint only if $\{a_{il}-a_{jl},\,a_{im}-a_{jm}\}=\{a_{ij}-2,\,a_{ij}+2\}$, so $(a_{il}-a_{jl})+(a_{im}-a_{jm})=2a_{ij}$. After normalising ten offsets by translations this system over $\mathbb F_5$ also has full rank, forcing all $a_{ij}=0$, which contradicts the required set $\{a_{ij}-2,a_{ij}+2\}$. Both ranks are computed for each of the five tournaments.
+
+\paragraph{Type $(5,25,25)$.} The equations \eqref{quot} force, up to relabelling, a long-cycle row with block row sums $(1,2,5)$. The first block contributes $1$ to an inner product of two rows exactly when the rows differ by a multiple of $5$. The last two blocks are circulants or reversed circulants of sets $A,C\subset\mathbb Z_{25}$ with $|A|=2$, $|C|=5$. Comparing with $BB\T$, the numbers of ordered differences from $A$ and from $C$ equal to $d\ne0$ add up to $g(d)=1+[d=\pm1]-[5\mid d]$. Hence $C$ has exactly one element in each residue class mod $5$, so it has exactly five differences in each non-zero class. Summing $g$ over the class of $\pm1$ gives $6$ and over the class of $2$ gives $5$. Thus the differences of $A$ lie in the classes $\pm1$, and each of $2,7,12,17,22$ is a difference of $C$ exactly once. Their sum is $10\pmod{25}$. But if $c_i\equiv i\pmod 5$ are the elements of $C$, these differences are $c_{i+2}-c_i$ $(i\in\mathbb Z_5)$, whose sum is $0$. \qed
+
+\section{Results}
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Types excluded by & $k=6$ & $k=7$ & $k=8$\\
+\midrule
+determinant & 423 & 3621 & 32555\\
+rational congruence & -- & -- & 30706\\
+simple-excess equations \eqref{quot} & -- & -- & 577\\
+no admissible column & 172 & 1243 & --\\
+column moments (incl.\ no column for $k=8$) & 246 & 2343 & 1273\\
+integer separation & 4 & 38 & 8\\
+individual arguments & 2 & -- & 2\\
+\midrule
+all types & 847 & 7245 & 65121\\
+\bottomrule
+\end{tabular}
+\end{center}
+Every type is excluded, which proves Theorem~\ref{main}.
+
+\section{Reproducibility and use of AI}
+The ancillary folder \texttt{anc/} contains the programs and certificates (Python; the $k=8$ package also needs NumPy and Numba) and a second implementation, \texttt{indep.py}, of the first three tests, written from their statements above, which reproduces the determinant, column and moment counts for $k=6,7$. The determinant counts coincide with those in~\cite{fhh}. Development history: \url{https://github.com/AleksandrG11/pair-covering-design-lab}.
+
+This is joint human--AI work. AI systems (OpenAI ChatGPT; Anthropic Claude) substantially produced the mathematical arguments, search and verification code, and text; Claude also re-checked the reductions. The author directed the project. The computations are not formalised in a proof assistant, and the paper has not been peer reviewed.
+
+\begin{thebibliography}{9}
+\bibitem{sch} J. Sch\"onheim, On coverings, \emph{Pacific J. Math.} 14 (1964), 1405--1411.
+\bibitem{bbhms} D. Bryant, M. Buchanan, D. Horsley, B. Maenhaut and V. Scharaschkin, On the non-existence of pair covering designs with at least as many points as blocks, \emph{Combinatorica} 31 (2011), 507--529.
+\bibitem{fhh} N. Franceti\'c, S. Herke and D. Horsley, More nonexistence results for symmetric pair coverings, \emph{Linear Algebra Appl.} 487 (2015); arXiv:1505.05949.
+\bibitem{ljcr} D. M. Gordon, La Jolla Covering Repository, \url{https://ljcr.dmgordon.org/cover/}, accessed 24 December 2026.
+\bibitem{irsi} Institute for Recursive Self Improvement, covering design archive, September 2026, \url{https://irsi.ai/records/irsi-certificates-2026-09-25.zip}.
+\end{thebibliography}
+\end{document}

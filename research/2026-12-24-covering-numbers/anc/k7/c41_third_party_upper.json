@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "source": "https://irsi.ai/records/irsi-certificates-2026-09-25.zip",
+  "source_sha256": "baba879c2874f0572ef7eae95f06ba9959c99a289706da0333d69563d781ca25",
+  "witness_path": "irsi-certificates-2026-09-25/covering-designs/C_41_7_2_42.txt",
+  "witness_sha256": "441bacea9990c658c57cebccd168770cb9ee7747e296cfab05532f8ebfe6c246",
+  "blocks": 42,
+  "pairs_covered": 820,
+  "credit": "IRSI, public construction September 2026. Independent standard-library recheck; no third-party checker executed. Upper bound is not claimed as ours."
+}

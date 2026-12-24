@@ -1,0 +1,377 @@
+{
+  "status": "complete",
+  "rows": [
+    {
+      "types": 5,
+      "record": {
+        "cycles": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          6
+        ],
+        "names": [
+          "columns",
+          "selected_2",
+          "within_2_1",
+          "same_length_cross_2",
+          "selected_3",
+          "within_3_1",
+          "same_length_cross_3",
+          "selected_6",
+          "within_6_1",
+          "within_6_2",
+          "within_6_3",
+          "different_lengths_2_3",
+          "different_lengths_2_6",
+          "different_lengths_3_6"
+        ],
+        "multipliers": [
+          -2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "target": [
+          29,
+          84,
+          21,
+          84,
+          54,
+          18,
+          27,
+          36,
+          12,
+          6,
+          3,
+          126,
+          84,
+          54
+        ],
+        "status": "excluded_exact_farkas"
+      },
+      "check": {
+        "cycles": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          6
+        ],
+        "minimum_over_all_actual_columns": 0,
+        "negative_target": -4
+      }
+    },
+    {
+      "cycles": [
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "types": 3,
+      "status": "unresolved",
+      "iterations": 49999
+    },
+    {
+      "types": 8,
+      "iterations": 4,
+      "record": {
+        "cycles": [
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          6,
+          6
+        ],
+        "names": [
+          "columns",
+          "selected_2",
+          "within_2_1",
+          "same_length_cross_2",
+          "selected_3",
+          "within_3_1",
+          "same_length_cross_3",
+          "selected_6",
+          "within_6_1",
+          "within_6_2",
+          "within_6_3",
+          "same_length_cross_6",
+          "different_lengths_2_3",
+          "different_lengths_2_6",
+          "different_lengths_3_6"
+        ],
+        "multipliers": [
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "target": [
+          29,
+          48,
+          12,
+          24,
+          54,
+          18,
+          27,
+          72,
+          24,
+          12,
+          6,
+          36,
+          72,
+          96,
+          108
+        ],
+        "status": "excluded_exact_farkas"
+      },
+      "check": {
+        "cycles": [
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          6,
+          6
+        ],
+        "minimum_over_all_actual_columns": 0,
+        "negative_target": -6
+      }
+    },
+    {
+      "types": 4,
+      "record": {
+        "cycles": [
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4
+        ],
+        "names": [
+          "columns",
+          "selected_2",
+          "within_2_1",
+          "selected_3",
+          "within_3_1",
+          "same_length_cross_3",
+          "selected_4",
+          "within_4_1",
+          "within_4_2",
+          "same_length_cross_4",
+          "different_lengths_2_3",
+          "different_lengths_2_4",
+          "different_lengths_3_4"
+        ],
+        "multipliers": [
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "target": [
+          29,
+          12,
+          3,
+          90,
+          30,
+          90,
+          72,
+          24,
+          6,
+          48,
+          30,
+          24,
+          180
+        ],
+        "status": "excluded_exact_farkas"
+      },
+      "check": {
+        "cycles": [
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4
+        ],
+        "minimum_over_all_actual_columns": 0,
+        "negative_target": -6
+      }
+    },
+    {
+      "cycles": [
+        2,
+        3,
+        3,
+        3,
+        6,
+        6,
+        6
+      ],
+      "types": 8,
+      "status": "unresolved",
+      "iterations": 49999
+    },
+    {
+      "types": 6,
+      "record": {
+        "cycles": [
+          2,
+          3,
+          4,
+          4,
+          4,
+          6,
+          6
+        ],
+        "names": [
+          "columns",
+          "selected_2",
+          "within_2_1",
+          "selected_3",
+          "within_3_1",
+          "selected_4",
+          "within_4_1",
+          "within_4_2",
+          "same_length_cross_4",
+          "selected_6",
+          "within_6_1",
+          "within_6_2",
+          "within_6_3",
+          "same_length_cross_6",
+          "different_lengths_2_3",
+          "different_lengths_2_4",
+          "different_lengths_2_6",
+          "different_lengths_3_4",
+          "different_lengths_3_6",
+          "different_lengths_4_6"
+        ],
+        "multipliers": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "target": [
+          29,
+          12,
+          3,
+          18,
+          6,
+          72,
+          24,
+          6,
+          48,
+          72,
+          24,
+          12,
+          6,
+          36,
+          6,
+          24,
+          24,
+          36,
+          36,
+          144
+        ],
+        "status": "excluded_exact_farkas"
+      },
+      "check": {
+        "cycles": [
+          2,
+          3,
+          4,
+          4,
+          4,
+          6,
+          6
+        ],
+        "minimum_over_all_actual_columns": 0,
+        "negative_target": -144
+      }
+    }
+  ],
+  "scope": "Only explicit exact Farkas certificates can exclude profiles. Solver/projection failure is unresolved."
+}

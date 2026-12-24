@@ -1,0 +1,7 @@
+title: Programs and certificates for the paper on C(29,6,2), C(41,7,2) and C(55,8,2)
+note: Run with assertions enabled (no python -O).
+k6: "cd k6 ; python3 verify_all_c29.py   (standard library)"
+k7: "cd k7 ; python3 verify_all.py --full   (standard library; without --full only the 38 certificates)"
+k8: "cd k8 ; pip install numpy==2.5.5 numba==0.68.1 ; python3 verify.py --workers 4"
+indep: "python3 indep.py 6 ; python3 indep.py 7   (second implementation of determinant, column and moment tests)"
+upper_bound_41: "The 42-block covering is by IRSI and is not redistributed; see k7/c41_third_party_upper.json. verify_public_upper.py expects irsi_public_source.zip from that source."

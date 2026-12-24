@@ -4,11 +4,11 @@ The entries below link to reproducible material. The public notes are AI-assiste
 
 | Question | Current evidence | What remains open |
 |---|---|---|
+| [C(36,7,2)=33, C(49,8,2)>=45](2026-12-11-lower-bounds/) | Paper, exact certificates and checker (computer-assisted proof) | Independent review and peer review |
 | [C(29,6,2)=30, C(41,7,2)=42, C(55,8,2)>=56](2026-12-24-covering-numbers/) | Paper with programs and certificates (computer-assisted proof; upper bounds by others) | Independent review and peer review |
 | [Unbounded distance degradation in fixed-degree covers of quantum codes](2026-12-16-strict-ternary-bicycle-covers/) | [Consolidated preprint v0.3](https://doi.org/10.5281/zenodo.25308524): strict ternary theorem, generalized prime-field construction, exact-distance refinements and low-weight exclusion; fourteen finite parameter checks | Independent assessment of the analytic proofs and priority |
 | [Are two 36-block designs just relabelings?](2026-12-11-coverings/comparison.md) | Pair counts distinguish both examples from Farahani v1.5.1 | How many inequivalent constructions exist? |
 | [How large can a Latin determinant be?](https://doi.org/10.5281/zenodo.25070622) | An explicit order-ten square attains 36,990,043,200. [Eight further candidates ruled out](2026-12-12-q12-final-sector/) | Global maximum and completeness of the search |
-| [Can 32 blocks cover 36 points?](2026-12-11-lower-bounds/) | Exact computational replay of 51 branches across two problems | Independent review of the mathematical reduction and priority |
 | [Can we reconstruct missing seabed elevations?](2026-12-12-bathymetry-benchmark/) | Simulated gaps in gridded data | Validation against withheld independent surveys |
 | [Can we predict molecular energy differences?](2026-12-12-qm9-benchmark/) | Aggregate errors against computed reference energies | Independent data and stronger comparison models |
 

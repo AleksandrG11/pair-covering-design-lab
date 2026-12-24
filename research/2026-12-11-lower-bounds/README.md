@@ -1,12 +1,16 @@
-# Degree profiles and rational exclusion certificates for two pair-covering problems
+# C(36,7,2) = 33 and C(49,8,2) >= 45
 
-**Status: computer-assisted proof manuscript for independent review, not a peer-reviewed publication or established priority claim.**
+Aleksandr Gaifi (ORCID 0009-0005-1975-9900). 11 December 2026, revised 24 December 2026.
 
-The manuscript describes finite exclusions for 32-block (36,7,2) coverings and 44-block (49,8,2) coverings. These support C(36,7,2) = 33 and C(49,8,2) >= 45, conditional on the correctness of the mathematical reductions. The attaining 33-block construction is Michael Dambmann's published 2008 construction, not a new contribution. Archived baseline: [La Jolla Coverings Repository](https://doi.org/10.5281/zenodo.24119701).
+[Paper (PDF)](paper.pdf)
 
-Download [covering_lower_bound_review_v1.zip](covering_lower_bound_review_v1.zip), extract it, and run python check_all.py (Python 3.10+, normal mode, no -O). It regenerates all 52 degree profiles and the complete 51-branch inventory, checks exact rational projection and separation certificates and reruns residual Gram searches. The included manuscript main.tex gives the mathematical reductions. The upper witness and a deliberately invalid certificate are also tested. All 51 branches passed a fresh replay on 11 December 2026. The mathematical argument and historical priority remain subject to independent expert review. Research and writing were substantially AI-assisted; no independent human verification or personal mathematical understanding is asserted.
+A computer-assisted proof that there is no 32-block (36,7,2) covering and no 44-block (49,8,2) covering. With Michael Dambmann's published 2008 construction of 33 blocks (not a new contribution) this gives C(36,7,2) = 33; it also gives C(49,8,2) >= 45. Archived baseline: [La Jolla Coverings Repository](https://doi.org/10.5281/zenodo.24119701).
 
-Archive SHA-256: 6af64994705b578daaaec1fd10eb1c5a9ad9d0b9c10f1cc9d3ed4f5deae2f326.
+Download [covering_lower_bound_review_v1.zip](covering_lower_bound_review_v1.zip), extract it, and run `python check_all.py` (Python 3.10+, no -O). It regenerates all 52 degree profiles and the 51-branch inventory, checks the exact rational certificates, reruns the residual Gram searches and tests a deliberately invalid certificate.
+
+Joint human-AI work: the author directed the project and checked the work; AI systems substantially produced the arguments, code and text. Not peer reviewed or formalised in a proof assistant; corrections are welcome through this repository's issues.
+
+Archive SHA-256: 9b111f273afcd0c09749638f6764f4ac327dd922a92004952230fcbbca4925a2.
 
 ## Live catalogue cross-check (12 December 2026)
 

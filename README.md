@@ -1,5 +1,7 @@
 # Pair Covering Design Lab
 
+**[All publications with DOI, Hexagon and aiXiv links](PUBLICATIONS.md)**
+
 A small, reproducible Python research demonstration for constructing and checking pair-covering designs. Given v points, find k-element blocks such that every unordered pair appears in at least one block.
 
 This public prototype is AI-assisted and was prepared as a portfolio demonstration; it is not a release of any private research code. It makes no claim of a new mathematical record, optimality, peer review, or original discovery. The greedy method and counting bounds are standard mathematical ideas, not invented here.

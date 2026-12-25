@@ -1,0 +1,6 @@
+p=3 m=7 h=3 a=2: base [[n=42, k=2]]  cover [[n=126, k=4]]
+p=3 m=7 h=9 a=2: base [[n=42, k=2]]  cover [[n=378, k=4]]
+p=5 m=7 h=5 a=1: base [[n=70, k=2]]  cover [[n=350, k=4]]
+p=7 m=11 h=7 a=2: base [[n=154, k=2]]  cover [[n=1078, k=4]]
+p=3 m=49 h=3 a=6: base [[n=294, k=2]]  cover [[n=882, k=4]]
+p=11 m=13 h=11 a=3: base [[n=286, k=2]]  cover [[n=3146, k=4]]

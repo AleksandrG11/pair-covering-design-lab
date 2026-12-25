@@ -1,0 +1,151 @@
+\documentclass[11pt]{article}\usepackage{amsmath,amssymb,hyperref}\usepackage[margin=2.5cm]{geometry}\providecommand{\tightlist}{}
+\title{Unbounded distance degradation in strict trinomial qudit bicycle covers of prime-power degree}\author{Aleksandr Gaifi}\date{25 December 2026}\begin{document}\maketitle\begin{abstract}
+For infinitely many degrees we construct pairs of connected strict $3+3$-term bivariate bicycle codes over $\mathbb F_p$ ($p$ an odd prime), one a weighted $p^r$-sheeted cover of the other, with parameters $[[2pm,2,d]]_p$ and $[[2phm,4,d_h]]_p$, where $d\ge\lfloor a/2\rfloor+1$, $a\approx\sqrt{m}$, and $d_h\le 2p$. Hence $d_h/d\to0$ for fixed $p$ and degree $h=p^r$. The proof uses a universal Laurent complex and a short-cycle lifting argument. Priority is not established.
+\end{abstract}
+\section{Statement}\label{statement}
+
+Let p be an odd prime, and let ell\textgreater3 be a prime such that p
+generates the multiplicative group modulo ell\^{}2. Put m=ell\^{}j,
+h=p\^{}r, j,r\textgreater=1. Set a=floor(sqrt(m-1)), reducing it by one
+when 2a+1=0 modulo p.~For a\textgreater=1 define
+
+\begin{verbatim}
+A=1-2y^a+xy^(-1), B=1+xy-2y^(a+1).
+\end{verbatim}
+
+Use the same polynomials on C\_p x C\_m and C\_p x C\_(hm), over
+F\_p.~Both codes are connected strict 3+3-term BB codes and the second
+is a weighted degree-h cover of the first. Their parameters satisfy
+
+\begin{verbatim}
+[[2pm,2,d]]_p -> [[2phm,4,d_h]]_p,
+d >= floor(a/2)+1, d_h <= 2p.
+\end{verbatim}
+
+For a\textgreater=10, d\_h\textgreater=6, and hence d\_h=6 when p=3. In
+particular, for fixed p and r, d\_h/d tends to zero as j tends to
+infinity. The same parameters hold over every finite extension
+F\_(p\^{}b), b\textgreater=1. The number-theoretic condition is
+satisfied by (p,ell)=(3,7), (5,7), (7,11), (11,13), (13,5), (17,5),
+(19,11), (23,5), (29,11), (31,17); no claim of existence for all primes
+p is needed. For p\textgreater3 the coefficients are not all equal, but
+every row still has exactly six nonzero entries.
+
+\section{Proof}\label{proof}
+
+Write e=x-1, so e\^{}p=0. Put F(y)=1-2y\^{}a+y\^{}(-1). Then
+A=F+ey\^{}(-1), B-yA=e(y-1). The support differences generate y
+(subtract a from a+1) and x (use xy), giving connected Tanner graphs.
+Projection of the y exponent preserves each monomial and coefficient,
+with distinct local neighbors, hence gives a weighted h-sheeted cover.
+CSS stabilizers are (Ar,Br) and (B* r,-A* r), star denoting inversion.
+Their commutation is AB=BA. The two logical sectors are isometric under
+signed swap and inversion.
+
+\textbf{Dimensions.} Prime-power order lifting gives
+ord\_(ell\^{}t)(p)=(ell-1)ell\^{}(t-1). Consequently Phi\_(ell\^{}t) is
+irreducible over F\_p and has ell disjoint translated copies in any
+nonzero multiple of degree below ell\^{}t. More explicitly
+Phi\_(ell\^{}t)=sum\_(i=0)\^{}(ell-1)y\^{}(i ell\^{}(t-1)); the quotient
+has degree below ell\^{}(t-1). Thus no nonzero polynomial of degree
+below ell\^{}t with at most three terms is divisible by Phi\_(ell\^{}t).
+Reduction of F modulo y\^{}(ell\^{}t)-1 is nonzero (0 and -1 are
+distinct; even if a coincides with one, the coefficient there is -1). So
+F has no nontrivial m-th root of unity as a zero. In the primary
+decomposition of the group algebra, A is a unit away from y=1. At y=1
+the base quotient by (A,B) is F\_p, since A=B=e. For the cover
+y\^{}(hm)-1=(y\^{}m-1)\^{}h, the remaining local ring is
+S=F\_p{[}e,z{]}/(e\^{}p,z\^{}h), z=y-1. Eliminating e by A=0 gives
+e=2y\^{}(a+1)-y-1=(2a+1)z+O(z\^{}2). The relation B-yA=ez imposes
+z\^{}2=0 since the linear coefficient is nonzero. The e\^{}p and z\^{}h
+relations then impose nothing further. The quotient has dimension 2. In
+a finite group algebra the coefficient-of-identity pairing is
+nondegenerate and identifies the annihilator of (A,B) with its
+orthogonal complement; hence k=2 dim R/(A,B). This gives k=2 and k\_h=4.
+
+\textbf{Small cover logical.} N=1+x+\ldots+x\^{}(p-1)=e\^{}(p-1). The
+vector g=(N,yN) has weight 2p and satisfies Bu-Av=0. If g=(Ar,Br), its
+projection into S satisfies ezr=0. The annihilator of ez in S is
+(e\^{}(p-1),z\^{}(h-1)), by direct inspection of the monomial basis. At
+z=0 this gives er(e,0)=0, contradicting Ar=N at z=0. Hence g is
+nontrivial.
+
+\textbf{Universal Laurent complex.} In
+L=F\_p{[}e{]}/(e\^{}p){[}Y\^{}+/-1,T\^{}+/-1{]}, put A\_inf=1-2T+x/Y,
+B\_inf=1+xY-2YT. The identity B\_inf-Y A\_inf=e(Y-1) holds. A\_inf is a
+nonzero divisor by its invertible leading coefficient in T. Modulo
+A\_inf, the ring is the localization of
+F\_p{[}e{]}/(e\^{}p){[}Y\^{}+/-1{]} at 1+x/Y (since 2 is invertible).
+Y-1 is a nonzero divisor and ann(e)=(e\^{}(p-1)), also after
+localization. Therefore every finite Laurent cycle is (A\_inf r,B\_inf
+r)+e\^{}(p-1)(t,Yt): reduce the equation A\_inf(v-Yu)=e(Y-1)u modulo
+A\_inf, then cancel A\_inf. Under Y-\textgreater y,T-\textgreater y\^{}a
+in the base, every such cycle is trivial. Away from y=1 this follows
+from invertibility of A; at y=1 its extra term is
+(e\^{}(p-1)t,e\^{}(p-1)t)=(e,e)e\^{}(p-2)t. CRT combines the preimages.
+
+\textbf{Short-cycle lifting.} Form the incidence subgraph of a finite
+cycle's occupied data coordinates and opposing checks. Each connected
+component is itself a cycle. Keep x in C\_p and lift y-displacements to
+integer pairs representing Y,T. The A offsets are (0,0), (0,1), (-1,0),
+and B offsets (0,0), (1,0), (1,1). Every simple closed walk visits at
+most w occupied data vertices, so its total displacement (i,l) has
+\textbar i\textbar+\textbar l\textbar\textless=2w. It satisfies i+a l=0
+modulo the y period. If 2w\textless=a, then \textbar i+a
+l\textbar\textless=a\^{}2\textless m, forcing equality as integers. The
+smallest nonzero integer relation has length a+1, so (i,l)=0. All closed
+walks have zero displacement by decomposition into simple cycles. Lift
+each component by path integration from one vertex. There are no
+collisions because the projected vertices were distinct; all incident
+occupied terms and their check sums are retained. Thus it lifts to a
+finite Laurent cycle of the same weight. Such cycles map to base
+stabilizers, giving d\textgreater=floor(a/2)+1.
+
+\textbf{Cover lower bound.} A nonzero universal cycle has weight at
+least six. In its decomposition, if the first nonzero e-adic term of r
+has degree less than p-1, both components at that degree have
+coefficients F\_inf r\_i and YF\_inf r\_i, where F\_inf=1-2T+Y\^{}(-1).
+The Newton polygon of a product over the Laurent domain is the sum of
+the polygons, so each has at least three monomials. Each nonzero fiber
+coefficient requires at least one occupied x coordinate. Otherwise both
+components are multiples of e\^{}(p-1), with v=Yu, so nonzero cycles
+have weight at least 2p\textgreater=6. For a\textgreater=10 a finite
+cycle of weight \textless=5 in the cover lifts as above, impossible.
+This proves d\_h\textgreater=6, exact when p=3.
+
+\textbf{Field extension.} Rank is unchanged by scalar extension. Expand
+any nontrivial logical over F\_(p\^{}b) in an F\_p-basis. Each component
+is a base-field cycle, and if all components were stabilizers so would
+the original logical be. At least one nontrivial component has weight no
+larger than the original vector. Conversely each base-field logical
+remains nontrivial after extension. Hence the distances are identical.
+
+\section{Verification and scope}\label{verification-and-scope}
+
+The files in \texttt{anc/} give two limited checks on six parameter choices, $(p,m,h)=(3,7,3)$, $(3,7,9)$, $(5,7,5)$, $(7,11,7)$, $(3,49,3)$, $(11,13,11)$: \texttt{check\_qudit\_dimensions.py} confirms $k=2$ for the base code and $k=4$ for the cover, and \texttt{check\_small\_logical.py} confirms that the weight-$2p$ vector in the cover is a nontrivial logical. Neither checks the lower distance bounds, which rest on the analytic lifting proof above. The result does not assert optimality, positive encoding rate, circuit-level thresholds or a binary result. The priority of the general statement remains open pending a literature search and external review.
+
+\section{Prior work}\label{prior-work}
+
+\begin{itemize}
+\tightlist
+\item
+  Symons, Rajput, Browne, \emph{Sequences of Bivariate Bicycle Codes
+  from Covering Graphs}, arXiv:2511.13560v3, section 4.4, Conjecture 2.
+  https://arxiv.org/html/2511.13560v3
+\item
+  Chen-chy, \emph{BB double-cover distance counterexamples}, binary
+  counterexamples and proposed replacement bounds,
+  https://github.com/Chen-chy/bb-double-cover-distance-counterexamples .
+  Distinct binary prior work; its presence excludes any claim to the
+  first counterexample in all characteristics.
+\end{itemize}
+
+\section{Relation to earlier work}
+
+This note extends the ternary degree-three family of the author's earlier preprint (doi:10.5281/zenodo.25308524) to other primes $p$ and covering degrees $p^r$. Not peer reviewed.
+
+\section{Use of AI}\label{use-of-ai}
+
+Joint human-AI work directed by the author. AI systems (OpenAI ChatGPT,
+Anthropic Claude) produced most of the derivation, checks and text.
+\end{document}

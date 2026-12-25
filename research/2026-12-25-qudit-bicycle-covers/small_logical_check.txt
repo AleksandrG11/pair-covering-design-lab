@@ -1,0 +1,6 @@
+p=3 m=7 h=3: weight 6 = 2p, cycle True, not a stabilizer True
+p=3 m=7 h=9: weight 6 = 2p, cycle True, not a stabilizer True
+p=5 m=7 h=5: weight 10 = 2p, cycle True, not a stabilizer True
+p=7 m=11 h=7: weight 14 = 2p, cycle True, not a stabilizer True
+p=3 m=49 h=3: weight 6 = 2p, cycle True, not a stabilizer True
+p=11 m=13 h=11: weight 22 = 2p, cycle True, not a stabilizer True

@@ -1,0 +1,83 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\title{A cost gap for Gram matrices of even-order Latin squares,\\ with upper bounds for their determinants}
+\author{Aleksandr Gaifi\\ \small ORCID 0009-0005-1975-9900}
+\date{25 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $A$ be a Latin square of order $n$ on the symbols $1,\dots,n$, put $\mu=n^2(n+1)/12$, and suppose that $\mu$ is an integer. We study the integer perturbation $E=AA^{\mathsf T}-\mu I-mJ$ and its cost $C=\sum_{i<j}E_{ij}^2$. With a computer-assisted classification of all admissible perturbations of cost at most $16$ we show that every nonsingular $A$ with even $8\le n\le 100{,}000$, $n\ne 3t^2-1$, has $C\ge 18$; for $n=6$ one gets $C\ge 12$. This gives explicit determinant upper bounds that are slightly, but rigorously, below the arithmetic--geometric mean bound. For order $10$, where $\mu$ is not an integer, an exhaustive check of a restricted family gives $\max\det\le 37{,}141{,}975{,}255$.
+\end{abstract}
+
+\section{Setup}
+Set $S=n(n+1)/2$, $\mu=n^2(n+1)/12$ and $m=n(n+1)(2n+1)/6-\mu$. Each row of $A$ has sum $S$ and the same sum of squares, so $G=AA^{\mathsf T}$ has constant diagonal and $G\mathbf 1=S^2\mathbf 1$. If $\mu\in\mathbb Z$ (equivalently $n\equiv 0,2\pmod 6$ for even $n$), then $E=G-\mu I-mJ$ is a symmetric integer matrix with zero diagonal and zero row sums; we call such matrices \emph{balanced}. Their cost $C$ is even, and the $n-1$ eigenvalues of $G$ on $\mathbf 1^{\perp}$ are $\mu+\lambda_i$, where $\sum\lambda_i=0$ and $\sum\lambda_i^2=\operatorname{tr}E^2=2C$. If $E$ has rank $r$ and $P(x)=\prod_{\lambda_i\ne0}(x+\lambda_i)$, then
+\begin{equation}\label{eq:det}
+(\det A)^2=\det G=S^2\,\mu^{\,n-1-r}\,P(\mu).
+\end{equation}
+Hence a balanced $E$ can occur only if $\mu^{n-1-r}P(\mu)$ is a perfect square.
+
+\section{Classification up to cost 16}
+\begin{lemma}
+Every balanced $E$ of cost at most $16$ is, after relabelling, obtained from a multiset of closed walks of even length at least $4$ whose steps alternate between $+1$ and $-1$, with no unordered pair receiving both signs, and with total length at most $16$.
+\end{lemma}
+\begin{proof}
+Replace each entry $E_{ij}$, $i<j$, by $|E_{ij}|$ parallel edges of the sign of $E_{ij}$. Zero row sums mean that every vertex has equal positive and negative degree; pairing them at each vertex decomposes the edge set into closed alternating walks. Their lengths are even, and length $2$ is impossible because one pair carries only one sign. The total number of edges is $\sum_{i<j}|E_{ij}|\le\sum_{i<j}E_{ij}^2=C$.
+\end{proof}
+Enumerating all partitions of the total length into parts $\ge4$ and all vertex identifications (restricted growth labelling), and recording the triple (cost, number of active vertices, $P$), gives the following. A triple is not an isomorphism class.
+
+\begin{center}
+\begin{tabular}{lrrrrrrrr}\toprule
+cost $C$ & 4 & 6 & 8 & 10 & 12 & 14 & 16 & total\\ \midrule
+distinct triples & 1 & 2 & 8 & 36 & 236 & 1758 & 18716 & 20757\\ \bottomrule
+\end{tabular}
+\end{center}
+
+\noindent The count was obtained by two implementations (alternating walks, and degree-matched positive/negative multigraphs) that agree triple by triple, and reproduced by an independent C++ re-implementation of the walk method ($101{,}398{,}274$ terminal visits; identical SHA-256 digest of the sorted triples, \texttt{e704ca01618d8806\allowbreak 8469e036a3dfaa32\allowbreak 2bc7e2cfc0fcdfe8\allowbreak 3e985b2677195738}).
+
+\section{The gap}
+\begin{theorem}[computer-assisted]\label{thm:gap}
+Let $8\le n\le100{,}000$ be even with $\mu\in\mathbb Z$ and $n\ne3t^2-1$. Then every nonsingular Latin square of order $n$ has $C\ge18$. For $n=6$ one has $C\ge12$.
+\end{theorem}
+\begin{proof}
+$E=0$ gives $(\det A)^2=S^2\mu^{n-1}$; as $n-1$ is odd this needs $\mu$ to be a square, that is $3(n+1)$ square, that is $n=3t^2-1$. For $C>0$ we tested \eqref{eq:det} for all $33{,}332$ admissible even $n\le100{,}000$ against all $20{,}757$ triples: first by quadratic residues modulo $56$ primes, then, for the survivors, with exact integer square roots. Only five pairs survive: two triples of cost $12$ at $n=6$, and at $n=192$ two triples of cost $12$ and one of cost $16$.
+
+It remains to treat $n=192$. An exhaustive listing shows that each of the three surviving triples is realised by exactly one balanced matrix up to relabelling (\texttt{anc/n192\_matrices.csv}; sizes $4$, $6$ and $8$). For each of them $G=\mu I+mJ+E$ has square determinant, but its Hasse--Minkowski invariant differs from that of the identity at an odd prime ($p=3$, $23$ and $7$ respectively; \texttt{anc/verify\_n192.py}). Hence $G$ is not of the form $AA^{\mathsf T}$ with $A$ rational.
+\end{proof}
+
+\section{Determinant bounds}
+For $C\ge18$ the variance $V=\sum\lambda_i^2$ is at least $36$. By log-concavity, moving positive eigenvalues towards their mean until $V=36$ does not decrease their product, and a maximiser with fixed mean and variance takes at most two values. With $d=n-1$, multiplicity $k$ of the larger one and
+\[
+x_k=\mu+\sqrt{36(d-k)/(dk)},\qquad y_k=\mu-\sqrt{36k/(d(d-k))},
+\]
+we get $(\det A/S)^2\le\Pi:=\max_{1\le k<d}x_k^k y_k^{d-k}$. Since $A\mathbf 1=S\mathbf 1$, the number $\det A/S$ is an integer.
+\begin{corollary}
+Under the hypotheses of Theorem~\ref{thm:gap} ($n\ge8$), $|\det A|\le U(n):=S\,\lfloor\sqrt{\Pi}\rfloor$.
+\end{corollary}
+All radicals are rounded outwards in exact integer arithmetic (\texttt{anc/verify\_bounds.py}).
+\input{table.tex}
+The gain over the arithmetic--geometric mean bound $S\mu^{(n-1)/2}$ is small, of relative size about $9/\mu^2$; the content is that no Latin square in this range comes closer to the ideal spectrum than cost $18$. For $n=8$ the maximum is already known exactly ($26{,}978{,}400$, OEIS A309985), so that row is only a control. For $n=12,14$ the bounds lie within $0.20\%$ and $0.29\%$ of the circulant values $89{,}802{,}671{,}542{,}272$ and $354{,}379{,}732{,}734{,}283{,}200$ of OEIS A328030.
+
+\section{Order 10}
+Here $\mu=275/3$. One has $G=293J+92I+E$ with $E$ integral, symmetric, zero diagonal and all row sums $3$, and $55\mid\det A$ forces $\det(92I+E)/95=(\det A/55)^2$. Put $q=\sum_{i<j}E_{ij}(E_{ij}-1)/2$; then the variance of the nine eigenvalues is $20+4q$. All symmetry-reduced representatives with $q\le3$ ($641{,}296$ with $q\le2$ and $4{,}042{,}150$ with $q=3$) were generated and their determinants computed exactly: none passes the square test. Thus $q\ge4$, the variance is at least $36$, and the bound $(\mu+8h)(\mu-h)^8$, $h=\sqrt{36/72}$, for the product of the nine eigenvalues gives
+\[
+36{,}990{,}043{,}200\ \le\ \max\det\ \le\ 37{,}141{,}975{,}255 \qquad(n=10),
+\]
+where the lower bound is the explicit Latin square of \cite{witness}. The gap is about $0.41\%$.
+
+\section{Related work, limits and disclosure}
+General determinant bounds for matrices with prescribed entry sum and square sum are due to Gasper, Pfoertner and Sigg \cite{gps}. A family of perturbations of arbitrary cost (alternating cycles) is excluded analytically in \cite{cycles}. The results here rest on the completeness of the enumeration and are not formally verified; they do not determine any maximum, and no claim of priority is made. The verifiers are distributed as ancillary files; the enumeration programs are in the public repository \url{https://github.com/AleksandrG11/pair-covering-design-lab} (folder \texttt{research/2026-12-25-latin-cost-gap}).
+
+\paragraph{Use of AI.} This is joint human--AI work. The author directed the project. The search programs, the arguments and the text were produced with substantial assistance from AI systems (OpenAI ChatGPT in the original computations; Anthropic Claude for an independent re-implementation, the checks and this write-up). The paper has not been peer reviewed.
+
+\begin{thebibliography}{9}
+\bibitem{witness} A.~Gaifi, \emph{An explicit Latin square of order 10 with determinant 36{,}990{,}043{,}200}, Hexagon 2612.01277, \url{https://hexagonmath.org/2612.01277}.
+\bibitem{cycles} A.~Gaifi, Hexagon 2612.03111, \url{https://hexagonmath.org/2612.03111}.
+\bibitem{gps} O.~Gasper, H.~Pfoertner, M.~Sigg, An upper bound for the determinant of a matrix with given entry sum and square sum, \emph{J. Inequal. Pure Appl. Math.} \textbf{10} (2009), no.~3, Art.~63.
+\bibitem{oeis} OEIS Foundation, sequences A309985 and A328030, \url{https://oeis.org}.
+\end{thebibliography}
+\end{document}

@@ -116,3 +116,12 @@ Personal evidence snapshot saved on Mac in Desktop/HP_RESEARCH_SUBMISSION_202612
 - https://gaifi-mathematical-research.vercel.app/tess-vetting-negative.html
 
 These are thirteen new dissemination pages, not thirteen new scholarly papers or confirmed discoveries. The latest separate quantum-code work was excluded. No new Reddit post was made because another agent was actively operating the shared Mac browser. No private messages or paid promotion.
+
+## E-011 — Two public research leads identified on 30 December 2026
+
+These two dated mentions come from the same external repository. They identify work to follow. Neither is a peer review or a verification of priority.
+
+- [11 December · Today in AI, issue 136](https://github.com/jaredec/todayinai/issues/136) names Gaifi and Hexagon 2612.01277. [MathWorld, Latin Square](https://mathworld.wolfram.com/LatinSquare.html) gives the order-ten example with determinant 36,990,043,200 and an upper bound of 37,160,294,985. The maximum remains open. [Lean witness and verification instructions](https://github.com/AleksandrG11/latin-det10-formal).
+- [12 December · Today in AI, issue 160](https://github.com/jaredec/todayinai/issues/160) mentions the 36-block covering designs (Hexagon 2612.01382). For the precise scope, see [MathWorld, Covering Design](https://mathworld.wolfram.com/CoveringDesign.html). Farahani also obtained 36 blocks. The counts of pairs covered exactly once differ between the two constructions at each size, ruling out equivalence under relabeling. This entry makes no claim to an improved numerical bound.
+
+The dates above are the dates of the leads. Both concern work already in the public record.

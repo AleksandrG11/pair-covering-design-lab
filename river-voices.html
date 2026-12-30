@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>River Voices · Glasovi reka</title>
+<style>
+body{margin:0;background:#f6f3e9;color:#143e44;font:17px/1.45 system-ui}main{max-width:720px;margin:auto;padding:5vw}header{font:600 12px monospace;letter-spacing:2px}h1{font:normal clamp(40px,7vw,74px)/1 Georgia;margin:22px 0}button,select{background:#fff;color:inherit;border:1px solid #57908c;padding:10px;border-radius:8px;font:inherit;cursor:pointer}button{background:#134b50;color:white}#cards{display:grid;grid-template-columns:repeat(2,1fr);gap:7px}#cards button{text-align:left}#cards button[aria-pressed=true]{background:#f8cc71;color:#183e40}section{background:#d3e9e2;border-radius:14px;padding:18px;margin:18px 0}output{display:block;font:bold 24px Georgia;margin:15px 0}select{margin:5px 4px 0 0;max-width:47%}a{color:#075764}footer{font-size:14px;border-top:1px solid #8daaa7;padding-top:15px}small{display:block;margin:10px 0}
+</style><main><header>BELGRADE · SAVA × DANUBE · PROTOTYPE 01</header>
+<h1>River Voices<br><i>Glasovi reka</i></h1>
+<p>Send a river memory to a friend using just two numbers. Pick a card. For each number, send either the number itself or the next one around the ring. After 7 comes 1. Hide your card and let your friend decode the pair.</p>
+<div id="cards"></div><p id="hint" aria-live="polite"></p>
+<button id="hide">Hide cards / Sakrij kartice</button>
+<section><b>What did you receive? / Šta je stiglo?</b><br><select id="a" aria-label="First number"></select><select id="b" aria-label="Second number"></select><output id="out" aria-live="polite"></output><small>Try 2 and 4. Then change just the second number to 3. What stays the same?</small></section>
+<details><summary>Why ten messages?</summary><p>A single number needs two possible outputs. Only three disjoint pairs fit around a ring of seven. Using two independent sets of three gives nine messages. Here each card claims four squares on a 7 × 7 board. The ten cards use 40 different squares. The remaining nine combinations are unassigned. This is a known construction, illustrated here through river stories.</p></details>
+<p>Which sound belongs on your river? Write one line in either language. These prompts are imagined. The proposed exhibition would pair them with local recordings and captions. No sound is played here.</p>
+<footer>Aleksandr Gaifi · Human + AI collaboration · <a href="https://zenodo.org/records/25802472">Read the mathematical explainer</a></footer></main>
+<script>
+const codes=[[1,1],[1,3],[2,5],[3,1],[3,3],[4,5],[5,2],[5,7],[6,4],[7,6]];
+const words=['Oar · Veslo','Rain · Kiša','Ferry · Skela','Reeds · Trska','Duck · Patka','Wake · Talas','Rope · Uže','Gravel · Šljunak','Wind · Vetar','Gull · Galeb'];
+const next=n=>n%7+1;
+function decode(a,b){return codes.findIndex(([x,y])=>[x,next(x)].includes(a)&&[y,next(y)].includes(b))}
+const el=id=>document.getElementById(id);
+function update(){const i=decode(+el('a').value,+el('b').value);el('out').textContent=words[i]||'Unused pair · Slobodan par'}
+for(const id of ['a','b']){for(let n=1;n<=7;n++)el(id).add(new Option(n,n));el(id).onchange=update}
+codes.forEach(([x,y],i)=>{const c=document.createElement('button');c.textContent=words[i];c.onclick=()=>{for(const t of el('cards').children)t.setAttribute('aria-pressed',String(t===c));el('hint').textContent='① '+x+' / '+next(x)+'    ② '+y+' / '+next(y)};el('cards').append(c)});
+el('hide').onclick=()=>{let h=el('cards').style.display==='none';el('cards').style.display=h?'grid':'none';el('hint').hidden=!h;el('hide').textContent=h?'Hide cards / Sakrij kartice':'Show cards / Prikaži kartice'};
+update()
+</script></html>

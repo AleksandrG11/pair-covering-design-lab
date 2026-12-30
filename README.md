@@ -6,6 +6,8 @@ This public prototype is AI-assisted and was prepared as a portfolio demonstrati
 
 ## Al G. • Research notes
 
+[Swap symbols in a Latin square](https://aleksandrg11.github.io/pair-covering-design-lab/latin.html) · [Compare three covering bounds](https://aleksandrg11.github.io/pair-covering-design-lab/bounds.html) · [Explore GDP forecast errors](https://aleksandrg11.github.io/pair-covering-design-lab/growth.html)
+
 [Try the 36-meeting puzzle](https://aleksandrg11.github.io/pair-covering-design-lab/) · Pick two people to see when they meet. Cancel one meeting and see which pairs miss out. Both schedules cover every pair. Whether fewer meetings could work is a separate question. [Paper](https://hexagonmath.org/2612.01382v4) · [MathWorld](https://mathworld.wolfram.com/CoveringDesign.html)
 
 [Same block count, different designs](research/2026-12-11-coverings/comparison.md) · A short proof, two datasets and a reproducible comparison.
